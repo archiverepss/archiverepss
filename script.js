@@ -13990,6 +13990,117 @@ const products = [
     tag: "HONGSHENG",
     rating: 5
   },
+  {
+    name: "number nine tribal hoodie",
+    category: "Hoodies",
+    price: "$65.08",
+    image: "https://img.alicdn.com/bao/uploaded/i1/2025450085/O1CN012QgmF9VIglI2R3yK_!!2025450085.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1071144403809",
+    linkUsfans: "https://usfans.com/product/2/vV-PXmiuNlS6VHqgJnHSZvO3R4hR9KtKfrCEZtoez9ntiPXay-IhFtU?ref=archivee",
+    tag: "HONGSHENG",
+    rating: 5
+  },
+  {
+    name: "number nine shield (hongsheng)",
+    category: "Hoodies",
+    price: "$42.92",
+    image: "https://img.alicdn.com/bao/uploaded/i4/2025450085/O1CN01iB35R41CUylzvjwqV_!!2025450085.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D998667101864",
+    linkUsfans: "https://usfans.com/product/2/gBTVOC2-LS4S6OBI2cL4TRZVmKuEco_bH_rzkIMD0ioXuLtVX2_r9w?ref=archivee",
+    tag: "HONGSHENG",
+    rating: 5
+  },
+  {
+    name: "Fyredwrld slim fit jeans",
+    category: "Pants",
+    price: "$55.98",
+    image: "https://si.geilicdn.com/pcitem1914636722-2958000001a0a54eaf7f0a23047e-unadjust_1964_1968.png",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7852171859",
+    linkUsfans: "https://usfans.com/product/3/7852171859?ref=archivee",
+    tag: "FYREDWRLD",
+    rating: 5
+  },
+  {
+    name: "evisu jeans [dragon]",
+    category: "Pants",
+    price: "$48.60",
+    image: "https://media.usfans.com/upload/ori/2026/11/15/134520/43602f96-8722-41a5-a9e6-1bfe630c543d.jpg?x-oss-process=image/auto-orient,1/watermark,image_d2F0ZXJtYXJrLnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSxQXzIw,g_ne,x_1,y_20",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1094038075776",
+    linkUsfans: "https://usfans.com/product/2/AbPEvYnzraiUQE00k7KnK5YuspS10sMlfZ_KsGACvNvvuoUp1_AkvUo?ref=archivee",
+    tag: "DRAGON",
+    rating: 5
+  },
+  {
+    name: "Bazo 1199 Surfer Boots",
+    category: "Shoes",
+    subcategory: "boots",
+    price: "$117.77",
+    image: "https://img.alicdn.com/bao/uploaded/i1/2221668746394/O1CN01Pv2vCbT4kuL1chua_!!2221668746394.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1085666473383",
+    linkUsfans: "https://usfans.com/product/2/M_lD9ZNUIC257C3XxKM5DHweyb9UYSd5Is9r6Ura_gK4ejkjo8pyEwI?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "dr martens boots",
+    category: "Shoes",
+    subcategory: "boots",
+    price: "$23.40",
+    image: "https://si.geilicdn.com/pcitem901870080011-4d8900000198f26da8990a23057e_1440_1440.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7614451318",
+    linkUsfans: "https://usfans.com/product/3/7614451318?ref=archivee",
+    tag: "WX",
+    rating: 5
+  },
+  {
+    name: "Fourth3Ex slippers",
+    category: "Shoes",
+    subcategory: "slides",
+    price: "$18.70",
+    image: "https://img.alicdn.com/bao/uploaded/i1/2955307585/O1CN01QD9FPT25tzIuQTarR_!!2955307585.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1057989396450",
+    linkUsfans: "https://usfans.com/product/2/hcFu3uVb3XrgawCDH7shlpF8QJXhkBYbv-ypYkXLJq9gRYmxX1sA7Eg?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "flowar hoodie",
+    category: "Hoodies",
+    price: "$43.28",
+    image: "https://si.geilicdn.com/wdseller1433625426-2fe5000001a1a0b56faf0a22c148_4284_4287.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7892022650",
+    linkUsfans: "https://usfans.com/product/3/7892022650?ref=archivee",
+    tag: "ALIEN",
+    rating: 5
+  },
+  {
+    name: "flowar longsleeve",
+    category: "Tshirts",
+    subcategory: "longsleeve",
+    price: "$23.23",
+    image: "https://si.geilicdn.com/wdseller1433625426-1d09000001a19b697b7b0a2301ec_4284_4287.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7888230853",
+    linkUsfans: "https://usfans.com/product/3/7888230853?ref=archivee",
+    tag: "ALIEN",
+    rating: 5
+  },
+  {
+    name: "ihs x idle time jeans",
+    category: "Pants",
+    price: "$38.27",
+    image: "https://si.geilicdn.com/wdseller1995625455-6bf0000001a167ff39890a230456_1320_1760.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7878846837",
+    linkUsfans: "https://usfans.com/product/3/7878846837?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "Rueful hoodie",
+    category: "Hoodies",
+    price: "$36.60",
+    image: "https://si.geilicdn.com/wdseller1995625455-62ff000001a167fae09f0a23c1da_1320_1760.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7881919830",
+    linkUsfans: "https://usfans.com/product/3/7881919830?ref=archivee",
+    tag: "ALIEN",
+    rating: 5
+  },
 ];
 
 // ============================================
