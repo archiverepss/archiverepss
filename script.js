@@ -14101,6 +14101,109 @@ const products = [
     tag: "ALIEN",
     rating: 5
   },
+  {
+    name: "burberry puffer purple",
+    category: "Jackets",
+    subcategory: "puffer",
+    price: "$141.95",
+    image: "https://si.geilicdn.com/pcitem902107544161-4654000001a1433eda060a23057e-unadjust_847_846.png",
+    linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7877045332",
+    linkUsfans: "https://usfans.com/product/3/7877045332?ref=archivee",
+    tag: "DRAGON",
+    rating: 5
+  },
+  {
+    name: "burberry puffer white",
+    category: "Jackets",
+    subcategory: "puffer",
+    price: "$141.95",
+    image: "https://si.geilicdn.com/pcitem902107544161-2067000001a1433d212b0a20e7c7-unadjust_636_845.png",
+    linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fusfans.com%2Fproduct%2F3%2F7874058749",
+    linkUsfans: "https://usfans.com/product/3/7874058749?ref=archivee",
+    tag: "DRAGON",
+    rating: 5
+  },
+  {
+    name: "vintage burberry scarf",
+    category: "Belts",
+    subcategory: "scarfs",
+    price: "$25.05",
+    image: "https://media.usfans.com/upload/ori/2026/11/22/161537/96650409-674b-4a96-bb55-fab4459e73f7.jpg?x-oss-process=image/auto-orient,1/watermark,image_d2F0ZXJtYXJrLnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSxQXzIw,g_ne,x_1,y_20",
+    linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7894712203",
+    linkUsfans: "https://usfans.com/product/3/7894712203?ref=archivee",
+    tag: "DRAGON",
+    rating: 5
+  },
+  {
+    name: "beauty beast cospa tee",
+    category: "Tshirts",
+    price: "$41.59",
+    image: "https://si.geilicdn.com/wdseller1975591394-6e6b000001a00badea2a0a231177_1254_1254.jpg",
+    linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7832825292",
+    linkUsfans: "https://usfans.com/product/3/7832825292?ref=archivee",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "ihatestars hater hoodie",
+    category: "Hoodies",
+    price: "$33.07",
+    image: "https://si.geilicdn.com/wdseller1995625455-6cfe000001a167f65ffe0a239294_4284_4287.jpg",
+    linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7879347951",
+    linkUsfans: "https://usfans.com/product/3/7879347951?ref=archivee",
+    tag: "ALIEN",
+    rating: 5
+  },
+  {
+    name: "noire leopard hoodie",
+    category: "Hoodies",
+    price: "$30.90",
+    image: "https://si.geilicdn.com/wdseller1433625426-4aa0000001a1e31621eb0a22c148_1320_1760.jpg",
+    linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fshop1611710608.v.weidian.com%2Fitem.html%3FitemID%3D7900757803%26wfr%3Dc",
+    linkUsfans: "https://usfans.com/product/3/7900757803?ref=archivee",
+    tag: "ALIEN",
+    rating: 5
+  },
+  {
+    name: "noire leopard sweats",
+    category: "Pants",
+    price: "$31.57",
+    image: "https://si.geilicdn.com/wdseller1433625426-16bc000001a1e31b13d30a23138d_1280_1706.jpg",
+    linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7900621497",
+    linkUsfans: "https://usfans.com/product/3/7900621497?ref=archivee",
+    tag: "ALIEN",
+    rating: 5
+  },
+  {
+    name: "midnight navy hoodie",
+    category: "Hoodies",
+    price: "$43.26",
+    image: "https://si.geilicdn.com/wdseller1433625426-1938000001a1bf5bbf9c0a2301ec_2500_2502.jpg",
+    linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7896816098",
+    linkUsfans: "https://usfans.com/product/3/7896816098?ref=archivee",
+    tag: "ALIEN",
+    rating: 5
+  },
+  {
+    name: "maroon dragon hoodie",
+    category: "Hoodies",
+    price: "$44.93",
+    image: "https://si.geilicdn.com/wdseller1433625426-17c7000001a1bf5aa30f0a23049c_2500_2502.jpg",
+    linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7893797925",
+    linkUsfans: "https://usfans.com/product/3/7893797925?ref=archivee",
+    tag: "ALIEN",
+    rating: 5
+  },
+  {
+    name: "wrangler hoodie",
+    category: "Hoodies",
+    price: "$44.93",
+    image: "https://si.geilicdn.com/wdseller1433625426-0253000001a19b6ec4930a22c196_1320_1760.jpg",
+    linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7891234986",
+    linkUsfans: "https://usfans.com/product/3/7891234986?ref=archivee",
+    tag: "ALIEN",
+    rating: 5
+  },
 ];
 
 // ============================================
