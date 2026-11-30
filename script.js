@@ -14204,6 +14204,85 @@ const products = [
     tag: "ALIEN",
     rating: 5
   },
+  {
+    name: "fyredwrld basic sweatpants",
+    category: "Pants",
+    price: "$28.65",
+    image: "https://si.geilicdn.com/pcitem1914636722-729d0000019fc88ae5790a22d535-unadjust_1280_1280.png",
+    linkKakobuy: "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7818409151",
+    linkUsfans: "https://usfans.com/product/3/7818409151?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "fyredwrld plaid longsleeve",
+    category: "Tshirts",
+    subcategory: "longsleeve",
+    price: "$27.64",
+    image: "https://si.geilicdn.com/pcitem1914636722-0c480000019fa2191c3d0a2394a4-unadjust_1266_1213.png",
+    linkKakobuy: "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7733841703",
+    linkUsfans: "https://usfans.com/product/3/7733841703?ref=archivee",
+    tag: "FYREDWRLD",
+    rating: 5
+  },
+  {
+    name: "number nine cigarette tee",
+    category: "Tshirts",
+    price: "$25.69",
+    image: "https://img.alicdn.com/bao/uploaded/i2/2025450085/O1CN01mlzdfL1CUyniKSecu_!!2025450085.jpg",
+    linkKakobuy: "https://kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1044809622241",
+    linkUsfans: "https://usfans.com/product/2/F_dMgPCTCbMAFDn-V_75Z_QE6CAPI7nM6uuMmljKj2wXGl-prTgo0GI?ref=archivee",
+    tag: "HONGSHENG",
+    rating: 5
+  },
+  {
+    name: "number nine knight tee",
+    category: "Tshirts",
+    price: "$23.71",
+    image: "https://img.alicdn.com/bao/uploaded/i2/2025450085/O1CN01pj5OwN1CUyn9IzT0m_!!2025450085.jpg",
+    linkKakobuy: "https://kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1030409930532",
+    linkUsfans: "https://usfans.com/product/2/Hv6I3RPZ7p-lCRk9ft9SB5Ch4A9rly6_wG8iqjvZ2im0Vf8OhH4iQRQ?ref=archivee",
+    tag: "HONGSHENG",
+    rating: 5
+  },
+  {
+    name: "adidas tee",
+    category: "Tshirts",
+    price: "$9.85",
+    image: "https://si.geilicdn.com/pcitem706980371-36090000019e05e791460a210256-unadjust_1060_1080.png",
+    linkKakobuy: "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7756866963",
+    linkUsfans: "https://usfans.com/product/3/7756866963?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "jordan tee",
+    category: "Tshirts",
+    price: "$10.67",
+    image: "https://si.geilicdn.com/pcitem706980371-25dc0000019d8f5ebb400a8132bd-unadjust_452_602.png",
+    linkKakobuy: "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7738820548",
+    linkUsfans: "https://usfans.com/product/3/7738820548?ref=archivee",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "alurehope portrait hoodie",
+    category: "Hoodies",
+    price: "$45.06",
+    image: "https://si.geilicdn.com/wdseller1433625426-2c89000001a211bcda180a23b6ac_4284_4287.jpg",
+    linkKakobuy: "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7911383831",
+    linkUsfans: "https://usfans.com/product/3/7911383831?ref=archivee",
+    tag: "ALIEN",
+    rating: 5
+  },
+  {
+    name: "undercover cross sweater",
+    category: "Hoodies",
+    subcategory: "sweaters",
+    price: "$38.36",
+    image: "https://si.geilicdn.com/wdseller1756493945-06de000001a2043e67e70a2302e6_2560_3413.jpg",
+    linkKakobuy: "https://kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7855493115",
+    linkUsfans: "https://usfans.com/product/3/7855493115?ref=archivee",
+    rating: 5
+  },
 ];
 
 // ============================================
