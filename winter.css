@@ -1,0 +1,169 @@
+/* ============================================================
+   ARCHIVEREPSS — winter.css  (zimowy motyw, ładowany po style.css)
+   Aby wyłączyć motyw po sezonie: usuń <link> do winter.css
+   oraz <script src="winter.js"> z index.html.
+   ============================================================ */
+:root {
+  --bg: #07111e;
+  --surface: rgba(18, 32, 52, 0.62);
+  --surface-2: rgba(24, 42, 66, 0.78);
+  --border-glass: rgba(214, 240, 255, 0.09);
+  --text: #eef6fb;
+  --text-muted: #8fa6bd;
+  --accent: #5aa9e6;
+  --accent-2: #d6f0ff;
+  --radius-lg: 18px;
+  --font-display: 'Bricolage Grotesque', 'Inter', -apple-system, sans-serif;
+  --font-body: 'Instrument Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --frost: #d6f0ff;
+  --ice: #a9d6f5;
+  --glacier: #5aa9e6;
+  --cranberry: #e0605c;
+}
+html { background: var(--bg); }
+body { font-family: var(--font-body); color: var(--text); }
+::selection { background: rgba(169, 214, 245, 0.35); color: #fff; }
+:focus-visible { outline: 2px solid var(--ice); outline-offset: 2px; }
+::-webkit-scrollbar-track { background: #07111e; }
+::-webkit-scrollbar-thumb { background: #1d3350; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #2a4a70; }
+
+/* Tło: nocne niebo z delikatną zorzą */
+body::before {
+  background:
+    radial-gradient(ellipse 900px 520px at 78% -8%, rgba(120, 200, 190, 0.16), transparent 62%),
+    radial-gradient(ellipse 1100px 700px at 12% 0%, rgba(90, 169, 230, 0.20), transparent 58%),
+    radial-gradient(ellipse 900px 500px at 50% 108%, rgba(214, 240, 255, 0.07), transparent 65%),
+    linear-gradient(180deg, #0a1930 0%, #07111e 55%);
+}
+
+/* Śnieg */
+#snowCanvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+
+/* Typografia nagłówków */
+.home-title, .home-section-title, .home-featured-title, .qc-modal-header h2,
+.seller-card-name, .outfit-card-title { font-family: var(--font-display); }
+.home-title {
+  font-weight: 700; letter-spacing: -2.6px; line-height: 1;
+  background: linear-gradient(180deg, #ffffff 25%, #b9dcf3 100%);
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  text-shadow: none; filter: drop-shadow(0 6px 28px rgba(90, 169, 230, 0.28));
+}
+.home-title-accent {
+  background: none; -webkit-text-fill-color: inherit; color: inherit; font-style: normal;
+}
+.home-section-title { font-weight: 700; letter-spacing: -0.8px; }
+.home-subtitle { color: #9bb2c8; }
+.home-eyebrow { text-transform: none; letter-spacing: 0.02em; font-size: 13px; font-weight: 600; color: var(--ice); }
+.home-eyebrow-line { background: linear-gradient(90deg, var(--ice), transparent); }
+.agent-banner-partner { text-transform: none; letter-spacing: 0.02em; }
+
+/* Nawigacja jak szron na szybie */
+.navbar {
+  background: rgba(11, 22, 38, 0.6);
+  border: 1px solid rgba(214, 240, 255, 0.1);
+  box-shadow: 0 10px 40px rgba(2, 8, 18, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+}
+.nav-link { font-family: var(--font-body); font-size: 13px; }
+.nav-link:hover { color: #fff !important; }
+.nav-link.active {
+  color: #fff !important;
+  background: linear-gradient(135deg, rgba(169, 214, 245, 0.18), rgba(214, 240, 255, 0.05));
+  border-color: rgba(169, 214, 245, 0.35);
+}
+.brand-logo svg { filter: drop-shadow(0 0 14px rgba(169, 214, 245, 0.35)); }
+
+/* Banery */
+.promo-banner-inner {
+  background: linear-gradient(135deg, rgba(90, 169, 230, 0.14), rgba(224, 96, 92, 0.09));
+  border: 1px solid rgba(169, 214, 245, 0.22);
+}
+.promo-banner-code { background: rgba(224, 96, 92, 0.16); color: #ff9a96; border-color: rgba(224, 96, 92, 0.3); }
+.agent-banner-inner { border-color: rgba(214, 240, 255, 0.1); }
+
+/* Hero: karta wyróżniona w stylu lodu */
+.home-featured-slide.slide-purple,
+.home-featured-slide.slide-deal { background: linear-gradient(140deg, #0e2340 0%, #17365a 48%, #24507a 100%); }
+.home-featured-card { box-shadow: 0 30px 70px rgba(2, 8, 18, 0.55), 0 0 0 1px rgba(214, 240, 255, 0.12); }
+.home-search-wrapper {
+  background: rgba(15, 27, 45, 0.78);
+  border-color: rgba(169, 214, 245, 0.2);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+.home-search-wrapper:focus-within { border-color: rgba(169, 214, 245, 0.6); box-shadow: 0 0 0 4px rgba(169, 214, 245, 0.1); }
+.home-search-btn { color: #fff; }
+.home-quick-tag { background: rgba(214, 240, 255, 0.04); border-color: rgba(214, 240, 255, 0.12); }
+.home-quick-tag:hover { background: rgba(169, 214, 245, 0.14); border-color: rgba(169, 214, 245, 0.4); }
+
+/* Sekcje: bez numeracji (treść nie jest sekwencją) */
+.home-section-num, .home-section-eyebrow { display: none; }
+.home-section { border-top: 1px solid rgba(214, 240, 255, 0.08); }
+.home-section-link { border-color: rgba(214, 240, 255, 0.14); }
+
+/* Karty produktów */
+.product-card, .featured-card, .slider-item {
+  border-radius: var(--radius-lg);
+  border-color: rgba(214, 240, 255, 0.1);
+  box-shadow: 0 8px 28px rgba(2, 8, 18, 0.45);
+}
+.product-card:hover, .featured-card:hover, .slider-item:hover {
+  border-color: rgba(169, 214, 245, 0.55);
+  box-shadow: 0 24px 50px rgba(2, 8, 18, 0.6), 0 0 36px rgba(169, 214, 245, 0.14);
+}
+.product-overlay { background: linear-gradient(to top, rgba(0, 0, 0, 0.82) 0%, rgba(0, 0, 0, 0.28) 38%, transparent 62%); }
+.product-title { font-family: var(--font-display); font-weight: 600; }
+.product-category-label, .product-price-pln { color: #9bb2c8; }
+.product-tag {
+  background: linear-gradient(135deg, #2a73b8, #4a97d8);
+  border: 0; color: #ffffff;
+  text-transform: none; letter-spacing: 0.01em; font-weight: 700; font-size: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+.product-tag.best, .product-tag.promoted { background: linear-gradient(135deg, #d4af37, #f5d76e); color: #0a0a0a; }
+.product-tag.new { background: linear-gradient(135deg, #34d399, #6ee7b7); color: #0a0a0a; }
+.product-tag.budget { background: linear-gradient(135deg, #2dd4bf, #5eead4); color: #0a0a0a; }
+.zoom-icon { background: rgba(30, 100, 165, 0.92); }
+
+/* Filtry, chipsy, pola */
+.category-chip, .seller-filter-chip { background: rgba(214, 240, 255, 0.04); border-color: rgba(214, 240, 255, 0.11); }
+.category-chip:hover, .seller-filter-chip:hover { border-color: rgba(169, 214, 245, 0.4); color: #fff; }
+.product-search-input input, .filter-toggle-btn, .nav-search-inline input {
+  border-color: rgba(214, 240, 255, 0.12);
+}
+.product-search-input input:focus, .nav-search-inline input:focus { border-color: rgba(169, 214, 245, 0.55); }
+
+/* Modale */
+.agent-modal-card, .qc-modal-card { background: #0d1827; border-color: rgba(169, 214, 245, 0.2); }
+.mobile-menu { background: linear-gradient(180deg, #0b1626 0%, #0f1b2d 100%); }
+.mobile-menu-agent-btn { background: var(--frost); color: #07111e; }
+
+/* Stopka z górskim horyzontem pod śniegiem */
+.site-footer {
+  position: relative; margin-top: 120px; padding-top: 64px;
+  background: linear-gradient(180deg, #0d1b2f 0%, #08121f 100%);
+  border-top: 0; contain: none;
+}
+.site-footer::before {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 96px; pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201440%2096'%20preserveAspectRatio='none'%3E%3Cpath%20d='M0%2096%20V70%20L120%2050%20L220%2030%20L330%2056%20L430%2044%20L520%2018%20L640%2052%20L760%2040%20L900%2026%20L1020%2058%20L1100%2044%20L1200%2022%20L1320%2054%20L1440%2040%20V96z'%20fill='%230d1b2f'/%3E%3Cpath%20d='M220%2030%20L192%2036%20L210%2045%20L221%2040%20L234%2046%20L251%2037z%20M520%2018%20L495%2025%20L512%2034%20L524%2030%20L537%2037%20L554%2028z%20M900%2026%20L861%2030%20L883%2039%20L897%2036%20L913%2044%20L934%2035z%20M1200%2022%20L1172%2028%20L1190%2037%20L1203%2034%20L1216%2040%20L1234%2031z'%20fill='%23eef6fb'%20opacity='.92'/%3E%3C/svg%3E") center bottom / 100% 100% no-repeat;
+}
+.footer-community-title { font-family: var(--font-display); text-transform: none; letter-spacing: 0; font-size: 18px; }
+.footer-social-btn { border-color: rgba(214, 240, 255, 0.12); }
+.footer-social-btn:hover { border-color: rgba(169, 214, 245, 0.45); }
+
+/* Mniej ruchu, gdy system tego chce */
+@media (max-width: 900px) {
+  .home-title { letter-spacing: -1.8px; }
+  .site-footer { margin-top: 80px; }
+  .site-footer::before { height: 56px; }
+}
+
+/* Okienka wyboru języka / agenta */
+.popup-btn-v2, .agent-continue-btn, #agentContinueBtn { background: linear-gradient(135deg, #2a73b8, #4a97d8); color: #fff; }
+.agent-banner-inner { background: linear-gradient(135deg, rgba(15, 27, 45, 0.7), rgba(18, 42, 70, 0.5)); }
+
+/* Przełącznik śniegu */
+#snowToggle { transition: color .2s ease, opacity .2s ease, background .2s ease; }
+#snowToggle[aria-pressed="true"] { color: var(--frost); background: rgba(169, 214, 245, 0.14); border-color: rgba(169, 214, 245, 0.35); }
+#snowToggle[aria-pressed="false"] { opacity: 0.6; }
+#snowToggle svg { width: 16px; height: 16px; }

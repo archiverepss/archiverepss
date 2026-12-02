@@ -16789,7 +16789,7 @@ function showToast(msg) {
   const toast = document.createElement('div');
   toast.className = 'outfit-toast';
   toast.textContent = msg;
-  toast.style.cssText = 'position:fixed;bottom:30px;left:50%;transform:translateX(-50%) translateY(20px);background:rgba(16,18,36,0.95);backdrop-filter:blur(20px);border:1px solid rgba(124,92,255,0.4);color:#fff;padding:14px 24px;border-radius:12px;font-size:14px;font-weight:600;z-index:10000;opacity:0;transition:all 0.3s ease;box-shadow:0 12px 40px rgba(0,0,0,0.6);pointer-events:none;';
+  toast.style.cssText = 'position:fixed;bottom:30px;left:50%;transform:translateX(-50%) translateY(20px);background:rgba(16,18,36,0.95);backdrop-filter:blur(20px);border:1px solid rgba(90,169,230,0.4);color:#fff;padding:14px 24px;border-radius:12px;font-size:14px;font-weight:600;z-index:10000;opacity:0;transition:all 0.3s ease;box-shadow:0 12px 40px rgba(0,0,0,0.6);pointer-events:none;';
   document.body.appendChild(toast);
   requestAnimationFrame(() => {
     toast.style.opacity = '1';
@@ -17157,8 +17157,8 @@ function selectAgentButton(name) {
     const selectedCircle = name === 'usfans' ? usfansCircle : kakobuyCircle;
     
     if (selectedCircle) {
-        selectedCircle.style.borderColor = '#4AD4FF';
-        selectedCircle.innerHTML = '<div style="width: 10px; height: 10px; background: #4AD4FF; border-radius: 50%;"></div>';
+        selectedCircle.style.borderColor = '#d6f0ff';
+        selectedCircle.innerHTML = '<div style="width: 10px; height: 10px; background: #d6f0ff; border-radius: 50%;"></div>';
     }
   }
 }
@@ -17259,7 +17259,7 @@ function showToast(msg) {
   const toast = document.createElement('div');
   toast.className = 'outfit-toast';
   toast.textContent = msg;
-  toast.style.cssText = 'position:fixed;bottom:30px;left:50%;transform:translateX(-50%) translateY(20px);background:rgba(16,18,36,0.95);backdrop-filter:blur(20px);border:1px solid rgba(124,92,255,0.4);color:#fff;padding:14px 24px;border-radius:12px;font-size:14px;font-weight:600;z-index:10000;opacity:0;transition:all 0.3s ease;box-shadow:0 12px 40px rgba(0,0,0,0.6);pointer-events:none;';
+  toast.style.cssText = 'position:fixed;bottom:30px;left:50%;transform:translateX(-50%) translateY(20px);background:rgba(16,18,36,0.95);backdrop-filter:blur(20px);border:1px solid rgba(90,169,230,0.4);color:#fff;padding:14px 24px;border-radius:12px;font-size:14px;font-weight:600;z-index:10000;opacity:0;transition:all 0.3s ease;box-shadow:0 12px 40px rgba(0,0,0,0.6);pointer-events:none;';
   document.body.appendChild(toast);
   requestAnimationFrame(() => {
     toast.style.opacity = '1';
