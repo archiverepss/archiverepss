@@ -110,7 +110,7 @@ const products = [
     name: "AF1",
     category: "Shoes",
     price: "$33",
-    image: "https://drop-up.pl/cdn/shop/files/air-force-1-low-07-triple-white-drop-up.webp?v=1721894137",
+    image: "https://si.geilicdn.com/open1733523732-1234478995-610f0000019490b1b22c0aa0834c_1179_1179.jpg",
     linkKakobuy: "https://ikako.vip/mug7s",
     linkUsfans: "https://usfans.com/product/3/7783109456?ref=TX9V9N",
     tag: "BEST",
@@ -390,17 +390,6 @@ const products = [
     linkKakobuy: "https://ikako.vip/dzwbm",
     linkUsfans: "https://usfans.com/product/2/mhTCFDtTJv55cjynKTiQWnkSNMha_By5yquxORkrWS3hxYtlQdolig?ref=TX9V9N",
     tag: "APEXMADE",
-    rating: 5
-  },
-  {
-    name: "BALENCIAGA X UNDER ARMOUR HOODIE",
-    category: "Hoodies",
-    subcategory: "zip-ups",
-    price: "$36",
-    image: "https://si.geilicdn.com/wdseller1258568610-00c80000019abd91f8330a2102c5_1080_1080.jpg",
-    linkKakobuy: "https://ikako.vip/7wdhxf",
-    linkUsfans: "https://usfans.com/product/3/7619183000?ref=TX9V9N",
-    tag: "SATANMADE",
     rating: 5
   },
   {
@@ -5490,48 +5479,6 @@ const products = [
     rating: 5
   },
   {
-    name: "CHROME HEARTS LONGSLEEVE GREY WAFFLE",
-    category: "Tshirts",
-    subcategory: "longsleeve",
-    price: "$25.76",
-    image: "https://si.geilicdn.com/wdseller1405292126-4b3c000001985f8089250a23c286_2560_1934.jpg",
-    linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fusfans.com%2Fproduct%2F3%2F7786208490%3Fref%3DTX9V9N",
-    linkUsfans: "https://usfans.com/product/3/7786208490?ref=TX9V9N",
-    tag: "SQUIRTLE",
-    rating: 5
-  },
-  {
-    name: "CHROME HEARTS SHORTS",
-    category: "Shorts",
-    price: "$30.65",
-    image: "https://si.geilicdn.com/wdseller1405292126-4219000001992e33a1290a20e273_1290_1223.jpg",
-    linkKakobuy: "https://ikako.vip/9paad",
-    linkUsfans: "https://usfans.com/product/3/7786239962?ref=TX9V9N",
-    tag: "SQUIRTLE",
-    rating: 5
-  },
-  {
-    name: "BALENCIAGA SHORTS",
-    category: "Shorts",
-    price: "$22.50",
-    image: "https://si.geilicdn.com/wdseller1405292126-77ba00000193c4d808390a23047e_1290_1219.jpg",
-    linkKakobuy: "https://ikako.vip/9nkuj",
-    linkUsfans: "https://usfans.com/product/3/7786255704?ref=TX9V9N",
-    tag: "SQUIRTLE",
-    rating: 5
-  },
-  {
-    name: "CHROME HEARTS LONGSLEEVE WAFFLE BLACK",
-    category: "Tshirts",
-    subcategory: "longsleeve",
-    price: "$27.39",
-    image: "https://si.geilicdn.com/wdseller1405292126-64c400000195177b28790a2315ef_1290_1689.jpg",
-    linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fusfans.com%2Fproduct%2F3%2F7783183005%3Fref%3DTX9V9N",
-    linkUsfans: "https://usfans.com/product/3/7783183005?ref=TX9V9N",
-    tag: "SQUIRTLE",
-    rating: 5
-  },
-  {
     name: "VINTAGE CH HOODIE",
     category: "Hoodies",
     price: "$51",
@@ -5879,16 +5826,6 @@ const products = [
     linkKakobuy: "https://ikako.vip/6djzr",
     linkUsfans: "https://usfans.com/product/3/7808566625?ref=TX9V9N",
     tag: "ALIENSTUDIO",
-    rating: 5
-  },
-  {
-    name: "CYBERDOG TEE",
-    category: "Tshirts",
-    price: "$25.60",
-    image: "https://img.alicdn.com/bao/uploaded/i4/2220014592646/O1CN01imuU6l1VPv8W8WYl4_!!2220014592646.jpg",
-    linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1059536456241",
-    linkUsfans: "https://usfans.com/product/2/ICc-HFkCeEhNU3j7Umbwg1bfNs4Fd4J_ReWcDSq1Kxvr_Wgd5JDWshc?ref=TX9V9N",
-    tag: "SABER",
     rating: 5
   },
   {
@@ -6406,17 +6343,6 @@ const products = [
     linkKakobuy: "https://usfans.com/product/3/7790508049?ref=TX9V9N",
     linkUsfans: "https://usfans.com/product/3/7790508049?ref=TX9V9N",
     tag: "RANDOM",
-    rating: 5
-  },
-  {
-    name: "CH MATTYBOY LONGSLEEVE",
-    category: "Tshirts",
-    subcategory: "longsleeve",
-    price: "$30.80",
-    image: "https://si.geilicdn.com/wdseller1405292126-72c30000019a0c1c230f0a2395e9_1290_1223.jpg",
-    linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fshop1697270306.v.weidian.com%2Fitem.html%3FitemID%3D7786135548%26wfr%3Dc%26ifr%3Ditemdetail%26spider_token_alias%3D5e08%26spider_action%3Dto_detail_activity%26source%3Dgoods_home%26spider%3Dseller.new_item_detail._.1%26sfr%3Dapp",
-    linkUsfans: "https://usfans.com/product/3/7786135548?ref=TX9V9N",
-    tag: "SQUIRTLE",
     rating: 5
   },
   {
@@ -7455,16 +7381,6 @@ const products = [
     linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fusfans.com%2Fproduct%2F3%2F7665579001",
     linkUsfans: "https://usfans.com/product/3/7665579001?ref=TX9V9N",
     tag: "BUDGET",
-    rating: 5
-  },
-  {
-    name: "CHROME HEARTS CARPENTERS",
-    category: "Pants",
-    price: "$49.10",
-    image: "https://si.geilicdn.com/wdseller1258568610-3f9c00000197e5c637200a2303ee_1170_1560.jpg",
-    linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7806954071",
-    linkUsfans: "https://usfans.com/product/3/7806954071?ref=TX9V9N",
-    tag: "SATANMADE",
     rating: 5
   },
   {
@@ -8508,16 +8424,6 @@ const products = [
     linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1072105696140",
     linkUsfans: "https://usfans.com/product/2/OZccFJ7FTZzbxRvXJftiwrWdwoRTNWA58v1opEoa90lF0A4Bc6tlIc0?ref=TX9V9N",
     tag: "RANDOM",
-    rating: 5
-  },
-  {
-    name: "BALENCIAGA X NBA SHORTS",
-    category: "Shorts",
-    price: "$25.96",
-    image: "https://si.geilicdn.com/wdseller902062624543-0b010000019f03befeeb0a231316_1290_1134.jpg",
-    linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7783050034",
-    linkUsfans: "https://usfans.com/product/3/7783050034?ref=TX9V9N",
-    tag: "718",
     rating: 5
   },
   {
@@ -9591,16 +9497,6 @@ const products = [
     linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7637963237",
     linkUsfans: "https://usfans.com/product/3/7637963237?ref=TX9V9N",
     tag: "THUNDER",
-    rating: 5
-  },
-  {
-    name: "20471120 HYOMA CAT TEE",
-    category: "Tshirts",
-    price: "$31.42",
-    image: "https://si.geilicdn.com/wdseller1623957871-54970000019fbc7430120a81347d_1200_1200.jpg",
-    linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7816959457",
-    linkUsfans: "https://usfans.com/product/3/7816959457?ref=TX9V9N",
-    tag: "BDSS",
     rating: 5
   },
   {
