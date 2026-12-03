@@ -14947,7 +14947,7 @@ const featuredProducts = [];
 // ============================================
 // KONFIGURACJA
 // ============================================
-const CONFIG = Object.freeze({
+const CONFIG = ({
   QC_PROXY_URL: 'https://nameless-band-5b92.buzzbrief80.workers.dev/',
   IMAGE_PROXY: 'https://wsrv.nl/?url=',
   QC_MAX_IMAGES: 40,
@@ -14963,6 +14963,7 @@ const CONFIG = Object.freeze({
   PRODUCTS_PER_PAGE: 40,
   SLIDER_ITEMS: 30,
   USD_TO_PLN: 3.62,
+  RATE_ADJUST: 1.02, // mnożnik do dopasowania do kursu agenta (np. 1.03 = o 3% wyższy kurs)
   SEARCH_DEBOUNCE: 250,
   FILTER_DEBOUNCE: 120,
   EAGER_IMAGE_COUNT: 6,
@@ -17035,12 +17036,36 @@ function waitForImages(containerId) {
   });
 }
 
+/* Kurs USD -> PLN na żywo (NBP, tabela A, aktualizowana raz na dzień roboczy). Przy błędzie zostaje 3.62. */
+async function loadLiveRate() {
+  const KEY = 'usdPlnLive';
+  const MAX_AGE = 6 * 60 * 60 * 1000;
+  const apply = (mid) => {
+    if (isFinite(mid) && mid > 2 && mid < 8) CONFIG.USD_TO_PLN = mid * CONFIG.RATE_ADJUST;
+  };
+  try {
+    const cached = JSON.parse(localStorage.getItem(KEY) || 'null');
+    if (cached && Date.now() - cached.ts < MAX_AGE) { apply(cached.mid); return; }
+  } catch (e) {}
+  try {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 2500);
+    const res = await fetch('https://api.nbp.pl/api/exchangerates/rates/a/usd/?format=json', { signal: ctrl.signal });
+    clearTimeout(timer);
+    const mid = (await res.json()).rates[0].mid;
+    apply(mid);
+    try { localStorage.setItem(KEY, JSON.stringify({ mid: mid, ts: Date.now() })); } catch (e) {}
+  } catch (e) { console.warn('Kurs na żywo niedostępny, używam stałego:', CONFIG.USD_TO_PLN); }
+}
+
 async function initApp() {
   if (typeof products === 'undefined' || !Array.isArray(products)) {
     console.error('Brak tablicy "products"');
     hideGlobalLoader();
     return;
   }
+
+  await loadLiveRate();
 
   setupEventListeners();
   setupGridObserver();
