@@ -14179,6 +14179,120 @@ const products = [
     linkUsfans: "https://usfans.com/product/3/7855493115?ref=archivee",
     rating: 5
   },
+  {
+    name: "timberland x supreme",
+    category: "Shoes",
+    subcategory: "boots",
+    price: "$60.27",
+    image: "https://si.geilicdn.com/wdseller1745861162-12450000019aea7a7dd20a2315ef_1440_1442.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7780613859",
+    linkUsfans: "https://usfans.com/product/3/7780613859?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "timberland x supreme gz batch",
+    category: "Shoes",
+    subcategory: "boots",
+    price: "$58.59",
+    image: "https://si.geilicdn.com/pcitem2058600526-25c5000001a08d7bc6c40a2303ee_3024_3024.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7852670704",
+    linkUsfans: "https://usfans.com/product/3/7852670704?ref=archivee",
+    tag: "GZ",
+    rating: 5
+  },
+  {
+    name: "etheria jeans",
+    category: "Pants",
+    price: "$40.63",
+    image: "https://img.alicdn.com/bao/uploaded/i4/3708375797/O1CN01E820Fx4FtJK68fzM~crop,378,0,2268,3024~_!!3708375797.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1088742747384",
+    linkUsfans: "https://usfans.com/product/2/nqgTlT8ZFf-56mjNhGm6JgUPtgRLXDvXM0vpjMiQ-eOZUVYQkOdCkOs?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "agc zoom boots",
+    category: "Shoes",
+    subcategory: "boots",
+    price: "$38.51",
+    image: "https://si.geilicdn.com/open1850717273-1234478995-7d8a000001931019f08c0a239383_1080_1080.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7614453244",
+    linkUsfans: "https://usfans.com/product/3/7614453244?ref=archivee",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "Billie Eilish High",
+    category: "Shoes",
+    price: "$40.18",
+    image: "https://cbu01.alicdn.com/img/ibank/O1CN01xguUi22Iuz44eNhh0_!!2219129869347-0-cib.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fdetail.1688.com%2Foffer%2F977441831447.html",
+    linkUsfans: "https://usfans.com/product/1/977441831447?ref=archivee",
+    tag: "BUDGET",
+    rating: 5
+  },
+  {
+    name: "airmax tailwind x skepta",
+    category: "Shoes",
+    price: "$23.44",
+    image: "https://si.geilicdn.com/pcitem901931162197-22510000019a6cc766940a811411_1440_1440.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7614407394",
+    linkUsfans: "https://usfans.com/product/3/7614407394?ref=archivee",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "bleeod tee #1",
+    category: "Tshirts",
+    price: "$12.05",
+    image: "https://img.alicdn.com/bao/uploaded/i2/2212643669335/O1CN01L2q5fY2IpUPXPGzK1_!!2212643669335.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1046555570870",
+    linkUsfans: "https://usfans.com/product/2/tvyC-Rrd1gWaqCOvk3LjTJco3P7Bh4odb-9rAg2Mnv-zwtnzCJQpNIA?ref=archivee",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "bleood proganist tour tee",
+    category: "Tshirts",
+    price: "$12.07",
+    image: "https://img.alicdn.com/bao/uploaded/i4/2212643669335/O1CN01Ij3N872IpUQ1j1kF5_!!2212643669335.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1055879590520",
+    linkUsfans: "https://usfans.com/product/2/LytB4AnupgJOanUIa6NkVrgc_kT6H5IDazUFktab-wjeWryGKyUX0M4?ref=archivee",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "supreme 1994 crewneck",
+    category: "Hoodies",
+    subcategory: "sweaters",
+    price: "$30.14",
+    image: "https://media.usfans.com/upload/ori/2026/12/01/171003/0838e504-c83d-4f2b-ba00-2d6323d94fa6.jpg?x-oss-process=image/auto-orient,1/watermark,image_d2F0ZXJtYXJrLnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSxQXzIw,g_ne,x_1,y_20",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7909391447",
+    linkUsfans: "https://usfans.com/product/3/7909391447?ref=archivee",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "supreme horizontal knit",
+    category: "Hoodies",
+    subcategory: "sweaters",
+    price: "$30.14",
+    image: "https://kk-oss-wh-hk.kakobyy.com/whg/202612/02/2a69113606754e6424bce49acf583fb3.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7912363322",
+    linkUsfans: "https://usfans.com/product/3/7912363322?ref=archivee",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "rick owens sweater [budget]",
+    category: "Hoodies",
+    subcategory: "sweaters",
+    price: "$34.82",
+    image: "https://si.geilicdn.com/wdseller416138091-3fa2000001a0386fa1c50a20e273_1200_1200.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7840672486",
+    linkUsfans: "https://usfans.com/product/3/7840672486?ref=archivee",
+    tag: "BUDGET",
+    rating: 5
+  },
 ];
 
 // ============================================
