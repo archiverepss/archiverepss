@@ -14406,6 +14406,84 @@ const products = [
     linkUsfans: "https://usfans.com/product/2/NMg-QmIND7vaX5W08_xEUVgQb3foUHVWQkpv3lUcnCq1Hxyv0FlctRw?ref=archivee",
     rating: 5
   },
+  {
+    name: "burberry polo",
+    category: "Tshirts",
+    subcategory: "polo",
+    price: "$30.10",
+    image: "https://media.usfans.com/upload/ori/2026/12/04/132246/55819558-35f7-4107-9320-e82e0f808d4b.jpg?x-oss-process=image/auto-orient,1/watermark,image_d2F0ZXJtYXJrLnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSxQXzIw,g_ne,x_1,y_20",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7918343998",
+    linkUsfans: "https://usfans.com/product/3/7918343998?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "Shinka jeans",
+    category: "Pants",
+    price: "$60.20",
+    image: "https://si.geilicdn.com/pcitem2112068226-7066000001a1ede25baf0a23c3d8_1206_1178.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7904410153",
+    linkUsfans: "https://usfans.com/product/3/7904410153?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "maison margiela jeans",
+    category: "Pants",
+    price: "$55.75",
+    image: "https://img.alicdn.com/bao/uploaded/i1/1101571305/O1CN01hGc5oU1LVjhr3jfxP_!!1101571305.png",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D718406302167",
+    linkUsfans: "https://usfans.com/product/2/N2Lng_A77T8OhciNVQWZDpkmZB_9eLw3gHRQ9TwYMt2HLOrIIJ22BA?ref=archivee",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "exp5 camo shorts",
+    category: "Shorts",
+    price: "$29.93",
+    image: "https://si.geilicdn.com/wdseller211957776-5f04000001a16445b8790a23012d_2560_2560.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7878421475",
+    linkUsfans: "https://usfans.com/product/3/7878421475?ref=archivee",
+    tag: "HOTDOG",
+    rating: 5
+  },
+  {
+    name: "nike x stussy shorts",
+    category: "Shorts",
+    price: "$15.05",
+    image: "https://media.usfans.com/upload/ori/2026/09/28/194515/c94005e5-07f8-4860-860d-4a7596cf0087.jpg?x-oss-process=image/auto-orient,1/watermark,image_d2F0ZXJtYXJrLnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSxQXzIw,g_ne,x_1,y_20",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7710951380",
+    linkUsfans: "https://usfans.com/product/3/7710951380?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "alurehope skull hoodie",
+    category: "Hoodies",
+    price: "$36.62",
+    image: "https://si.geilicdn.com/wdseller211957776-7386000001a1f48161890aa10350_1179_1179.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7906210429",
+    linkUsfans: "https://usfans.com/product/3/7906210429?ref=archivee",
+    tag: "HOTDOG",
+    rating: 5
+  },
+  {
+    name: "whateenv hoodie",
+    category: "Hoodies",
+    price: "$38.29",
+    image: "https://si.geilicdn.com/wdseller1433625426-6565000001a22bff0d450a22c174_2600_2602.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7920995160",
+    linkUsfans: "https://usfans.com/product/3/7920995160?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "rick owens gimp hoodie",
+    category: "Hoodies",
+    subcategory: "zip-ups",
+    price: "$56.73",
+    image: "https://media.usfans.com/upload/ori/2026/11/04/115431/b2fd0c82-4fd8-4e50-b17f-6127153744ff.jpg?x-oss-process=image/auto-orient,1/watermark,image_d2F0ZXJtYXJrLnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSxQXzIw,g_ne,x_1,y_20",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1074440670382",
+    linkUsfans: "https://usfans.com/product/2/a9o3vJiFrMhwqneqVVA5l26PEImOqLhyz8at0wbTf1F7D4MrWyQpGqw?ref=archivee",
+    tag: "BEST/RICHBRO",
+    rating: 5
+  },
 ];
 
 // ============================================
