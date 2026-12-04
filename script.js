@@ -14293,6 +14293,119 @@ const products = [
     tag: "BUDGET",
     rating: 5
   },
+  {
+    name: "supreme puffer",
+    category: "Jackets",
+    subcategory: "puffer",
+    price: "$72.30",
+    image: "https://media.usfans.com/upload/ori/2026/12/04/152301/a20cebe4-1970-4069-a52f-88d8dc0719e1.jpg?x-oss-process=image/auto-orient,1/watermark,image_d2F0ZXJtYXJrLnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSxQXzIw,g_ne,x_1,y_20",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1101248651362",
+    linkUsfans: "https://usfans.com/product/2/zxoyQBr6h8H2rnxjCy--NsTBu9ZhMWduXSzvvCwV5nTr4sZcEWccFFI?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "Ucantbelikeme puffer",
+    category: "Jackets",
+    price: "$118.25",
+    image: "https://img.alicdn.com/bao/uploaded/i1/2213014476800/O1CN01vnbZkGNklCI2R3yK_!!2213014476800.png",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1081220075212",
+    linkUsfans: "https://usfans.com/product/2/GNWtefAgF_Nr6idZtPAiI27GAc8otz-ajgiAowsrrFnBUlhyWFAanbc?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "pccvision puffer",
+    category: "Jackets",
+    subcategory: "puffer",
+    price: "$111.97",
+    image: "https://img.alicdn.com/bao/uploaded/i4/321670946/O1CN012YxQ5XCkutD8hIWS_!!321670946.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1085283395952",
+    linkUsfans: "https://usfans.com/product/2/lFQZN0Eb3_qVVLHMWJxWoY_t1ld8nnWZluL3D3bZ3IFLfuRm07FUgbQ?ref=archivee",
+    tag: "PCCVISION",
+    rating: 5
+  },
+  {
+    name: "protocol index jacket",
+    category: "Jackets",
+    price: "$56.21",
+    image: "https://img.alicdn.com/bao/uploaded/i4/2215792313733/O1CN01Ie1peE1dRldJ9XQkg_!!2215792313733.png",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1016977748981",
+    linkUsfans: "https://usfans.com/product/2/jRraGRbRZWr3mz7y23qzntYfWjANPAz8Bgnt5eniE16rhuK0MHTACOg?ref=archivee",
+    tag: "TABBER",
+    rating: 5
+  },
+  {
+    name: "ERL Belt",
+    category: "Belts",
+    subcategory: "belts",
+    price: "$33.44",
+    image: "https://img.alicdn.com/bao/uploaded/i4/4075313101/O1CN01CfB8nW1YmJHb9Yu6p_!!4075313101.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D966291213474",
+    linkUsfans: "https://usfans.com/product/2/eLlnC1ksrag1ttM_F7jn-zBnfGbgRCrIpd6YqEYefKvYAO7ZGytmGQ?ref=archivee",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "Chanel reversible belt",
+    category: "Belts",
+    subcategory: "belts",
+    price: "$34.26",
+    image: "https://img.alicdn.com/bao/uploaded/i3/3550899246/O1CN01t15xGKM33BH2RogB~crop,177,0,852,1137~_!!3550899246.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1073963814524",
+    linkUsfans: "https://usfans.com/product/2/hys7RsILQrBMiDBZe309va0ExJnhGrBYN_q7a_Jt_Gu094VcrrmNSV4?ref=archivee",
+    tag: "APEXMADE",
+    rating: 5
+  },
+  {
+    name: "fyredwrld red belt",
+    category: "Belts",
+    subcategory: "belts",
+    price: "$30.43",
+    image: "https://img.alicdn.com/bao/uploaded/i4/3324545123/O1CN01cqARvr1niOB29da8r_!!3324545123.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1040584147933",
+    linkUsfans: "https://usfans.com/product/2/G6r7JzELB5YQzKuYcQ-dvHiYsvjDNhKB266-yUxYmDYJHqDoozIGQvs?ref=archivee",
+    tag: "FYREDWRLD",
+    rating: 5
+  },
+  {
+    name: "prada socks (38-46)",
+    category: "Underwear",
+    price: "$4.27",
+    image: "https://si.geilicdn.com/open1847561709-1234478995-474900000196395a92a20a22d249_800_800.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7615230993",
+    linkUsfans: "https://usfans.com/product/3/7615230993?ref=archivee",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "balenciaga track #2",
+    category: "Shoes",
+    price: "$66.92",
+    image: "https://si.geilicdn.com/wdseller1745861162-0b270000019d88c16ea90a23057e_1176_1568.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7783511012",
+    linkUsfans: "https://usfans.com/product/3/7783511012?ref=archivee",
+    tag: "VG = BEST",
+    rating: 5
+  },
+  {
+    name: "margiela future furry",
+    category: "Shoes",
+    price: "$133.68",
+    image: "https://si.geilicdn.com/wdseller1512790670-4424000001a0c832a9050a23038e_1206_1698.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7860989992",
+    linkUsfans: "https://usfans.com/product/3/7860989992?ref=archivee",
+    tag: "VOVO",
+    rating: 5
+  },
+  {
+    name: "maison margiela cuban chain links",
+    category: "Shoes",
+    subcategory: "boots",
+    price: "$111.92",
+    image: "https://img.alicdn.com/bao/uploaded/i2/1101571305/O1CN010ob7c5OIkwE2jBrn_!!1101571305.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1102278844036",
+    linkUsfans: "https://usfans.com/product/2/NMg-QmIND7vaX5W08_xEUVgQb3foUHVWQkpv3lUcnCq1Hxyv0FlctRw?ref=archivee",
+    rating: 5
+  },
 ];
 
 // ============================================
