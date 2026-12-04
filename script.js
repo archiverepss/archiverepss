@@ -14476,9 +14476,8 @@ const products = [
   {
     name: "rick owens gimp hoodie",
     category: "Hoodies",
-    subcategory: "zip-ups",
     price: "$56.73",
-    image: "https://media.usfans.com/upload/ori/2026/11/04/115431/b2fd0c82-4fd8-4e50-b17f-6127153744ff.jpg?x-oss-process=image/auto-orient,1/watermark,image_d2F0ZXJtYXJrLnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSxQXzIw,g_ne,x_1,y_20",
+    image: "./items/rgh.webp",
     linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1074440670382",
     linkUsfans: "https://usfans.com/product/2/a9o3vJiFrMhwqneqVVA5l26PEImOqLhyz8at0wbTf1F7D4MrWyQpGqw?ref=archivee",
     tag: "BEST/RICHBRO",
