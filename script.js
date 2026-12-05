@@ -157,16 +157,6 @@ const products = [
     rating: 5
   },
   {
-    name: "KOBE 6",
-    category: "Shoes",
-    price: "$70",
-    image: "https://si.geilicdn.com/wdseller1800766149-2794000001953e97c7b60a2305d8_2560_2560.jpg",
-    linkKakobuy: "https://ikako.vip/9hmbf",
-    linkUsfans: "https://usfans.com/product/3/7080344125?ref=TX9V9N",
-    tag: "BEST",
-    rating: 5
-  },
-  {
     name: "AIR MAX 95 X CORTEIZ",
     category: "Shoes",
     price: "$32-37",
@@ -215,16 +205,6 @@ const products = [
     linkUsfans: "https://usfans.com/product/3/7242663953?ref=TX9V9N",
     tag: "BAYMAX",
     rating: 4
-  },
-  {
-    name: "BOWER ERD MY ROLE IN THE HISTORY OF WAR",
-    category: "Tshirts",
-    price: "$17",
-    image: "http://img.alicdn.com/imgextra/i1/2215800851954/O1CN018QAVxk1QIyyNrFm9j_!!2215800851954.jpg",
-    linkKakobuy: "https://ikako.vip/b769n",
-    linkUsfans: "https://usfans.com/product/2/904207049022?ref=TX9V9N",
-    tag: "暗号made",
-    rating: 5
   },
   {
     name: "NUMBER NINE NECKLACE TEE (LMYER)",
@@ -1021,16 +1001,6 @@ const products = [
     image: "https://si.geilicdn.com/wdseller1746487736-199f00000199e306c9f50a23041a_1179_1179.jpg",
     linkKakobuy: "https://ikako.vip/ph9jr",
     linkUsfans: "https://usfans.com/product/3/7573186226?ref=TX9V9N",
-    tag: "HOTDOG",
-    rating: 5
-  },
-  {
-    name: "AKIMBO BLACK HOODIE",
-    category: "Hoodies",
-    price: "$29",
-    image: "https://media.usfans.com/2026/08/20/133310/80cfd9b9-60f0-4217-a6e5-50d7ee990f8a.jpg",
-    linkKakobuy: "https://ikako.vip/yjdtx",
-    linkUsfans: "https://usfans.com/product/2/7YapqXXzAeCZqYZ7fs6nc7h2472DLJOTFHPODkRUqbstlT7Kn-zANg?ref=TX9V9N",
     tag: "HOTDOG",
     rating: 5
   },
@@ -1859,46 +1829,6 @@ const products = [
     rating: 5
   },
   {
-    name: "BPM WASHED SHORTS",
-    category: "Shorts",
-    price: "$29",
-    image: "https://kako-alosshk-pic.kakobuy.com/whg/202507/19/91f12c173cca026989a4ea6afcf5820f.jpg",
-    linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fshop1621342910.v.weidian.com%2Fitem.html%3FitemID%3D7342141752&affcode=archivee",
-    linkUsfans: "https://usfans.com/product/3/7342141752?ref=TX9V9N",
-    tag: "HOTDOG",
-    rating: 5
-  },
-  {
-    name: "BPM SUN LOGO SHORTS",
-    category: "Shorts",
-    price: "$21.16",
-    image: "https://kako-alosshk-pic.kakobuy.com/whg/202603/16/fbce57d171dc0586f469c928d5baa681.jpg",
-    linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fshop1621342910.v.weidian.com%2Fitem.html%3FitemID%3D7490154691&affcode=archivee",
-    linkUsfans: "https://usfans.com/product/3/7490154691?ref=TX9V9N",
-    tag: "HOTDOG",
-    rating: 5
-  },
-  {
-    name: "BPM BLACK DENIM SHORTS",
-    category: "Shorts",
-    price: "$27.43",
-    image: "https://kako-alosshk-pic.kakobuy.com/whg/202603/27/3da68e9be909cb9a633a12e0dba08f67.jpg",
-    linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fshop1621342910.v.weidian.com%2Fitem.html%3FitemID%3D7342496656&affcode=archivee",
-    linkUsfans: "https://usfans.com/product/3/7342496656?ref=TX9V9N",
-    tag: "HOTDOG",
-    rating: 5
-  },
-  {
-    name: "BPM GRAY SHORTS",
-    category: "Shorts",
-    price: "$21.16",
-    image: "https://kako-alosshk-pic.kakobuy.com/whg/202603/2/05749b43cd3f94f01d387aea9aab0c2c.jpg",
-    linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fshop1621342910.v.weidian.com%2Fitem.html%3FitemID%3D7341453361&affcode=archivee",
-    linkUsfans: "https://usfans.com/product/3/7341453361?ref=TX9V9N",
-    tag: "HOTDOG",
-    rating: 5
-  },
-  {
     name: "DERSCHUTZE SHORTS",
     category: "Shorts",
     price: "$25.86",
@@ -2129,16 +2059,6 @@ const products = [
     rating: 4
   },
   {
-    name: "CP COMPANY BEANIE",
-    category: "Belts",
-    subcategory: "beanie",
-    price: "$13",
-    image: "https://kako-alosshk-pic.kakobuy.com/whg/202603/1/c51e13567bf2ae0bd3a592b1bb8b6a7c.jpg",
-    linkKakobuy: "https://ikako.vip/vf5qn",
-    tag: "CPREPS / BEST",
-    rating: 5
-  },
-  {
     name: "ARCTERYX BEANIE",
     category: "Belts",
     subcategory: "beanie",
@@ -2244,39 +2164,6 @@ const products = [
     image: "https://si.geilicdn.com/open1621840505-1234478995-17220000018f588c067d0a8115b5_1440_1920.jpg",
     linkKakobuy: "https://ikako.vip/retz6",
     linkUsfans: "https://usfans.com/product/3/7237657869?ref=TX9V9N",
-    tag: "K8 / BEST",
-    rating: 5
-  },
-  {
-    name: "FERRAGAMO BELTS",
-    category: "Belts",
-    subcategory: "belts",
-    price: "$36",
-    image: "https://si.geilicdn.com/weidian1860614617-0a6a00000199460a11c90a23047e_1440_1920.jpg",
-    linkKakobuy: "https://ikako.vip/vny7g",
-    linkUsfans: "https://usfans.com/product/3/7551041964?ref=TX9V9N",
-    tag: "K8 / BEST",
-    rating: 5
-  },
-  {
-    name: "FERRAGAMO BELTS",
-    category: "Belts",
-    subcategory: "belts",
-    price: "$36",
-    image: "https://si.geilicdn.com/weidian1860614617-7f580000019889a6820b0a230115_1440_1920.jpg",
-    linkKakobuy: "https://ikako.vip/348by",
-    linkUsfans: "https://usfans.com/product/3/7521850089?ref=TX9V9N",
-    tag: "K8 / BEST",
-    rating: 5
-  },
-  {
-    name: "FERRAGAMO BELTS",
-    category: "Belts",
-    subcategory: "belts",
-    price: "$36",
-    image: "https://si.geilicdn.com/weidian1860614617-7827000001910c0052160a23057e_1440_1920.jpg",
-    linkKakobuy: "https://ikako.vip/b6jygq",
-    linkUsfans: "https://usfans.com/product/3/7237693869?ref=TX9V9N",
     tag: "K8 / BEST",
     rating: 5
   },
@@ -2646,16 +2533,6 @@ const products = [
     linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fft%3Dt%26id%3D974788342665&affcode=archivee",
     linkUsfans: "https://usfans.com/product/2/c5ZfooOLwKlPlGXfS4EAEzG2UgsMqOaeKbIsAVGEtmpmmzF9af1xBg?ref=TX9V9N",
     tag: "REPBROS / BEST",
-    rating: 5
-  },
-  {
-    name: "CORTEIZ X BBK ROYALE ZIP UP HOODIE",
-    category: "Hoodies",
-    price: "$39",
-    image: "https://kako-alosshk-pic.kakobuy.com/whg/202601/29/9ba1aab474da34577ab50582277951da.jpg",
-    linkKakobuy: "https://ikako.vip/3hu3p",
-    linkUsfans: "https://usfans.com/product/3/7653809265?ref=TX9V9N",
-    tag: "GOAT / BEST",
     rating: 5
   },
   {
@@ -5470,15 +5347,6 @@ const products = [
     rating: 4
   },
   {
-    name: "BALENCIAGA X UA SHORTS",
-    category: "Shorts",
-    price: "$24.13",
-    image: "https://si.geilicdn.com/wdseller1405292126-3a04000001978dce998a0a2102b1_1290_1197.jpg",
-    linkUsfans: "https://usfans.com/product/3/7786198628?ref=TX9V9N",
-    tag: "SQUIRTLE",
-    rating: 5
-  },
-  {
     name: "VINTAGE CH HOODIE",
     category: "Hoodies",
     price: "$51",
@@ -5862,17 +5730,6 @@ const products = [
     rating: 5
   },
   {
-    name: "HYDROGEN POLO",
-    category: "Tshirts",
-    subcategory: "polo",
-    price: "$15.52",
-    image: "https://img.alicdn.com/bao/uploaded/i1/99635133/O1CN01uOlPU31nmy9BhhzwW_!!99635133.jpg",
-    linkKakobuy: "https://ikako.vip/y6zrp",
-    linkUsfans: "https://usfans.com/product/2/_L1zHBSseF4r48POsSTmNjhUWz--y_KS2K0mlSBPjrBZSxCF-MulmX0?ref=TX9V9N",
-    tag: "RANDOM",
-    rating: 5
-  },
-  {
     name: "SPIDER WEB PANTS",
     category: "Pants",
     price: "$46.60",
@@ -6134,32 +5991,12 @@ const products = [
     rating: 5
   },
   {
-    name: "ALO SHORTS",
-    category: "Shorts",
-    price: "$15.08",
-    image: "https://si.geilicdn.com/wdseller1489596767-5bd600000193dd2462910a20e2c5_1024_1024.jpg",
-    linkKakobuy: "https://usfans.com/product/3/7326662149?ref=TX9V9N",
-    linkUsfans: "https://usfans.com/product/3/7326662149?ref=TX9V9N",
-    tag: "RANDOM",
-    rating: 5
-  },
-  {
     name: "ALO TEE",
     category: "Tshirts",
     price: "$15.55",
     image: "https://si.geilicdn.com/wdseller1489596767-3b2800000195d4e08b9d0a2304aa_800_800.jpg",
     linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fusfans.com%2Fproduct%2F3%2F7433632753%3Fref%3DTX9V9N",
     linkUsfans: "https://usfans.com/product/3/7433632753?ref=TX9V9N",
-    tag: "RANDOM",
-    rating: 5
-  },
-  {
-    name: "ALO HOODIE",
-    category: "Hoodies",
-    price: "$26.14",
-    image: "https://media.usfans.com/2026/07/16/184953/742697b4-d253-4345-be3f-ba628da0c5e1.jpg",
-    linkKakobuy: "https://usfans.com/product/3/3649172715?ref=TX9V9N",
-    linkUsfans: "https://usfans.com/product/3/3649172715?ref=TX9V9N",
     tag: "RANDOM",
     rating: 5
   },
@@ -6583,17 +6420,6 @@ const products = [
     linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D998807955538",
     linkUsfans: "https://usfans.com/product/2/6mJCee9fzgv3JKMLxvq8FCqyTbmCUfPpbrSByjCIWGkuylZtkDACQQ",
     tag: "BDSS",
-    rating: 5
-  },
-  {
-    name: "HYOMA CREWNECK",
-    category: "Hoodies",
-    subcategory: "sweaters",
-    price: "$65.36",
-    image: "https://si.geilicdn.com/wdseller1977061622-19940000019f4702a0770a2304aa_765_1024.jpg",
-    linkKakobuy: "https://usfans.com/product/3/7804251369?ref=TX9V9N",
-    linkUsfans: "https://usfans.com/product/3/7804251369?ref=TX9V9N",
-    tag: "DAGGER / BEST",
     rating: 5
   },
   {
@@ -8225,17 +8051,6 @@ const products = [
     rating: 5
   },
   {
-    name: "DRAGON POLO",
-    category: "Tshirts",
-    subcategory: "polo",
-    price: "$17.26",
-    image: "https://media.usfans.com/2026/07/25/151152/4c8f637d-f5bb-4fec-9c1a-cf249217baf0.jpg",
-    linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1053378923246",
-    linkUsfans: "https://usfans.com/product/2/mrG7gLHAxYd8OWvfUsJyxJtxFwxOvTUc1uxuQfBKWVqXH25FDOFQa3M?ref=TX9V9N",
-    tag: "RANDOM",
-    rating: 5
-  },
-  {
     name: "BALENCIAGA LOOP POLO",
     category: "Tshirts",
     subcategory: "polo",
@@ -8294,16 +8109,6 @@ const products = [
     linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D848401729469",
     linkUsfans: "https://usfans.com/product/2/WXrDCxnJPuOa8IytUCHVVPsA45E1bCeAWT-PkotmOILRBrQlgyI1ww?ref=TX9V9N",
     tag: "BADMOODCLUB",
-    rating: 5
-  },
-  {
-    name: "EVISU JEANS [BUDGET]",
-    category: "Pants",
-    price: "$20.71",
-    image: "https://media.usfans.com/2026/08/17/203751/cc2e3021-23a2-4a7e-b2a9-aecafa80c60a.jpg",
-    linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D719193134814",
-    linkUsfans: "https://usfans.com/product/2/5TgsZbybhwxEv6uyWEeuHaO3x6OC_Fpm39BZjUF_aZZWe2LQHH6hVw?ref=TX9V9N",
-    tag: "BUDGET",
     rating: 5
   },
   {
