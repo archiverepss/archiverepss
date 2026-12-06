@@ -14943,7 +14943,7 @@ const featuredProducts = [];
 // KONFIGURACJA
 // ============================================
 const CONFIG = ({
-  QC_PROXY_URL: 'https://nameless-band-5b92.buzzbrief80.workers.dev/',
+  QC_PROXY_URL: 'https://tst.buzzbrief80.workers.dev/',
   IMAGE_PROXY: 'https://wsrv.nl/?url=',
   QC_MAX_IMAGES: 40,
   QC_INITIAL_IMAGES: 12,
@@ -17139,6 +17139,10 @@ const PD_I18N = {
     openIn: 'Open in', chooseAgent: 'Choose agent', zoom: 'Zoom image', qcJump: 'Jump to QC photos', close: 'Close'
   }
 };
+PD_I18N.pl.colorMatch = 'Dopasowanie kolorów'; PD_I18N.pl.sizeLbl = 'Rozmiar'; PD_I18N.pl.photosN = 'zdjęć';
+PD_I18N.en.colorMatch = 'Color matching'; PD_I18N.en.sizeLbl = 'Size'; PD_I18N.en.photosN = 'photos';
+PD_I18N.pl.sellerImgs = 'Zdjęcia od sprzedawcy'; PD_I18N.en.sellerImgs = 'Seller images'; PD_I18N.pl.sizeChart = 'Tabela rozmiarów'; PD_I18N.pl.more = 'więcej'; PD_I18N.pl.less = 'Zwiń'; PD_I18N.pl.qcFor = 'QC dla koloru'; PD_I18N.pl.showAllQc = 'Pokaż wszystkie';
+PD_I18N.en.sizeChart = 'Size chart'; PD_I18N.en.more = 'more'; PD_I18N.en.less = 'Less'; PD_I18N.en.qcFor = 'QC for color'; PD_I18N.en.showAllQc = 'Show all';
 const PD_AGENTS = {
   usfans: { name: 'USFans', field: 'linkUsfans' },
   kakobuy: { name: 'KakoBuy', field: 'linkKakobuy' }
@@ -17193,6 +17197,7 @@ function pdAgentIcon(key) {
   return '<span class="pd-agent-ico pd-agent-us"><img src="https://swagworld.eu/assets/usfans-DTQr6n0M.webp" alt="" referrerpolicy="no-referrer"></span>';
 }
 const PD_ICONS = {
+  ruler: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"/><path d="m14.5 12.5 2-2"/><path d="m11.5 9.5 2-2"/><path d="m8.5 6.5 2-2"/><path d="m17.5 15.5 2-2"/></svg>',
   back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>',
   dots: '<svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/></svg>',
   cam: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>',
@@ -17236,15 +17241,17 @@ function pdBuild() {
           '<div class="pd-price" id="pdPrice"></div>' +
           '<div class="pd-actions" id="pdActions"></div>' +
           '<div class="pd-stats" id="pdStats"></div>' +
+          '<div class="pd-variants" id="pdVariants"></div>' +
         '</div>' +
       '</div>' +
       '<div class="pd-sep"></div>' +
-      '<div id="pdAcc"></div>' +
       '<section class="pd-section" id="pdQcSection">' +
         '<h2 class="pd-h2"><span id="pdQcTitle"></span> <span class="pd-count" id="pdQcCount"></span></h2>' +
         '<div class="pd-qc-sources" id="pdQcSources"></div>' +
+        '<div class="pd-qc-note" id="pdQcNote" hidden></div>' +
         '<div class="pd-qc-grid" id="pdQcGrid"></div>' +
       '</section>' +
+      '<div id="pdAcc"></div>' +
       '<section class="pd-section" id="pdRelatedSection" hidden>' +
         '<h2 class="pd-h2" id="pdRelatedTitle"></h2>' +
         '<div class="pd-related-grid" id="pdRelatedGrid"></div>' +
@@ -17299,7 +17306,7 @@ function pdVarImg(u) {
   return sanitizeUrl(u) || '';
 }
 function pdExtractVariants(p, info) {
-  const out = { colors: [], sizes: [], demo: false };
+  const out = { colors: [], sizes: [], sizeChart: [], demo: false };
   const addColor = (label, image) => {
     label = String(label == null ? '' : label).trim().slice(0, 40);
     if (!label || out.colors.length >= 40) return;
@@ -17332,6 +17339,9 @@ function pdExtractVariants(p, info) {
       if (Array.isArray(vals)) {
         if (colorRe.test(key)) vals.forEach(v => addColor(labelOf(v), imageOf(v)));
         else if (sizeRe.test(key)) vals.forEach(v => addSize(labelOf(v)));
+        else if (vals.some(v => imageOf(v))) vals.forEach(v => addColor(labelOf(v), imageOf(v)));
+        else if (vals.length && vals.every(v => /^(\d{2,3}(\.\d)?|[2-4]?X{0,3}[SML]|XXS|XS|均码|F|ONE ?SIZE)$/i.test(String(labelOf(v)).trim()))) vals.forEach(v => addSize(labelOf(v)));
+        else vals.forEach(v => addColor(labelOf(v), imageOf(v)));
         return;
       }
       // forma: { color, size, image }
@@ -17342,6 +17352,15 @@ function pdExtractVariants(p, info) {
     });
   };
   [p, info].forEach(readDirect);
+  // rozmiarówka od sprzedawcy (zdjęcie/zdjęcia) — z workera (info.sizeChart) lub ręcznie (p.sizeChart)
+  [p, info].forEach(src => {
+    if (!src || typeof src !== 'object') return;
+    const sc = src.sizeChart || src.size_chart || src.sizeChartImages || src.sizeTable;
+    (Array.isArray(sc) ? sc : (sc ? [sc] : [])).forEach(x => {
+      const u = pdVarImg(typeof x === 'object' && x ? (x.url || x.image || x.img || '') : x);
+      if (u && out.sizeChart.length < 4 && !out.sizeChart.includes(u)) out.sizeChart.push(u);
+    });
+  });
   if (info && typeof info === 'object') {
     ['skus', 'sku', 'variants', 'options', 'props', 'specs', 'attributes'].forEach(k => readSkuList(info[k]));
   }
@@ -17369,15 +17388,292 @@ function pdRenderVariants(p, info) {
   pd.thumbs = [base];
   pd.activeThumb = 0;
   pdSetMain(base.src, false);
+  // zachowaj wybór użytkownika, jeśli warianty dojechały z workera już po kliknięciu
+  const selC = v.colors.find(c => c.label === pd.selColor);
+  if (!selC) pd.selColor = null; else if (selC.image) pdSetMain(selC.image, false);
+  if (pd.selSize && !v.sizes.includes(pd.selSize)) pd.selSize = null;
   const parts = [];
   if (pd.subLabel) parts.push('<span class="pd-chip">' + escapeHtml(pd.subLabel) + '</span>');
-  v.sizes.forEach(x => parts.push('<span class="pd-chip pd-size">' + escapeHtml(x) + '</span>'));
-  v.colors.forEach(c => parts.push('<span class="pd-chip">' + escapeHtml(c.label) + '</span>'));
   if (v.demo) parts.push('<span class="pd-demo-badge">' + escapeHtml(pdT('demo')) + '</span>');
   const chips = pd.el.querySelector('#pdChips');
   chips.innerHTML = parts.join('');
   chips.style.display = parts.length ? '' : 'none';
   pdRenderThumbs();
+  pdPaintVariants();
+}
+
+
+// ---------- COLOR MATCHING (grupy QC wg koloru) + ROZMIARY ----------
+(function pdInjectVariantCSS() {
+  if (document.getElementById('pdVariantCSS')) return;
+  const st = document.createElement('style');
+  st.id = 'pdVariantCSS';
+  st.textContent = `
+.pd-variants{margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08);display:flex;flex-direction:column;gap:14px}
+.pd-variants:empty{display:none}
+.pd-var-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 8px;min-height:26px}
+.pd-var-title{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(214,240,255,.5);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pd-var-title b{color:#5aa9e6;font-weight:700;margin-left:6px;letter-spacing:0;text-transform:none}
+.pd-var-count{font-size:11px;font-weight:700;color:rgba(214,240,255,.4)}
+.pd-var-tools{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.pd-var-list{position:relative;display:flex;flex-wrap:wrap;gap:8px;padding:3px;margin:-3px}
+.pd-var-colors.is-collapsed{max-height:90px;overflow:hidden}
+.pd-var-sizes.is-collapsed{max-height:38px;overflow:hidden}
+.pd-var-color{display:inline-flex;align-items:center;gap:8px;max-width:100%;height:38px;padding:4px 12px 4px 4px;border-radius:11px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.03);color:#e8f4ff;font-weight:600;font-size:12.5px;line-height:1;font-family:inherit;cursor:pointer;transition:border-color .18s,background .18s,box-shadow .18s}
+.pd-var-color:hover{border-color:rgba(90,169,230,.55);background:rgba(90,169,230,.08)}
+.pd-var-color.active{border-color:#5aa9e6;background:rgba(90,169,230,.18);box-shadow:0 0 0 3px rgba(90,169,230,.16)}
+.pd-var-thumb{flex:none;width:28px;height:28px;border-radius:7px;overflow:hidden;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#5aa9e6}
+.pd-var-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.pd-var-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:120px}
+.pd-var-size{min-width:38px;height:32px;padding:0 11px;border-radius:9px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.03);color:#e8f4ff;font-weight:600;font-size:12.5px;font-family:inherit;cursor:pointer;transition:border-color .18s,background .18s,box-shadow .18s}
+.pd-var-size:hover{border-color:rgba(90,169,230,.55);background:rgba(90,169,230,.08)}
+.pd-var-size.active{border-color:#5aa9e6;background:rgba(90,169,230,.22);color:#fff;box-shadow:0 0 0 3px rgba(90,169,230,.16)}
+.pd-var-more{display:inline-flex;margin-top:6px;border:0;background:none;color:#5aa9e6;font-weight:700;font-size:12px;font-family:inherit;cursor:pointer;padding:4px 2px}
+.pd-var-more[hidden]{display:none}
+.pd-var-more:hover{color:#a9d6f5}
+.pd-var-chart{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:8px;border:1px solid rgba(90,169,230,.35);background:rgba(90,169,230,.1);color:#a9d6f5;font-weight:700;font-size:11.5px;font-family:inherit;cursor:pointer;transition:background .18s,border-color .18s}
+.pd-var-chart svg{width:13px;height:13px}
+.pd-var-chart:hover{background:rgba(90,169,230,.2);border-color:#5aa9e6;color:#fff}
+.pd-qc-note{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:-4px 0 14px;padding:8px 12px;border-radius:12px;border:1px solid rgba(90,169,230,.3);background:rgba(90,169,230,.08);font-size:13px;color:var(--text-muted)}
+.pd-qc-note[hidden]{display:none}
+.pd-qc-note b{color:#fff}
+.pd-qc-note button{flex:none;border:0;background:none;color:#5aa9e6;font-weight:700;font-size:12.5px;font-family:inherit;cursor:pointer}
+#pdAcc{margin-top:26px}
+.pd-seller-imgs{display:flex;flex-direction:column;gap:10px;max-width:760px}
+.pd-seller-imgs img{width:100%;height:auto;border-radius:12px;background:rgba(255,255,255,.04);cursor:zoom-in}
+@media(max-width:600px){.pd-var-name{max-width:100px}.pd-var-head{flex-wrap:wrap}}
+`;
+  document.head.appendChild(st);
+})();
+
+function pdGroupLabel(g) {
+  if (!g || typeof g !== 'object') return '';
+  const pick = (o) => {
+    if (!o || typeof o !== 'object') return '';
+    const keys = ['colorName', 'color', 'colour', 'variantName', 'variant', 'skuName', 'sku', 'spec', 'specName', 'propValue', 'name', 'title', 'label', 'groupName', 'group', 'option', 'value'];
+    for (const k of keys) {
+      const v = o[k];
+      if (typeof v === 'string' && v.trim()) return v.trim();
+      if (v && typeof v === 'object') { const inner = pick(v); if (inner) return inner; }
+    }
+    return '';
+  };
+  return pick(g) || pick(g.info) || pick(g.meta) || pick(g.sku) || '';
+}
+
+function pdExtractColorGroups(result) {
+  const out = [];
+  if (!result || !result.qcGroups) return out;
+  const fix = (u) => { u = String(u || '').trim(); if (u.startsWith('//')) u = 'https:' + u; return u; };
+  for (const src in result.qcGroups) {
+    const groups = result.qcGroups[src];
+    if (!Array.isArray(groups)) continue;
+    groups.forEach(g => {
+      if (!g || typeof g !== 'object') return;
+      const label = pdGroupLabel(g).slice(0, 60);
+      if (!label) return;
+      const photos = (Array.isArray(g.photos) ? g.photos : []).map(ph => fix(ph && (ph.url || ph))).filter(Boolean);
+      if (!photos.length) return;
+      const thumb = fix(g.thumbnail || g.thumb || g.cover || g.image || g.img || g.pic || g.picUrl) || photos[0];
+      const key = label.toLowerCase();
+      const ex = out.find(o => o.key === key);
+      if (ex) { photos.forEach(u => { if (!ex.photos.includes(u)) ex.photos.push(u); }); return; }
+      out.push({ key, label, thumb, photos: photos.slice() });
+    });
+  }
+  return out.length >= 2 ? out.slice(0, 40) : [];
+}
+
+
+// ---------- TŁUMACZENIE NAZW KOLORÓW (chiński -> PL/EN) ----------
+const PD_COLOR_DICT = [
+  ['白黑','biało-czarny','white/black'],['黑白','czarno-biały','black/white'],['米白','écru','off-white'],['奶白','mleczna biel','milk white'],
+  ['藏青','granatowy','navy'],['深蓝','ciemnoniebieski','dark blue'],['天蓝','błękitny','sky blue'],['宝蓝','kobaltowy','royal blue'],['浅蓝','jasnoniebieski','light blue'],
+  ['墨绿','ciemnozielony','dark green'],['军绿','zielony wojskowy','army green'],['浅绿','jasnozielony','light green'],['薄荷','miętowy','mint'],
+  ['酒红','bordowy','burgundy'],['玫红','różowo-czerwony','rose red'],['焦糖','karmelowy','caramel'],['巧克力','czekoladowy','chocolate'],['咖啡','kawowy','coffee'],
+  ['麻灰','szary melanż','heather gray'],['花灰','szary melanż','heather gray'],['深灰','ciemnoszary','dark gray'],['浅灰','jasnoszary','light gray'],
+  ['奶油','kremowy','cream'],['樱花','sakura','sakura'],['卡其','khaki','khaki'],['杏','morelowy','apricot'],['桃','brzoskwiniowy','peach'],
+  ['迷彩','moro','camo'],['荧光','neon','neon'],['透明','przezroczysty','clear'],['均码','uniwersalny','one size'],['加绒','ocieplany','fleece-lined'],
+  ['经典','klasyczny','classic'],['复古','vintage','vintage'],['纯','czysty','pure'],['浅','jasny','light'],['深','ciemny','dark'],
+  ['白','biały','white'],['黑','czarny','black'],['灰','szary','gray'],['红','czerwony','red'],['蓝','niebieski','blue'],['绿','zielony','green'],
+  ['黄','żółty','yellow'],['粉','różowy','pink'],['紫','fioletowy','purple'],['橙','pomarańczowy','orange'],['棕','brązowy','brown'],['米','beżowy','beige'],
+  ['银','srebrny','silver'],['金','złoty','gold'],['色','','']
+].sort((x, y) => y[0].length - x[0].length);
+const pdColorCache = {};
+function pdColorName(label) {
+  label = String(label == null ? '' : label);
+  if (!/[\u3400-\u9fff]/.test(label)) return label;
+  const lang = (typeof state !== 'undefined' && state.currentLanguage === 'en') ? 2 : 1;
+  const key = lang + '|' + label;
+  if (pdColorCache[key] !== undefined) return pdColorCache[key];
+  const out = [];
+  let i = 0;
+  while (i < label.length) {
+    const hit = PD_COLOR_DICT.find(d => label.startsWith(d[0], i));
+    if (hit) { if (hit[lang]) out.push(hit[lang]); i += hit[0].length; }
+    else { out.push(label[i]); i++; }
+  }
+  const res = out.join(' ').replace(/\s+/g, ' ').trim() || label;
+  const final = res.charAt(0).toUpperCase() + res.slice(1);
+  return (pdColorCache[key] = final);
+}
+function pdNorm(x) { return String(x || '').toLowerCase().replace(/[\s\-_·.,/\\()（）\[\]]+/g, ''); }
+function pdMatchQcGroup(label) {
+  const n = pdNorm(label);
+  if (n.length < 2) return null;
+  const list = pd.qcColors || [];
+  return list.find(g => pdNorm(g.label) === n) ||
+    list.find(g => { const m = pdNorm(g.label); return m.length >= 3 && n.length >= 3 && (m.includes(n) || n.includes(m)); }) || null;
+}
+function pdClearQcFilter() {
+  pd.qcFilterOn = false;
+  const note = pd.el && pd.el.querySelector('#pdQcNote');
+  if (note) { note.hidden = true; note.innerHTML = ''; }
+}
+function pdRestoreQc() {
+  const wasOn = pd.qcFilterOn;
+  pdClearQcFilter();
+  if (!wasOn) return;
+  if (pd.allQc && pd.allQc.length) pdShowQC(pd.allQc);
+  const chips = pd.el.querySelectorAll('#pdQcSources .pd-src-chip');
+  if (chips.length && pd.qcSrcIdx >= 0 && chips[pd.qcSrcIdx]) chips[pd.qcSrcIdx].classList.add('active');
+}
+// klik w kolor -> jeśli któraś grupa QC ma tę samą nazwę koloru, pokaż tylko jej zdjęcia
+function pdFilterQcByColor(c) {
+  if (!pd.el) return;
+  const g = c ? pdMatchQcGroup(c.label) : null;
+  if (!g) { pdRestoreQc(); return; }
+  const chips = pd.el.querySelectorAll('#pdQcSources .pd-src-chip');
+  if (!pd.qcFilterOn) pd.qcSrcIdx = Array.prototype.findIndex.call(chips, x => x.classList.contains('active'));
+  pd.qcFilterOn = true;
+  chips.forEach(x => x.classList.remove('active'));
+  pdShowQC(g.photos.slice(0, CONFIG.QC_MAX_IMAGES));
+  const note = pd.el.querySelector('#pdQcNote');
+  note.hidden = false;
+  note.innerHTML = '<span>' + escapeHtml(pdT('qcFor')) + ' <b>' + escapeHtml(pdColorName(c.label)) + '</b> · ' + g.photos.length + '</span>' +
+    '<button type="button" data-qc-reset="1">' + escapeHtml(pdT('showAllQc')) + '</button>';
+}
+function pdSelectColor(i) {
+  const v = pd.variants; const c = v && v.colors[i];
+  if (!c) return;
+  const same = pd.selColor === c.label;
+  pd.selColor = same ? null : c.label;
+  const base = pd.thumbs && pd.thumbs[0];
+  const src = (!same && c.image) ? c.image : (base && base.src);
+  if (src) pdSetMain(src, false);
+  pdFilterQcByColor(same ? null : c);
+  pdSyncVariantUI();
+}
+function pdSyncVariantUI() {
+  const box = pd.el && pd.el.querySelector('#pdVariants');
+  if (!box) return;
+  const v = pd.variants || { colors: [], sizes: [] };
+  box.querySelectorAll('[data-ci]').forEach(b => {
+    const c = v.colors[+b.dataset.ci], on = !!c && c.label === pd.selColor;
+    b.classList.toggle('active', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+  box.querySelectorAll('[data-si]').forEach(b => {
+    const on = v.sizes[+b.dataset.si] === pd.selSize;
+    b.classList.toggle('active', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+  const sc = box.querySelector('[data-sel="color"]'); if (sc) sc.textContent = pd.selColor ? '· ' + pdColorName(pd.selColor) : '';
+  const ss = box.querySelector('[data-sel="size"]'); if (ss) ss.textContent = pd.selSize ? '· ' + pd.selSize : '';
+}
+// pokazuje przycisk "+N więcej" tylko gdy lista faktycznie nie mieści się w limicie wysokości
+function pdMeasureVariants() {
+  const box = pd.el && pd.el.querySelector('#pdVariants');
+  if (!box) return;
+  box.querySelectorAll('.pd-var-list').forEach(list => {
+    const grp = list.dataset.list, limit = +list.dataset.limit || 0;
+    const btn = box.querySelector('[data-more="' + grp + '"]');
+    if (!btn || !list.clientWidth) return;
+    const expanded = grp === 'colors' ? !!pd.colExpanded : !!pd.sizeExpanded;
+    if (list.scrollHeight <= limit + 1) { btn.hidden = true; return; }
+    btn.hidden = false;
+    if (expanded) btn.textContent = pdT('less');
+    else {
+      const n = Array.prototype.filter.call(list.children, ch => ch.offsetTop >= limit - 3).length;
+      btn.textContent = '+' + n + ' ' + pdT('more');
+    }
+  });
+}
+
+function pdPaintVariants() {
+  if (!pd.el) return;
+  const box = pd.el.querySelector('#pdVariants');
+  if (!box) return;
+  const v = pd.variants || { colors: [], sizes: [], sizeChart: [] };
+  const charts = v.sizeChart || [];
+  const chartBtns = charts.map((u, i) =>
+    '<button type="button" class="pd-var-chart" data-chart="' + i + '">' + PD_ICONS.ruler + '<span>' + escapeHtml(pdT('sizeChart')) + (charts.length > 1 ? ' ' + (i + 1) : '') + '</span></button>'
+  ).join('');
+  let html = '';
+
+  if (v.colors.length) {
+    html += '<div class="pd-var-group"><div class="pd-var-head"><div class="pd-var-title">' + escapeHtml(pdT('colorMatch')) + '<b data-sel="color"></b></div><span class="pd-var-count">' + v.colors.length + '</span></div>' +
+      '<div class="pd-var-list pd-var-colors' + (pd.colExpanded ? '' : ' is-collapsed') + '" data-list="colors" data-limit="90">' +
+      v.colors.map((c, i) =>
+        '<button type="button" class="pd-var-color" data-ci="' + i + '" title="' + escapeHtml(pdColorName(c.label) !== c.label ? pdColorName(c.label) + ' (' + c.label + ')' : c.label) + '" aria-pressed="false">' +
+          '<span class="pd-var-thumb">' + (c.image ? '<img src="' + escapeHtml(c.image) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' : escapeHtml(pdColorName(c.label).charAt(0).toUpperCase())) + '</span>' +
+          '<span class="pd-var-name">' + escapeHtml(pdColorName(c.label)) + '</span></button>'
+      ).join('') + '</div>' +
+      '<button type="button" class="pd-var-more" data-more="colors" hidden></button></div>';
+  }
+
+  if (v.sizes.length || chartBtns) {
+    html += '<div class="pd-var-group"><div class="pd-var-head"><div class="pd-var-title">' + escapeHtml(pdT('sizeLbl')) + '<b data-sel="size"></b></div>' +
+      (chartBtns ? '<div class="pd-var-tools">' + chartBtns + '</div>' : '') + '</div>' +
+      (v.sizes.length
+        ? '<div class="pd-var-list pd-var-sizes' + (pd.sizeExpanded ? '' : ' is-collapsed') + '" data-list="sizes" data-limit="38">' +
+          v.sizes.map((z, i) => '<button type="button" class="pd-var-size" data-si="' + i + '" aria-pressed="false">' + escapeHtml(z) + '</button>').join('') + '</div>' +
+          '<button type="button" class="pd-var-more" data-more="sizes" hidden></button>'
+        : '') +
+      '</div>';
+  }
+  box.innerHTML = html;
+  pdSyncVariantUI();
+
+  if (!box._bound) {
+    box._bound = true;
+    box.addEventListener('click', (e) => {
+      const more = e.target.closest('[data-more]');
+      if (more) {
+        const grp = more.dataset.more;
+        if (grp === 'colors') pd.colExpanded = !pd.colExpanded; else pd.sizeExpanded = !pd.sizeExpanded;
+        const list = box.querySelector('[data-list="' + grp + '"]');
+        if (list) list.classList.toggle('is-collapsed', !(grp === 'colors' ? pd.colExpanded : pd.sizeExpanded));
+        pdMeasureVariants();
+        return;
+      }
+      const ch = e.target.closest('[data-chart]');
+      if (ch) { const u = (pd.variants.sizeChart || [])[+ch.dataset.chart]; if (u) openLightbox(u); return; }
+      const cb = e.target.closest('[data-ci]');
+      if (cb) { pdSelectColor(+cb.dataset.ci); return; }
+      const sb = e.target.closest('[data-si]');
+      if (sb) {
+        const z = pd.variants.sizes[+sb.dataset.si];
+        pd.selSize = (pd.selSize === z) ? null : z;
+        pdSyncVariantUI();
+      }
+    });
+    if (typeof ResizeObserver !== 'undefined') {
+      box._ro = new ResizeObserver(() => requestAnimationFrame(pdMeasureVariants));
+      box._ro.observe(box);
+    }
+  }
+  const note = pd.el.querySelector('#pdQcNote');
+  if (note && !note._bound) {
+    note._bound = true;
+    note.addEventListener('click', (e) => {
+      if (!e.target.closest('[data-qc-reset]')) return;
+      pd.selColor = null;
+      const base = pd.thumbs && pd.thumbs[0];
+      if (base && base.src) pdSetMain(base.src, false);
+      pdRestoreQc();
+      pdSyncVariantUI();
+    });
+  }
+  requestAnimationFrame(pdMeasureVariants);
 }
 
 function pdCopy(text) {
@@ -17491,15 +17787,15 @@ function pdRender(p) {
   // opis / jak zamówić
   const acc = el.querySelector('#pdAcc');
   let accHtml = '';
-  if (p.description) {
-    accHtml += '<details class="pd-acc" open><summary>' + escapeHtml(pdT('desc')) + '</summary><div class="pd-acc-body"><p>' + escapeHtml(p.description) + '</p></div></details>';
-  }
   accHtml += '<details class="pd-acc"><summary>' + escapeHtml(pdT('howTo')) + '</summary><div class="pd-acc-body"><ol>' +
     '<li>' + escapeHtml(pdT('step1')) + '</li><li>' + escapeHtml(pdT('step2')) + '</li><li>' + escapeHtml(pdT('step3')) + '</li></ol></div></details>';
   acc.innerHTML = accHtml;
 
   // media
   pd.variantSig = ''; pd.variantsFor = null;
+  pd.qcColors = []; pd.colorSel = null; pd.allQc = [];
+  pd.selColor = null; pd.selSize = null; pd.colExpanded = false; pd.sizeExpanded = false; pd.qcSrcIdx = -1;
+  pdClearQcFilter();
   pdRenderVariants(p, null);
 }
 
@@ -17517,9 +17813,27 @@ function pdLinkify(text) {
     return safe ? '<a href="' + escapeHtml(safe) + '" target="_blank" rel="noopener noreferrer">' + u + '</a>' : u;
   }).replace(/\n/g, '<br>');
 }
+function pdRenderSellerImages(info) {
+  const acc = pd.el && pd.el.querySelector('#pdAcc');
+  if (!acc || acc.querySelector('.pd-acc-imgs')) return;
+  const imgs = (Array.isArray(info.descImages) ? info.descImages : []).map(pdVarImg).filter(Boolean);
+  if (!imgs.length) return;
+  const d = document.createElement('details');
+  d.className = 'pd-acc pd-acc-imgs';
+  d.innerHTML = '<summary>' + escapeHtml(pdT('sellerImgs')) + ' <span class="pd-count">(' + imgs.length + ')</span></summary>' +
+    '<div class="pd-acc-body"><div class="pd-seller-imgs">' +
+    imgs.map(u => '<img src="' + escapeHtml(u) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-full="' + escapeHtml(u) + '" onerror="this.remove()">').join('') +
+    '</div></div>';
+  d.querySelector('.pd-seller-imgs').addEventListener('click', (e) => {
+    const im = e.target.closest('img');
+    if (im && im.dataset.full) openLightbox(im.dataset.full);
+  });
+  acc.insertBefore(d, acc.firstChild);
+}
 function pdApplyInfo(info) {
   if (!pd.open || !info) return;
   pdRenderVariants(pd.p, info);
+  pdRenderSellerImages(info);
   const el = pd.el;
   const stat = (ico, label, val) => '<div class="pd-stat"><div class="pd-stat-label">' + ico + '<span>' + escapeHtml(label) + '</span></div><div class="pd-stat-val">' + escapeHtml(val) + '</div></div>';
   const cells = [];
@@ -17534,18 +17848,6 @@ function pdApplyInfo(info) {
     const box = el.querySelector('#pdStats');
     box.style.gridTemplateColumns = 'repeat(' + cells.length + ', minmax(0, 1fr))';
     box.innerHTML = cells.join('');
-  }
-  if (!pd.p.description) {
-    const text = pdDescToText(info.description);
-    if (text) {
-      const acc = el.querySelector('#pdAcc');
-      if (!acc.querySelector('.pd-acc-desc')) {
-        const d = document.createElement('details');
-        d.className = 'pd-acc pd-acc-desc';
-        d.innerHTML = '<summary>' + escapeHtml(pdT('desc')) + '</summary><div class="pd-acc-body"><p>' + pdLinkify(text) + '</p></div>';
-        acc.insertBefore(d, acc.firstChild);
-      }
-    }
   }
 }
 
@@ -17617,8 +17919,13 @@ async function pdLoadQC(p, token) {
     }
   }
   if (signal.aborted || token !== pd.token || !pd.open) return;
-  if (info) pdApplyInfo(info);
+  if (info) { try { window.pdInfo = info; } catch { } pdApplyInfo(info); }
   if (!images.length) { showEmpty(); return; }
+  pd.allQc = images;
+  pd.colorSel = null;
+  pd.qcColors = pdExtractColorGroups(found);
+  try { window.pdGroups = found.qcGroups; } catch { }
+  pdPaintVariants();
 
   // filtr po agencie (każdy agent ma własny limit zdjęć)
   const bySrc = pdQcBySource(found), keys = Object.keys(bySrc);
@@ -17632,12 +17939,17 @@ async function pdLoadQC(p, token) {
       b.innerHTML = escapeHtml(st.label) + ' <span>' + st.list.length + '</span>';
       b.addEventListener('click', () => {
         srcBox.querySelectorAll('.pd-src-chip').forEach(x => x.classList.toggle('active', x === b));
+        pd.allQc = st.list; pd.colorSel = null; pdClearQcFilter(); pdPaintVariants();
         pdShowQC(st.list);
       });
       srcBox.appendChild(b);
     });
   }
   pdShowQC(images);
+  if (pd.selColor && pd.variants) {
+    const c = pd.variants.colors.find(x => x.label === pd.selColor);
+    if (c) pdFilterQcByColor(c);
+  }
 }
 
 function openProductDetail(p, opts) {
