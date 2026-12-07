@@ -14943,7 +14943,7 @@ const featuredProducts = [];
 // KONFIGURACJA
 // ============================================
 const CONFIG = ({
-  QC_PROXY_URL: 'https://tst.buzzbrief80.workers.dev/',
+  QC_PROXY_URL: 'https://linkchechker.buzzbrief80.workers.dev/',
   IMAGE_PROXY: 'https://wsrv.nl/?url=',
   QC_MAX_IMAGES: 40,
   QC_INITIAL_IMAGES: 12,
@@ -17919,6 +17919,21 @@ async function pdLoadQC(p, token) {
     }
   }
   if (signal.aborted || token !== pd.token || !pd.open) return;
+  // Taobao przez USFans ma zaszyfrowane ID -> brak wariantów; dociągnij je z pozostałych linków (np. Kakobuy)
+  const hasSkus = (i) => !!(i && ((Array.isArray(i.skus) && i.skus.length) || (Array.isArray(i.sizeChart) && i.sizeChart.length) || (Array.isArray(i.descImages) && i.descImages.length)));
+  if (!hasSkus(info)) {
+    for (const url of urls) {
+      if (signal.aborted) return;
+      const r = await qcQueue.add(url, signal);
+      if (r && hasSkus(r.info)) {
+        info = info || {};
+        ['skus', 'sizeChart', 'descImages'].forEach(k => { if (Array.isArray(r.info[k]) && r.info[k].length && !(Array.isArray(info[k]) && info[k].length)) info[k] = r.info[k]; });
+        if (!info.title) info = Object.assign({}, r.info, info);
+        break;
+      }
+    }
+    if (signal.aborted || token !== pd.token || !pd.open) return;
+  }
   if (info) { try { window.pdInfo = info; } catch { } pdApplyInfo(info); }
   if (!images.length) { showEmpty(); return; }
   pd.allQc = images;
