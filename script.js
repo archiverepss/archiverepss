@@ -3699,7 +3699,7 @@ const products = [
     name: "AIME LEON DORE HOODIE",
     category: "Hoodies",
     price: "$33.40",
-    image: "https://img.alicdn.com/bao/uploaded/i2/2331597012/O1CN018M7wHr21fXw2nj6k3_!!2331597012.jpg",
+    image: "items/img-1796862838766.webp",
     linkKakobuy: "https://ikako.vip/qn8cw",
     linkUsfans: "https://usfans.com/product/2/oyIFJ3FKG7wUuEWiXAZg-qDJ7XL0SsOYBUHXvifHr3JeMR7sBmdVKg?ref=TX9V9N",
     tag: "RANDOM",
