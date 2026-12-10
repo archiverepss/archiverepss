@@ -8184,7 +8184,7 @@ const products = [
     name: "ARTIEMASTER 350GSM SWEATS",
     category: "Pants",
     price: "$10.36",
-    image: "./items/img-1796864757978.webp",
+    image: "./items/img-1796865302195.webp",
     linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fdetail.1688.com%2Foffer%2F727120435119.html",
     linkUsfans: "https://usfans.com/product/1/727120435119?ref=TX9V9N",
     tag: "RANDOM",
