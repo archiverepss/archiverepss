@@ -6925,16 +6925,6 @@ const products = [
     rating: 5
   },
   {
-    name: "WIDE LEG JEANS #1",
-    category: "Pants",
-    price: "$14.46",
-    image: "https://img.alicdn.com/bao/uploaded/i1/345828840/O1CN01vy98Li2FAm5w2O2CG_!!345828840.jpg",
-    linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D735968374544",
-    linkUsfans: "https://usfans.com/product/2/rRjdeK6wbEaAqEgn1-pltwiY9Z7N8MjBXIOzofrjvsUI_GPNw33j8g?ref=TX9V9N",
-    tag: "RANDOM / BUDGET",
-    rating: 5
-  },
-  {
     name: "BALENCIAGA WFP TEE",
     category: "Tshirts",
     price: "$16.28",
@@ -7986,17 +7976,6 @@ const products = [
     rating: 5
   },
   {
-    name: "VAKA FUR PUFFER",
-    category: "Jackets",
-    subcategory: "puffer",
-    price: "$80.35",
-    image: "https://kako-alosshk-pic.lucklybuy.com/whg/202601/8/8673b31b51a8f899a89255e71b619cfa.jpg",
-    linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D851374411476",
-    linkUsfans: "https://usfans.com/product/2/bSkl8Sfn60JCJ3XCVfKE693QszBItVa0Cy640mSth9l0q3NeF1_MnQ?ref=TX9V9N",
-    tag: "RANDOM",
-    rating: 5
-  },
-  {
     name: "UEKK FUR PUFFER",
     category: "Jackets",
     subcategory: "puffer",
@@ -8135,7 +8114,7 @@ const products = [
     name: "COLDASIA JEANS",
     category: "Pants",
     price: "$57.18",
-    image: "./items/coldasiajeans.webp",
+    image: "./items/img-1796864346344.webp",
     linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1008937084952",
     linkUsfans: "https://usfans.com/product/2/E7eEdrRlFm5huHiv9IhEbENszqfV9dayakdFxIjRUqb2IQleCyvc_2o?ref=TX9V9N",
     tag: "RANDOM",
@@ -8205,7 +8184,7 @@ const products = [
     name: "ARTIEMASTER 350GSM SWEATS",
     category: "Pants",
     price: "$10.36",
-    image: "https://kk-oss-wh-hk.kakobyy.com/whg/202608/31/c75b5e36eb8b892e903b8866a03f6a8e.jpg",
+    image: "./items/img-1796864757978.webp",
     linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fdetail.1688.com%2Foffer%2F727120435119.html",
     linkUsfans: "https://usfans.com/product/1/727120435119?ref=TX9V9N",
     tag: "RANDOM",
@@ -8930,16 +8909,6 @@ const products = [
     rating: 5
   },
   {
-    name: "AF1 X SYNA WORLD",
-    category: "Shoes",
-    price: "$44.55",
-    image: "https://media.usfans.com/2026/08/25/153849/321828a2-a23b-4cff-b049-e3ffe479dca5.jpg",
-    linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7743227946",
-    linkUsfans: "https://usfans.com/product/3/7743227946?ref=TX9V9N",
-    tag: "DRAGON / RANDOM",
-    rating: 5
-  },
-  {
     name: "VANS OLD SCHOOL SOUVENIR",
     category: "Shoes",
     price: "$16.62",
@@ -9093,16 +9062,6 @@ const products = [
     linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1062707614818",
     linkUsfans: "https://usfans.com/product/2/U18mzwlCZh7u49g32Ncti6lm-sov_r9j1TAsRKtcP949yjJSdbhWJjk?ref=TX9V9N",
     tag: "DINI",
-    rating: 5
-  },
-  {
-    name: "UNDERCOVER HEART JEANS",
-    category: "Pants",
-    price: "$57.84",
-    image: "https://img.alicdn.com/bao/uploaded/i2/2220838465365/O1CN01NHGf1n1pVE1DvdrPR~crop,0,199,2268,3024~_!!2220838465365.jpg",
-    linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1028244309387",
-    linkUsfans: "https://usfans.com/product/2/HJHe7C7oGiBsd7sknIV2vTCSzhRsaMqTol-yVoEd6eg_VtSBnWGhkjU?ref=TX9V9N",
-    tag: "RANDOM / HYPEKID",
     rating: 5
   },
   {
@@ -9687,16 +9646,6 @@ const products = [
     image: "./items/mijkoflared.webp",
     linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D838557969354",
     linkUsfans: "https://usfans.com/product/2/Hnd4UJomwoug8hTr-ZyScJC-Dje8wk5K72fg4G5m2srkdmWEOcJVdQ?ref=TX9V9N",
-    tag: "RANDOM",
-    rating: 5
-  },
-  {
-    name: "SUPREME JEANS",
-    category: "Pants",
-    price: "$33.24",
-    image: "https://media.usfans.com/2026/06/24/164216/3b895de4-16bb-41b9-b8b5-5c5b6574693b.jpg",
-    linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7723593666",
-    linkUsfans: "https://usfans.com/product/3/7723593666?ref=TX9V9N",
     tag: "RANDOM",
     rating: 5
   },
@@ -11906,17 +11855,6 @@ const products = [
     rating: 5
   },
   {
-    name: "TNF NUPTSE 1996 [HUSKY]",
-    category: "Jackets",
-    subcategory: "puffer",
-    price: "$74.64",
-    image: "./items/tnfhusky.webp",
-    linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fshop1657421191.v.weidian.com%2Fitem.html%3FitemID%3D7814806054",
-    linkUsfans: "https://usfans.com/product/3/7814806054?ref=TX9V9N",
-    tag: "BEST / HUSKY",
-    rating: 5
-  },
-  {
     name: "essentials 26ss hoodie",
     category: "Hoodies",
     price: "$23.66",
@@ -13573,7 +13511,7 @@ const products = [
     name: "protect washed faded jeans",
     category: "Pants",
     price: "$28.31",
-    image: "https://si.geilicdn.com/wdseller2073272636-3c470000019f47dacf720a22d58f_2560_2560.jpg",
+    image: "./items/img-1796864596635.webp",
     linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7804339337",
     linkUsfans: "https://usfans.com/product/3/7804339337?ref=archivee",
     tag: "PENGREPS",
