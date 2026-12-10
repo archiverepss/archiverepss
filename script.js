@@ -1118,16 +1118,6 @@ const products = [
     rating: 4
   },
   {
-    name: "RALPH LAUREN FLEECE HOODIE",
-    category: "Hoodies",
-    price: "$23.35",
-    image: "https://si.geilicdn.com/wdseller1980586073-3daf00000199cdc9028d0a2304aa_1170_1170.jpg",
-    linkKakobuy: "https://ikako.vip/na9y9",
-    linkUsfans: "https://usfans.com/product/3/7567964285?ref=TX9V9N",
-    tag: "NEWDP",
-    rating: 4
-  },
-  {
     name: "BROKEN PLANET NOT FROM HERE ",
     category: "Hoodies",
     price: "$32.76",
@@ -1165,16 +1155,6 @@ const products = [
     linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7491890348%26wfr%3Dc&affcode=archivee",
     linkUsfans: "https://usfans.com/product/3/7491890348?ref=TX9V9N",
     tag: "HOTDOG",
-    rating: 5
-  },
-  {
-    name: "SYNA X NEM RENTS DUE HOODIE",
-    category: "Hoodies",
-    price: "$30",
-    image: "https://si.geilicdn.com/wdseller1936187346-365c00000198ef2e82950a2301b4_1373_1373.jpg",
-    linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7656816950&affcode=archivee",
-    linkUsfans: "https://usfans.com/product/3/7656816950?ref=TX9V9N",
-    tag: "GOAT",
     rating: 5
   },
   {
@@ -5347,16 +5327,6 @@ const products = [
     rating: 4
   },
   {
-    name: "VINTAGE CH HOODIE",
-    category: "Hoodies",
-    price: "$51",
-    image: "https://si.geilicdn.com/pcitem2008188646-21c00000019b738810f80a23057e_1200_1600.jpg",
-    linkKakobuy: "https://ikako.vip/eqd7r",
-    linkUsfans: "https://usfans.com/product/3/7629374909?ref=TX9V9N",
-    tag: "ARCHIVED",
-    rating: 5
-  },
-  {
     name: "VALLEY DREAMS HOODIES",
     category: "Hoodies",
     price: "$24.13",
@@ -6473,16 +6443,6 @@ const products = [
     rating: 5
   },
   {
-    name: "JUNYA WATANNABE TEE",
-    category: "Tshirts",
-    price: "$24.43",
-    image: "https://si.geilicdn.com/wdseller2087598183-3db90000019f603f93de0a20e284_768_960.jpg",
-    linkKakobuy: "https://usfans.com/product/3/7809371138?ref=TX9V9N",
-    linkUsfans: "https://usfans.com/product/3/7809371138?ref=TX9V9N",
-    tag: "DAGGER",
-    rating: 5
-  },
-  {
     name: "MARGIELA GATS",
     category: "Shoes",
     price: "$59.01",
@@ -6962,17 +6922,6 @@ const products = [
     linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fusfans.com%2Fproduct%2F1%2F667647980956",
     linkUsfans: "https://usfans.com/product/1/667647980956?ref=TX9V9N",
     tag: "RANDOM / BUDGET",
-    rating: 5
-  },
-  {
-    name: "BURBERRY JACKET",
-    category: "Jackets",
-    subcategory: "puffer",
-    price: "$147.80",
-    image: "./items/brrbjackt.webp",
-    linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fusfans.com%2Fproduct%2F3%2F7774014334",
-    linkUsfans: "https://usfans.com/product/3/7774014334?ref=TX9V9N",
-    tag: "THUNDER",
     rating: 5
   },
   {
@@ -9035,16 +8984,6 @@ const products = [
     rating: 5
   },
   {
-    name: "DIOR 06SS \"BOY ABOUT HOME\" HOODIE",
-    category: "Hoodies",
-    price: "$47.87",
-    image: "https://si.geilicdn.com/wdseller1527017215-24d7000001a0857dbaaf0a2394a4_1178_1570.jpg",
-    linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7539645059",
-    linkUsfans: "https://usfans.com/product/3/7539645059?ref=TX9V9N",
-    tag: "15made",
-    rating: 5
-  },
-  {
     name: "UNDERCOVER BLUE YARN JEANS",
     category: "Pants",
     price: "$71.14",
@@ -9660,16 +9599,6 @@ const products = [
     rating: 5
   },
   {
-    name: "CARHART JEANS",
-    category: "Pants",
-    price: "$31.58",
-    image: "./items/carharttjeans.webp",
-    linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7778987860",
-    linkUsfans: "https://usfans.com/product/3/7778987860?ref=TX9V9N",
-    tag: "RANDOM",
-    rating: 5
-  },
-  {
     name: "RICK OWNES GETH PANTS",
     category: "Pants",
     price: "$48.04",
@@ -9780,16 +9709,6 @@ const products = [
     linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fdetail.1688.com%2Foffer%2F659766751240.html",
     linkUsfans: "https://usfans.com/product/1/659766751240?ref=TX9V9N",
     tag: "RANDOM",
-    rating: 5
-  },
-  {
-    name: "EXP5 HOODIE",
-    category: "Hoodies",
-    price: "$39.61",
-    image: "https://si.geilicdn.com/wdseller2018810290-3bfc0000019f12ebf50b0a2305d8_1320_1760.jpg",
-    linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7797560409",
-    linkUsfans: "https://usfans.com/product/3/7797560409?ref=TX9V9N",
-    tag: "GODFATHER",
     rating: 5
   },
   {
@@ -11410,32 +11329,12 @@ const products = [
     rating: 5
   },
   {
-    name: "exp5 gradient hoodie",
-    category: "Hoodies",
-    price: "$42.99",
-    image: "https://si.geilicdn.com/wdseller2018810290-21050000019f0e3cbbdc0a2304a0_1320_1760.jpg",
-    linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7796633011",
-    linkUsfans: "https://usfans.com/product/3/7796633011?ref=TX9V9N",
-    tag: "GODFATHER",
-    rating: 5
-  },
-  {
     name: "ym diamond black jeans",
     category: "Pants",
     price: "$46.49",
     image: "https://si.geilicdn.com/wdseller2018810290-09190000019f4a6c2e2d0a23c1e0_1320_1760.jpg",
     linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7807382794",
     linkUsfans: "https://usfans.com/product/3/7807382794?ref=TX9V9N",
-    tag: "GODFATHER",
-    rating: 5
-  },
-  {
-    name: "EXP5 George Jacket-Plaid",
-    category: "Jackets",
-    price: "$48.15",
-    image: "https://si.geilicdn.com/wdseller2018810290-122a0000019ef9ba780e0a210247_1320_1760.jpg",
-    linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7794579401",
-    linkUsfans: "https://usfans.com/product/3/7794579401?ref=TX9V9N",
     tag: "GODFATHER",
     rating: 5
   },
@@ -11595,17 +11494,6 @@ const products = [
     linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fdetail.1688.com%2Foffer%2F972250196381.html&affcode=archivee",
     linkUsfans: "https://usfans.com/product/1/972250196381?ref=TX9V9N",
     tag: "BUDGET",
-    rating: 5
-  },
-  {
-    name: "CP COMPANY PADDED JACKET",
-    category: "Jackets",
-    subcategory: "puffer",
-    price: "$122.46",
-    image: "./items/paddedjacket.webp",
-    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7818543825",
-    linkUsfans: "https://usfans.com/product/3/7818543825?ref=TX9V9N",
-    tag: "BEST",
     rating: 5
   },
   {
@@ -13759,17 +13647,6 @@ const products = [
     image: "https://si.geilicdn.com/pcitem902107544161-2067000001a1433d212b0a20e7c7-unadjust_636_845.png",
     linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fusfans.com%2Fproduct%2F3%2F7874058749",
     linkUsfans: "https://usfans.com/product/3/7874058749?ref=archivee",
-    tag: "DRAGON",
-    rating: 5
-  },
-  {
-    name: "vintage burberry scarf",
-    category: "Belts",
-    subcategory: "scarfs",
-    price: "$25.05",
-    image: "https://media.usfans.com/upload/ori/2026/11/22/161537/96650409-674b-4a96-bb55-fab4459e73f7.jpg?x-oss-process=image/auto-orient,1/watermark,image_d2F0ZXJtYXJrLnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSxQXzIw,g_ne,x_1,y_20",
-    linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7894712203",
-    linkUsfans: "https://usfans.com/product/3/7894712203?ref=archivee",
     tag: "DRAGON",
     rating: 5
   },
