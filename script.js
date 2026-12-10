@@ -14440,30 +14440,6 @@ const outfits = [
 // ============================================
 const promotions = [
   {
-    name: "BROKEN PLANET",
-    price: "CHEAP",
-    pricePLN: "CHEAP zł",
-    batch: "BEST",
-    expiry: "-",
-    rating: 10,
-    image: "https://si.geilicdn.com/wdseller1508878052-70510000018f05f36e320a2393d9_1288_1288.jpg",
-    link: "https://goat-official.x.yupoo.com/categories/5259795",
-    tag: "GOAT",
-    category: "All"
-  },
-  {
-    name: "SYNA WORLD",
-    price: "CHEAP",
-    pricePLN: "CHEAP zł",
-    batch: "BEST",
-    expiry: "-",
-    rating: 10,
-    image: "https://media.usfans.com/2026/07/20/173451/3630ea57-f46e-4ffd-b445-99c01b057dc6.jpg",
-    link: "https://goat-official.x.yupoo.com/categories/5259778",
-    tag: "GOAT",
-    category: "All"
-  },
-  {
     name: "BALENCIAGA DEFENDER",
     price: "$31.11",
     pricePLN: "≈ 116 zł",
