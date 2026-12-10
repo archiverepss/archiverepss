@@ -14103,6 +14103,89 @@ const products = [
     tag: "BEST/RICHBRO",
     rating: 5
   },
+  {
+    name: "protect dyt hoodie",
+    category: "Hoodies",
+    price: "$26.74",
+    image: "https://si.geilicdn.com/wdseller2073272636-75d10000019f9cf0c31c0a2304a0_2560_2560.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7815913440",
+    linkUsfans: "https://usfans.com/product/3/7815913440?ref=archivee",
+    tag: "PENGREPS",
+    rating: 5
+  },
+  {
+    name: "stainless knitted hoodie",
+    category: "Hoodies",
+    price: "$50.28",
+    image: "https://img.alicdn.com/bao/uploaded/i4/2210283781838/O1CN01f3IUoSPMnoF4USbp_!!2210283781838.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1081993405997",
+    linkUsfans: "https://usfans.com/product/2/XGUBUzBvNEsaqlRXt0byJf5IsfeqV3uPBm0Vjp2xdFzScVpePeaz5DM?ref=archivee",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "mertra zip up hoodie",
+    category: "Hoodies",
+    subcategory: "zip-ups",
+    price: "$43.45",
+    image: "https://si.geilicdn.com/wdseller2088921286-32f9000001a1f3cd62700a230573_1280_1280.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7905964495",
+    linkUsfans: "https://usfans.com/product/3/7905964495?ref=archivee",
+    tag: "PENGREPS / BEST",
+    rating: 5
+  },
+  {
+    name: "mertra letter longsleeve",
+    category: "Tshirts",
+    subcategory: "longsleeve",
+    price: "$30.92",
+    image: "https://si.geilicdn.com/wdseller2088921286-7eee000001a1d02963ec0a81330f_1280_1280.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fshop1793959511.v.weidian.com%2Fitem.html%3FitemID%3D7900360434",
+    linkUsfans: "https://usfans.com/product/3/7900360434?ref=archivee",
+    tag: "PENGREPS",
+    rating: 5
+  },
+  {
+    name: "mertra wings tee",
+    category: "Tshirts",
+    price: "$16.37",
+    image: "https://si.geilicdn.com/wdseller2088921286-7f77000001a1d02b66b70a2104e1_1280_1280.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fshop1793959511.v.weidian.com%2Fitem.html%3FitemID%3D7900215406",
+    linkUsfans: "https://usfans.com/product/3/7900215406?ref=archivee",
+    tag: "PENGREPS",
+    rating: 5
+  },
+  {
+    name: "mertra cat tee",
+    category: "Tshirts",
+    price: "$16.37",
+    image: "https://si.geilicdn.com/wdseller2088921286-2353000001a1c59aac000a2394ee_1280_1280.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7897978222",
+    linkUsfans: "https://usfans.com/product/3/7897978222?ref=archivee",
+    tag: "PENGREPS / BEST",
+    rating: 5
+  },
+  {
+    name: "mertra gray hoodie",
+    category: "Hoodies",
+    price: "$38.41",
+    image: "https://si.geilicdn.com/wdseller2088921286-2a83000001a1549497e90a2302e6_2048_2048.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7875963965",
+    linkUsfans: "https://usfans.com/product/3/7875963965?ref=archivee",
+    tag: "PENGREPS / BEST",
+    rating: 5
+  },
+  {
+    name: "derschutze ny waffle longsleeve",
+    category: "Tshirts",
+    subcategory: "longsleeve",
+    price: "$22.55",
+    image: "https://si.geilicdn.com/wdseller2088921286-38a0000001a2037ef0220a22c196_1320_1320.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7908474937",
+    linkUsfans: "https://usfans.com/product/3/7908474937?ref=archivee",
+    tag: "PENGREPS / BEST",
+    rating: 5
+  },
 ];
 
 // ============================================
