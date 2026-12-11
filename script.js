@@ -15697,6 +15697,21 @@ document.addEventListener('click', (e) => {
   }
 }, { passive: false });
 
+// Środkowy przycisk myszy (scroll-klik) na produkcie -> szczegóły produktu w nowej karcie
+document.addEventListener('mousedown', (e) => {
+  if (e.button !== 1) return;
+  if (e.target.closest('.product-card, .featured-card, .slider-item')) e.preventDefault(); // wyłącza kółko autoscrolla
+}, { passive: false });
+document.addEventListener('auxclick', (e) => {
+  if (e.button !== 1) return;
+  if (e.target.closest('[data-action]')) return;
+  const card = e.target.closest('.product-card, .featured-card, .slider-item');
+  if (!card || !card._product) return;
+  e.preventDefault();
+  const url = location.href.split('#')[0] + pdHashFor(card._product);
+  window.open(url, '_blank', 'noopener');
+}, { passive: false });
+
 // ============================================
 // LAZY RENDER PRODUKTÓW
 // ============================================
