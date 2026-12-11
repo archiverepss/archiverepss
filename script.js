@@ -14255,6 +14255,46 @@ const products = [
     tag: "TABBIC",
     rating: 5
   },
+  {
+    name: "20471120 Sweater",
+    category: "Hoodies",
+    subcategory: "sweaters",
+    price: "$67.78",
+    image: "https://img.alicdn.com/bao/uploaded/i1/2218614576827/O1CN01emOABa20Ip678NXn3_!!2218614576827.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1069222711557&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/CkW41sAjMAPLJ0V-SHEQ1ZfdZVA2EoaWIG-9EEnI_1vqs-DR3Uko-38?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "NUMBER NINE SHIELD [HONGSHENG]",
+    category: "Hoodies",
+    price: "$42.02",
+    image: "https://img.alicdn.com/bao/uploaded/i1/2025450085/O1CN015lJho61CUykyAaaxp_!!2025450085.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D976866643758&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/V6npDvgj225H5F7-qNUFXoD-l-naa9q3_hXoFJQYn7PCVA6TUwpqLg?ref=archivee",
+    tag: "HONGSHENG",
+    rating: 5
+  },
+  {
+    name: "NUMBER NINE SHIELD GRAY",
+    category: "Hoodies",
+    price: "$46.49",
+    image: "https://img.alicdn.com/bao/uploaded/i1/2025450085/O1CN01p2BMo01CUymHui8SI_!!2025450085.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1003603919095&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/1BzuDnw8RtDSV0Fv7STJ8uh-4RzZYa2awhBJ-MmZZ_ywSnCqvxTcLRQ?ref=archivee",
+    tag: "HONGSHENG",
+    rating: 5
+  },
+  {
+    name: "Number Nine Knight (HONGSHENG)",
+    category: "Hoodies",
+    price: "$46.22",
+    image: "https://img.alicdn.com/bao/uploaded/i3/2025450085/O1CN01ecbFUg1CUylJml7K2_!!2025450085.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D978755328028&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/2hpZWoxZW-NCBTNZ2QCw24k-KmVMmLi64JOkkqA7loRxNTcWz8Ei3w?ref=archivee",
+    tag: "HONGSHENG",
+    rating: 5
+  },
 ];
 
 // ============================================
