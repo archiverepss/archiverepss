@@ -14186,6 +14186,75 @@ const products = [
     tag: "PENGREPS / BEST",
     rating: 5
   },
+  {
+    name: "Saint Laurent Sweater",
+    category: "Hoodies",
+    subcategory: "sweaters",
+    price: "$44.90",
+    image: "https://si.geilicdn.com/wdseller2028523631-05ea000001a2377310eb0a23c34e_768_1024.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7919581141&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7919581141?ref=TX9V9N",
+    rating: 5
+  },
+  {
+    name: "Undercover Arts & Crafts Skull Tee",
+    category: "Tshirts",
+    price: "$21.54",
+    image: "https://si.geilicdn.com/wdseller1744067351-5f03000001a23284b1930aa103d6_1320_1760.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7886084827&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7886084827?ref=TX9V9N",
+    rating: 5
+  },
+  {
+    name: "Burberry Black Label Hoodie",
+    category: "Hoodies",
+    subcategory: "zip-ups",
+    price: "$58.42",
+    image: "./items/img-1796998456486.webp",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7918067995&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7918067995?ref=TX9V9N",
+    rating: 5
+  },
+  {
+    name: "ERD Pin Hoodie",
+    category: "Hoodies",
+    price: "$49.42",
+    image: "https://si.geilicdn.com/wdseller1399882362-783c000001990e3447840a20e273_1200_1200.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7540140445&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7540140445?ref=TX9V9N",
+    tag: "暗号made / BEST",
+    rating: 5
+  },
+  {
+    name: "ERD Gray Hoodie",
+    category: "Hoodies",
+    price: "$49.42",
+    image: "https://si.geilicdn.com/wdseller1399882362-771b0000019b50aa6dfb0a20e273_1179_1461.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7642226899&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7642226899?ref=TX9V9N",
+    tag: "暗号made / BEST",
+    rating: 5
+  },
+  {
+    name: "tabbic straight black jeans",
+    category: "Pants",
+    price: "$28.61",
+    image: "https://img.alicdn.com/bao/uploaded/i2/2222255986096/O1CN01PKbuI3vnw4D2BxHU~crop,135,0,810,1080~_!!2222255986096.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1049941720556&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/gcLwWYISDOONqMaz5jZ1E0BJ76jCPWTNyrTWIdR77j6-bIby4LJk3_k?ref=archivee",
+    tag: "TABBIC",
+    rating: 5
+  },
+  {
+    name: "tabbic blue jeans",
+    category: "Pants",
+    price: "$32.28",
+    image: "./items/img-1796998788123.webp",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1056397217437&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/KXOQqzpMTQ2gBffXq7U6oc26hns3AiRoyfv8QtCEb9K_74Y4XGavJP4?ref=archivee",
+    tag: "TABBIC",
+    rating: 5
+  },
 ];
 
 // ============================================
