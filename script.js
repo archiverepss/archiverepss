@@ -330,16 +330,6 @@ const products = [
     rating: 5
   },
   {
-    name: "BALENCIAGA LIBERTY HOODIE",
-    category: "Hoodies",
-    price: "$59",
-    image: "https://www.mytheresa.com/image/1094/1238/100/e4/P00948300.jpg",
-    linkKakobuy: "https://ikako.vip/675xdy",
-    linkUsfans: "https://usfans.com/product/3/7615282689?ref=TX9V9N",
-    tag: "THUNDER",
-    rating: 5
-  },
-  {
     name: "BALENCIAGA SOCCER HOODIE",
     category: "Hoodies",
     subcategory: "zip-ups",
@@ -802,17 +792,6 @@ const products = [
     rating: 5
   },
   {
-    name: "HYSTERIC GLAMOUR REVERSIBLE FUR HOODIE",
-    category: "Hoodies",
-    subcategory: "zip-ups",
-    price: "$69",
-    image: "https://img.alicdn.com/bao/uploaded/i1/2126072107/O1CN01rwzcst1RR3bu8hZy7_!!2126072107.png",
-    linkKakobuy: "https://ikako.vip/zjvkm",
-    linkUsfans: "https://usfans.com/product/2/otzCJrdrhucaA0CYRTY-GIBtsGq006LbIWdiUy8p--3cC21C_a-ZLw?ref=TX9V9N",
-    tag: "BDSS",
-    rating: 5
-  },
-  {
     name: "HYSTERIC GLAMOUR HEADACHE HOODIE",
     category: "Hoodies",
     price: "$40",
@@ -833,16 +812,6 @@ const products = [
     rating: 5
   },
   {
-    name: "SP5DER x TRAVIS SCOTT RODERO HOODIE",
-    category: "Hoodies",
-    price: "$42",
-    image: "https://img.alicdn.com/bao/uploaded/i2/2219813327674/O1CN01GVmRBd26YkVqaLfGR_!!2219813327674.jpg",
-    linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D992371547557&affcode=archivee",
-    linkUsfans: "https://usfans.com/product/2/9n1qjhbOKtolL8FWhmBO4UG4bLnqMrxCJ3WLNbnj9WcqEWChoJ4Png?ref=TX9V9N",
-    tag: "PIKA",
-    rating: 5
-  },
-  {
     name: "SP5DER RHINESTONE HOODIE",
     category: "Hoodies",
     price: "$45",
@@ -850,15 +819,6 @@ const products = [
     linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D992372979833&affcode=archivee",
     linkUsfans: "https://usfans.com/product/2/e953fpsJiJAyUNHIBHgpWkanrFYg-pFRewkt_FqoAjNnl6V-iO1AsA?ref=TX9V9N",
     tag: "PIKA",
-    rating: 5
-  },
-  {
-    name: "CHROME HEARTS DEADLY DOLL HOODIE",
-    category: "Hoodies",
-    price: "$42",
-    image: "https://shengliroadmarket.com/cdn/shop/products/chrome-hearts-deadly-doll-pink-cross-scroll-logo-zip-up-hoodie-433121.jpg?v=1704692844",
-    linkKakobuy: "https://ikako.vip/eztq3",
-    tag: "TOPHOT",
     rating: 5
   },
   {
@@ -2061,27 +2021,6 @@ const products = [
     rating: 5
   },
   {
-    name: "CORTEIZ BEANIE",
-    category: "Belts",
-    subcategory: "beanie",
-    price: "$16",
-    image: "https://img.alicdn.com/bao/uploaded/i2/2214278784178/O1CN01l1Zlul1gjZlcOdbql_!!2214278784178.jpg",
-    linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D694456604440&affcode=archivee",
-    linkUsfans: "https://usfans.com/product/2/694456604440?ref=TX9V9N",
-    tag: "OGWAVE / BEST",
-    rating: 5
-  },
-  {
-    name: "LV BELT",
-    category: "Belts",
-    subcategory: "belts",
-    price: "$35",
-    image: "https://si.geilicdn.com/weidian1860614617-151d00000197960f4fc70a23038e_1440_1920.jpg",
-    linkKakobuy: "https://www.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7496492536&affcode=archivee",
-    tag: "K8 / BEST",
-    rating: 5
-  },
-  {
     name: "LV BELTS",
     category: "Belts",
     subcategory: "belts",
@@ -2093,39 +2032,6 @@ const products = [
     rating: 5
   },
   {
-    name: "YSL BELTS",
-    category: "Belts",
-    subcategory: "belts",
-    price: "$35",
-    image: "https://si.geilicdn.com/open1621840505-1234478995-51870000018f58aba4550a239631_1080_1080.jpg",
-    linkKakobuy: "https://ikako.vip/cs28e",
-    linkUsfans: "https://usfans.com/product/3/7238620088?ref=TX9V9N",
-    tag: "K8 / BEST",
-    rating: 5
-  },
-  {
-    name: "YSL BELTS",
-    category: "Belts",
-    subcategory: "belts",
-    price: "$35",
-    image: "https://si.geilicdn.com/weidian1860614617-4f5c000001977b43220c0a2395e5_1440_1920.jpg",
-    linkKakobuy: "https://ikako.vip/nvanfy",
-    linkUsfans: "https://usfans.com/product/3/7491976825?ref=TX9V9N",
-    tag: "K8 / BEST",
-    rating: 5
-  },
-  {
-    name: "HERMES BELTS",
-    category: "Belts",
-    subcategory: "belts",
-    price: "$39",
-    image: "https://si.geilicdn.com/weidian1860614617-409a000001990f45f4b30a231316_1512_2016.jpg",
-    linkKakobuy: "https://ikako.vip/sfn7a",
-    linkUsfans: "https://usfans.com/product/3/7540305005?ref=TX9V9N",
-    tag: "K8 / BEST",
-    rating: 5
-  },
-  {
     name: "GUCCI BELTS",
     category: "Belts",
     subcategory: "belts",
@@ -2133,39 +2039,6 @@ const products = [
     image: "https://si.geilicdn.com/weidian1854818118-2fb60000019a70bdcd000a23041a_1279_1706.jpg",
     linkKakobuy: "https://ikako.vip/khkw5",
     linkUsfans: "https://usfans.com/product/3/7595122173?ref=TX9V9N",
-    tag: "K8 / BEST",
-    rating: 5
-  },
-  {
-    name: "GUCCI BELTS",
-    category: "Belts",
-    subcategory: "belts",
-    price: "$35",
-    image: "https://si.geilicdn.com/open1621840505-1234478995-17220000018f588c067d0a8115b5_1440_1920.jpg",
-    linkKakobuy: "https://ikako.vip/retz6",
-    linkUsfans: "https://usfans.com/product/3/7237657869?ref=TX9V9N",
-    tag: "K8 / BEST",
-    rating: 5
-  },
-  {
-    name: "CHROME HEARTS BELT",
-    category: "Belts",
-    subcategory: "belts",
-    price: "$41",
-    image: "https://si.geilicdn.com/weidian1860614617-57d100000197981ca68a0a23111a_1080_1080.jpg",
-    linkKakobuy: "https://ikako.vip/bkbm9",
-    linkUsfans: "https://usfans.com/product/3/7496597430?ref=TX9V9N",
-    tag: "K8 / BEST",
-    rating: 5
-  },
-  {
-    name: "CHROME HEARTS BELT",
-    category: "Belts",
-    subcategory: "belts",
-    price: "$45",
-    image: "https://si.geilicdn.com/weidian1860614617-5f1a0000019798181d4a0a2395a3_1080_1080.jpg",
-    linkKakobuy: "https://ikako.vip/ckzgq",
-    linkUsfans: "https://usfans.com/product/3/7494781775?ref=TX9V9N",
     tag: "K8 / BEST",
     rating: 5
   },
@@ -5376,26 +5249,6 @@ const products = [
     linkKakobuy: "https://ikako.vip/e9bwm",
     linkUsfans: "https://usfans.com/product/1/773949589656?ref=TX9V9N",
     tag: "RANDOM",
-    rating: 5
-  },
-  {
-    name: "UNDERCOVER 13AW BACKPACK",
-    category: "Belts",
-    subcategory: "backpacks",
-    price: "$65",
-    image: "https://img.alicdn.com/bao/uploaded/i1/2702114446/O1CN01mrcgiR1iiJwfboOsB_!!2702114446.jpg",
-    linkUsfans: "https://usfans.com/product/2/rc-ZM3IvF86JpqxNJjr27A18EDCjDNksqv_YQ4r-_lExO1AT_PyUBw?ref=TX9V9N",
-    tag: "LUFU",
-    rating: 5
-  },
-  {
-    name: "SUPREME LEOPARD BACKPACK",
-    category: "Belts",
-    subcategory: "backpacks",
-    price: "$27.60",
-    image: "https://media.usfans.com/2026/07/12/174444/c061b271-e2f4-4a38-af4a-77a6c736cbd6.jpg",
-    linkUsfans: "https://usfans.com/product/2/HFOTg0uzbd-H9mtSSofdwKyxrStX2BymygYJe4JqEKOVbp1U7KE1Tg?ref=TX9V9N",
-    tag: "LUFU",
     rating: 5
   },
   {
