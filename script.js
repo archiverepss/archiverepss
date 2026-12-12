@@ -14211,6 +14211,102 @@ const products = [
     linkUsfans: "https://usfans.com/product/2/cGzmIwGEIlYRrJ34BedPFj54aKLn5oi6wZhXahSyje73jOtyNFcCOlw?ref=archivee",
     rating: 5
   },
+  {
+    name: "Tom Ford Belt",
+    category: "Belts",
+    subcategory: "belts",
+    price: "$36.72",
+    image: "https://si.geilicdn.com/weidian1860614617-191f000001956953f9710a20e284_1080_1080.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7843830738&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7843830738?ref=TX9V9N",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "Louboutin Belt",
+    category: "Belts",
+    subcategory: "belts",
+    price: "$38.39",
+    image: "https://si.geilicdn.com/weidian1860614617-2a520000019a2af5dfb00a207569_1080_1080.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7841417069&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7841417069?ref=TX9V9N",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "Chrome Hearts x Rolling Stones Belt",
+    category: "Belts",
+    subcategory: "belts",
+    price: "$51.41",
+    image: "https://si.geilicdn.com/weidian1981261735-160d000001a19ad7d86b0a22d1a4_1080_1080.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7841033059&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7841033059?ref=TX9V9N",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "Chrome Hearts Gunslinger Belt",
+    category: "Belts",
+    subcategory: "belts",
+    price: "$43.40",
+    image: "https://si.geilicdn.com/weidian1981261735-52d2000001a1ecb8e7700a230425_1024_1024.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7840820683&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7840820683?ref=TX9V9N",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "Etheria HorseHair Belt",
+    category: "Belts",
+    subcategory: "belts",
+    price: "$30.56",
+    image: "https://img.alicdn.com/bao/uploaded/i2/3708375797/O1CN01fO8BZkssOPD5JwcM~crop,328,0,1965,2621~_!!3708375797.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1092143143029&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/-ZsehjHVoIwn-PuWfHKhh_2C6e3Z3u5K4Hwy18fYxwBtJcrxp-98ciY?ref=archivee",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "Protocol Index Moscow Hoodie",
+    category: "Hoodies",
+    subcategory: "zip-ups",
+    price: "$28.88",
+    image: "https://cbu01.alicdn.com/img/ibank/O1CN01YTGm1N230uPNEhcqg_!!2213007237194-0-cib.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fdetail.1688.com%2Foffer%2F1003087329573.html&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/1/1003087329573?ref=TX9V9N",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "CDG COMEE DES GARCONS HOODIE",
+    category: "Hoodies",
+    price: "$27.80",
+    image: "./items/img-1797104267639.webp",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1038168989166&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/fiwzSm9btkJhcTYJA99M_UppRlsnOu4XflOhpiqwq2lRrqAY7hqcTrc?ref=archivee",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "Balenciaga Be Different Hoodie",
+    category: "Hoodies",
+    price: "$53.16",
+    image: "https://si.geilicdn.com/wdseller1350023534-3970000001841a00dbbf0a2313a2_1284_1693.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D5743711885&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/5743711885?ref=TX9V9N",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "Celine poem hoodie white",
+    category: "Hoodies",
+    price: "$49.91",
+    image: "https://si.geilicdn.com/wdseller1944549967-540b000001a0f2c573fa0a22d535_1042_1389.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7865633055&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7865633055?ref=TX9V9N",
+    tag: "YITONG",
+    rating: 5
+  },
 ];
 
 // ============================================
