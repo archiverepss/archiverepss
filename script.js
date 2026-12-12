@@ -14295,6 +14295,69 @@ const products = [
     tag: "HONGSHENG",
     rating: 5
   },
+  {
+    name: "Garms zip-up hoodie",
+    category: "Hoodies",
+    subcategory: "zip-ups",
+    price: "$30.05",
+    image: "https://si.geilicdn.com/wdseller2088921286-1840000001a24ab1fd100a23113d_1290_1290.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7915310458&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7915310458?ref=TX9V9N",
+    tag: "PENGREPS",
+    rating: 5
+  },
+  {
+    name: "Garms Blank Hoodie",
+    category: "Hoodies",
+    price: "$25.04",
+    image: "https://si.geilicdn.com/wdseller2088921286-3455000001a1f3c78f090a81330f_1280_1280.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7906021761&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7906021761?ref=TX9V9N",
+    tag: "PENGREPS",
+    rating: 5
+  },
+  {
+    name: "Wofen Zip-Up hoodie",
+    category: "Hoodies",
+    subcategory: "zip-ups",
+    price: "$38.39",
+    image: "https://si.geilicdn.com/wdseller2088921286-66c6000001a212dbaad40a230573_1320_1320.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7912195263&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7912195263?ref=TX9V9N",
+    tag: "PENGREPS",
+    rating: 5
+  },
+  {
+    name: "Wofen Gray Hoodie",
+    category: "Hoodies",
+    price: "$43.40",
+    image: "https://si.geilicdn.com/wdseller2088921286-259b000001a247bf522d0a8130ce_1416_1416.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7924929590&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7924929590?ref=TX9V9N",
+    tag: "PENGREPS",
+    rating: 5
+  },
+  {
+    name: "Suvene Waffle zip-up",
+    category: "Hoodies",
+    subcategory: "zip-ups",
+    price: "$40.06",
+    image: "https://si.geilicdn.com/wdseller2088921286-3817000001a042a0ba510a231177_1320_1320.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fshop1793959511.v.weidian.com%2Fitem.html%3FitemID%3D7842572396&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7842572396?ref=TX9V9N",
+    tag: "PENGREPS",
+    rating: 5
+  },
+  {
+    name: "LoseControlEdge Puffer Jacket",
+    category: "Jackets",
+    subcategory: "puffer",
+    price: "$90.22",
+    image: "https://img.alicdn.com/bao/uploaded/i3/2217948390058/O1CN01gGWJbZwXBEL2vHAO_!!2217948390058.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1098598995262&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/cGzmIwGEIlYRrJ34BedPFj54aKLn5oi6wZhXahSyje73jOtyNFcCOlw?ref=archivee",
+    rating: 5
+  },
 ];
 
 // ============================================
