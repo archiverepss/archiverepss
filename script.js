@@ -14307,6 +14307,47 @@ const products = [
     tag: "YITONG",
     rating: 5
   },
+  {
+    name: "Alurehope uk star hoodie",
+    category: "Hoodies",
+    price: "$33.22",
+    image: "https://si.geilicdn.com/wdseller1433625426-50b0000001a21bea0d260a2302e6_1320_1760.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7917653116&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7917653116?ref=TX9V9N",
+    tag: "ALIENSTUDIO",
+    rating: 5
+  },
+  {
+    name: "Gucci Belt",
+    category: "Belts",
+    subcategory: "belts",
+    price: "$38.39",
+    image: "https://si.geilicdn.com/weidian1860614617-4872000001979fea07c80a23047e_1080_1080.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7840615895&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7840615895?ref=TX9V9N",
+    tag: "BEST / K8",
+    rating: 5
+  },
+  {
+    name: "STRIKE BOOTS [ANON]",
+    category: "Shoes",
+    price: "$166.74",
+    image: "https://si.geilicdn.com/wdseller901910887734-19310000019fcd3017fb0a23c191_1290_1290.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7822117322&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7822117322?ref=TX9V9N",
+    tag: "ANON",
+    rating: 5
+  },
+  {
+    name: "Balenciaga Paris Liberty Hoodie",
+    category: "Hoodies",
+    price: "$63.09",
+    image: "./items/img-1797167492544.webp",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7767819266",
+    linkUsfans: "https://usfans.com/product/3/7767819266?ref=archivee",
+    tag: "THUNDER",
+    rating: 5
+  },
 ];
 
 // ============================================
