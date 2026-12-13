@@ -14357,6 +14357,38 @@ const products = [
     tag: "BEST",
     rating: 5
   },
+  {
+    name: "Celine Loose Hoodie",
+    category: "Hoodies",
+    price: "$61.59",
+    image: "./items/img-1797187838286.webp",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D5504348314&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/5504348314?ref=archivee",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "Celine Zip-Up hoodie",
+    category: "Hoodies",
+    subcategory: "zip-ups",
+    price: "$66.60",
+    image: "./items/img-1797187974558.webp",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D5932798441&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/5932798441?ref=archivee",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "Chrome Hearts Monogram Jacket",
+    category: "Jackets",
+    subcategory: "puffer",
+    price: "$114.83",
+    image: "./items/img-1797188322932.webp",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7658560280&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7658560280?ref=archivee",
+    tag: "THUNDER",
+    rating: 5
+  },
 ];
 
 // ============================================
