@@ -8997,7 +8997,7 @@ const products = [
     name: "BALENCIAGA BAT HOODIE",
     category: "Hoodies",
     price: "$47.87",
-    image: "./items/balenciagabat.webp",
+    image: "./items/img-1797175743808.webp",
     linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7638056715",
     linkUsfans: "https://usfans.com/product/3/7638056715?ref=TX9V9N",
     tag: "THUNDER",
@@ -9027,9 +9027,8 @@ const products = [
   {
     name: "BALENCIAGA X UNDER ARMOUR HOODIE",
     category: "Hoodies",
-    subcategory: "zip-ups",
     price: "$64.49",
-    image: "./items/bxuah.webp",
+    image: "./items/img-1797175561542.webp",
     linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7637963257",
     linkUsfans: "https://usfans.com/product/3/7637963257?ref=TX9V9N",
     tag: "THUNDER",
@@ -14346,6 +14345,16 @@ const products = [
     linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7767819266",
     linkUsfans: "https://usfans.com/product/3/7767819266?ref=archivee",
     tag: "THUNDER",
+    rating: 5
+  },
+  {
+    name: "Burberry Logo Hoodie",
+    category: "Hoodies",
+    price: "$43.07",
+    image: "./items/img-1797176040562.webp",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7707366910%26spider_token%3D1dcf",
+    linkUsfans: "https://usfans.com/product/3/7707366910?ref=archivee",
+    tag: "BEST",
     rating: 5
   },
 ];
