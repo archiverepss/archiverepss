@@ -1,0 +1,65 @@
+/* =====================================================
+   MOTYW ŚWIĄTECZNY
+   Po świętach: usuń ten plik (i linijkę w index.html).
+   ===================================================== */
+
+/* lampki pod menu */
+.navbar::before, .navbar::after {
+  content: ''; position: absolute; left: 14px; right: 14px; top: calc(100% - 4px); height: 34px;
+  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2234%22%3E%3Cpath%20d%3D%22M0%204%20Q60%2016%20120%204%20T240%204%22%20fill%3D%22none%22%20stroke%3D%22%233b4a40%22%20stroke-width%3D%221.5%22/%3E%3Cg%20opacity%3D%221%22%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%2219%22%20r%3D%229%22%20fill%3D%22%23ff5a4d%22%20opacity%3D%22.22%22/%3E%3Cellipse%20cx%3D%2230%22%20cy%3D%2219%22%20rx%3D%223.5%22%20ry%3D%225.5%22%20fill%3D%22%23ff5a4d%22/%3E%3C/g%3E%3Crect%20x%3D%2227.5%22%20y%3D%2210%22%20width%3D%225%22%20height%3D%224%22%20fill%3D%22%2355605a%22/%3E%3Cg%20opacity%3D%220.35%22%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%2219%22%20r%3D%229%22%20fill%3D%22%23ffc24d%22%20opacity%3D%22.22%22/%3E%3Cellipse%20cx%3D%2290%22%20cy%3D%2219%22%20rx%3D%223.5%22%20ry%3D%225.5%22%20fill%3D%22%23ffc24d%22/%3E%3C/g%3E%3Crect%20x%3D%2287.5%22%20y%3D%2210%22%20width%3D%225%22%20height%3D%224%22%20fill%3D%22%2355605a%22/%3E%3Cg%20opacity%3D%221%22%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%2219%22%20r%3D%229%22%20fill%3D%22%234fd18b%22%20opacity%3D%22.22%22/%3E%3Cellipse%20cx%3D%22150%22%20cy%3D%2219%22%20rx%3D%223.5%22%20ry%3D%225.5%22%20fill%3D%22%234fd18b%22/%3E%3C/g%3E%3Crect%20x%3D%22147.5%22%20y%3D%2210%22%20width%3D%225%22%20height%3D%224%22%20fill%3D%22%2355605a%22/%3E%3Cg%20opacity%3D%220.35%22%3E%3Ccircle%20cx%3D%22210%22%20cy%3D%2219%22%20r%3D%229%22%20fill%3D%22%23ffe2b0%22%20opacity%3D%22.22%22/%3E%3Cellipse%20cx%3D%22210%22%20cy%3D%2219%22%20rx%3D%223.5%22%20ry%3D%225.5%22%20fill%3D%22%23ffe2b0%22/%3E%3C/g%3E%3Crect%20x%3D%22207.5%22%20y%3D%2210%22%20width%3D%225%22%20height%3D%224%22%20fill%3D%22%2355605a%22/%3E%3C/svg%3E") repeat-x center top; pointer-events: none;
+  animation: xmas-blink 2.4s ease-in-out infinite;
+}
+.navbar::after { background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2234%22%3E%3Cpath%20d%3D%22M0%204%20Q60%2016%20120%204%20T240%204%22%20fill%3D%22none%22%20stroke%3D%22%233b4a40%22%20stroke-width%3D%221.5%22/%3E%3Cg%20opacity%3D%220.35%22%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%2219%22%20r%3D%229%22%20fill%3D%22%23ff5a4d%22%20opacity%3D%22.22%22/%3E%3Cellipse%20cx%3D%2230%22%20cy%3D%2219%22%20rx%3D%223.5%22%20ry%3D%225.5%22%20fill%3D%22%23ff5a4d%22/%3E%3C/g%3E%3Crect%20x%3D%2227.5%22%20y%3D%2210%22%20width%3D%225%22%20height%3D%224%22%20fill%3D%22%2355605a%22/%3E%3Cg%20opacity%3D%221%22%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%2219%22%20r%3D%229%22%20fill%3D%22%23ffc24d%22%20opacity%3D%22.22%22/%3E%3Cellipse%20cx%3D%2290%22%20cy%3D%2219%22%20rx%3D%223.5%22%20ry%3D%225.5%22%20fill%3D%22%23ffc24d%22/%3E%3C/g%3E%3Crect%20x%3D%2287.5%22%20y%3D%2210%22%20width%3D%225%22%20height%3D%224%22%20fill%3D%22%2355605a%22/%3E%3Cg%20opacity%3D%220.35%22%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%2219%22%20r%3D%229%22%20fill%3D%22%234fd18b%22%20opacity%3D%22.22%22/%3E%3Cellipse%20cx%3D%22150%22%20cy%3D%2219%22%20rx%3D%223.5%22%20ry%3D%225.5%22%20fill%3D%22%234fd18b%22/%3E%3C/g%3E%3Crect%20x%3D%22147.5%22%20y%3D%2210%22%20width%3D%225%22%20height%3D%224%22%20fill%3D%22%2355605a%22/%3E%3Cg%20opacity%3D%221%22%3E%3Ccircle%20cx%3D%22210%22%20cy%3D%2219%22%20r%3D%229%22%20fill%3D%22%23ffe2b0%22%20opacity%3D%22.22%22/%3E%3Cellipse%20cx%3D%22210%22%20cy%3D%2219%22%20rx%3D%223.5%22%20ry%3D%225.5%22%20fill%3D%22%23ffe2b0%22/%3E%3C/g%3E%3Crect%20x%3D%22207.5%22%20y%3D%2210%22%20width%3D%225%22%20height%3D%224%22%20fill%3D%22%2355605a%22/%3E%3C/svg%3E"); animation-delay: -1.2s; }
+@keyframes xmas-blink { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
+
+/* czapka na logo */
+.navbar .brand-logo { position: relative; }
+.navbar .brand-logo::after {
+  content: ''; position: absolute; left: -11px; top: -10px; width: 27px; height: 23px;
+  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2040%2034%22%3E%3Cpath%20d%3D%22M6%2026C8%2010%2020%202%2034%2010l3%209-7-4c-1%204%200%208%201%2011z%22%20fill%3D%22%23d63a34%22/%3E%3Crect%20x%3D%223%22%20y%3D%2224%22%20width%3D%2231%22%20height%3D%228%22%20rx%3D%224%22%20fill%3D%22%23f4f1ec%22/%3E%3Ccircle%20cx%3D%2236%22%20cy%3D%2220%22%20r%3D%224%22%20fill%3D%22%23f4f1ec%22/%3E%3C/svg%3E") no-repeat center / contain; transform: rotate(-18deg); pointer-events: none;
+}
+
+/* delikatny śnieg */
+html::after {
+  content: ''; position: fixed; inset: -420px 0 0 0; z-index: 90; pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22420%22%20height%3D%22420%22%20fill%3D%22%23fff%22%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%2240%22%20r%3D%221.6%22%20opacity%3D%220.6%22/%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%22120%22%20r%3D%221.1%22%20opacity%3D%220.45%22/%3E%3Ccircle%20cx%3D%22260%22%20cy%3D%2230%22%20r%3D%221.3%22%20opacity%3D%220.5%22/%3E%3Ccircle%20cx%3D%22370%22%20cy%3D%22190%22%20r%3D%221.8%22%20opacity%3D%220.55%22/%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%22260%22%20r%3D%221%22%20opacity%3D%220.4%22/%3E%3Ccircle%20cx%3D%22210%22%20cy%3D%22330%22%20r%3D%221.5%22%20opacity%3D%220.5%22/%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%22390%22%20r%3D%221.1%22%20opacity%3D%220.45%22/%3E%3C/svg%3E"), url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22420%22%20height%3D%22420%22%20fill%3D%22%23fff%22%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%22150%22%20r%3D%221%22%20opacity%3D%220.3%22/%3E%3Ccircle%20cx%3D%22180%22%20cy%3D%2260%22%20r%3D%220.8%22%20opacity%3D%220.3%22/%3E%3Ccircle%20cx%3D%22300%22%20cy%3D%22250%22%20r%3D%221%22%20opacity%3D%220.3%22/%3E%3Ccircle%20cx%3D%22400%22%20cy%3D%2280%22%20r%3D%220.8%22%20opacity%3D%220.25%22/%3E%3Ccircle%20cx%3D%22120%22%20cy%3D%22380%22%20r%3D%221%22%20opacity%3D%220.3%22/%3E%3C/svg%3E"); opacity: .7;
+  animation: xmas-snow 24s linear infinite;
+}
+@keyframes xmas-snow { to { transform: translateY(420px); } }
+
+/* świąteczne kolory: czerwień, zieleń i złoto */
+body::before {
+  background:
+    radial-gradient(ellipse 620px 320px at 78% 22%, rgba(160,38,34,.30), transparent 70%),
+    radial-gradient(ellipse 520px 340px at 6% 62%, rgba(30,110,72,.22), transparent 70%),
+    radial-gradient(circle 70px at 96% 44%, rgba(200,150,60,.24), transparent 100%),
+    radial-gradient(circle 46px at 11% 20%, rgba(200,150,60,.20), transparent 100%),
+    radial-gradient(circle 40px at 47% 30%, rgba(180,50,40,.20), transparent 100%);
+}
+.home-title-accent { color: #e5544b; -webkit-text-fill-color: #e5544b; }
+.card-price .product-price-pln { color: #f2c66d; }
+.product-card:hover .card-media { border-color: #c9a24f; }
+.home-featured-slide.slide-purple, .home-featured-slide.slide-deal { background: radial-gradient(circle at 82% 28%, #4a1d1c 0%, #241819 42%, #19191b 100%); }
+.home-search-btn, .home-featured-btn, .promo-banner-btn, .agent-banner-btn, .scroll-to-top { background: #c8352f !important; color: #ffffff !important; -webkit-text-fill-color: #ffffff; }
+.nav-link.active, .category-chip.active { background: #c8352f !important; border-color: #c8352f !important; color: #ffffff !important; }
+
+/* popupy */
+#languagePopupOverlay .language-modal-card, #agentPopupOverlay .agent-modal-card, #popupOverlay .popup-card {
+  background: radial-gradient(circle at 50% -10%, rgba(200,53,47,.45), transparent 58%), #1b1a1b !important;
+  border-color: rgba(212,168,83,.55) !important; box-shadow: 0 0 60px rgba(200,53,47,.22), 0 24px 60px rgba(0,0,0,.55);
+}
+#languagePopupOverlay .language-confirm-btn, #agentPopupOverlay button[onclick="confirmAgentSelection()"], #popupOverlay .popup-btn-v2 {
+  background: linear-gradient(135deg, #d9433b, #a92520) !important; color: #ffffff !important; -webkit-text-fill-color: #ffffff; box-shadow: 0 8px 24px rgba(200,53,47,.35) !important;
+}
+#popupOverlay .popup-btn-v2 * { color: #ffffff !important; -webkit-text-fill-color: #ffffff; }
+#popupOverlay .popup-code-section { background: rgba(212,168,83,.10) !important; border-color: #d4a853 !important; }
+#popupOverlay .popup-code-section * { color: #f2c66d !important; }
+#agentPopupOverlay .agent-select-btn:has(> div:last-child > div) { border-color: #d4a853 !important; background: rgba(212,168,83,.12) !important; }
+#agentPopupOverlay .agent-select-btn > div:last-child:not(:empty) { border-color: #d4a853 !important; }
+#agentPopupOverlay .agent-select-btn > div:last-child > div { background: #d4a853 !important; }
+
+@media (max-width: 900px) { .navbar::before, .navbar::after { left: 0; right: 0; } }
+@media (prefers-reduced-motion: reduce) { html::after, .navbar::before, .navbar::after { animation: none; } }
+
+/* miejsce na lampki nad banerem */
+.promo-banner { margin-top: 24px; }
