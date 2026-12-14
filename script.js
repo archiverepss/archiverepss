@@ -14446,6 +14446,17 @@ const products = [
     linkUsfans: "https://usfans.com/product/2/7aJstQRDIIZSfqbupKedtIvHaPmYYyF0Oy9-3Jwlkb5VL0mrW4F6TA?ref=archivee",
     rating: 5
   },
+  {
+    name: "Alurehope \"hopes\" zip up hoodie",
+    category: "Hoodies",
+    subcategory: "zip-ups",
+    price: "$39.82",
+    image: "https://si.geilicdn.com/wdseller211957776-675c000001a238df5caf0a20e273_1179_1179.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7919831083",
+    linkUsfans: "https://usfans.com/product/3/7919831083?ref=archivee",
+    tag: "HOTDOG",
+    rating: 5
+  },
 ];
 
 // ============================================
