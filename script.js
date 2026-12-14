@@ -14457,6 +14457,52 @@ const products = [
     tag: "HOTDOG",
     rating: 5
   },
+  {
+    name: "Nike x Supreme Socks",
+    category: "Underwear",
+    price: "$3.84",
+    image: "https://si.geilicdn.com/pcitem1234071531-5c3e000001858725ccd60a2301a5_1276_1276.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7592626537&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7592626537?ref=archivee",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "Burberry Socks",
+    category: "Underwear",
+    price: "$4.84",
+    image: "https://si.geilicdn.com/pcitem1944479080-411c00000197c0d2b9410a81347d_3024_3024.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7500938152&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7500938152?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "Balenciaga  x Gucci Socks",
+    category: "Underwear",
+    price: "$4.84",
+    image: "https://si.geilicdn.com/open1847561709-1234478995-58e2000001963957e07d0a23b4de_1080_1080.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7449111696&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7449111696?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "Vivienne Westwood Socks",
+    category: "Underwear",
+    price: "$1.83",
+    image: "https://cbu01.alicdn.com/img/ibank/O1CN01e0tlod1RHRHaT2hOR_!!2220176752086-0-cib.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fdetail.1688.com%2Foffer%2F976411092926.html&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/1/976411092926?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "Ami Socks",
+    category: "Underwear",
+    price: "$4.99",
+    image: "https://si.geilicdn.com/pcitem1234071531-11cb0000019ad335f7e60a20e7c7_1276_1276.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7620300075&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7620300075?ref=archivee",
+    rating: 5
+  },
 ];
 
 // ============================================
