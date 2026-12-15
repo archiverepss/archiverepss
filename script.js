@@ -5716,8 +5716,8 @@ const products = [
     name: "ARMANI TSHIRTS",
     category: "Tshirts",
     price: "$7.37",
-    image: "https://media.usfans.com/2026/08/01/183736/c23a1f4b-46c6-49d9-a8a6-7f18e2970e07.jpg",
-    linkKakobuy: "https://ikako.vip/rmgg5",
+    image: "./items/img-1797371731947.webp",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fdetail.1688.com%2Foffer%2F918881654433.html&affcode=archivee",
     linkUsfans: "https://usfans.com/product/1/918881654433?ref=TX9V9N",
     tag: "BUDGET",
     rating: 5
@@ -8775,9 +8775,8 @@ const products = [
   {
     name: "Corvidae Shiny Black V2 Puffer Jacket",
     category: "Jackets",
-    subcategory: "puffer",
     price: "$97.73",
-    image: "https://media.usfans.com/2026/08/11/154551/1c070386-ccdc-458c-b31c-ca8536d59167.jpg",
+    image: "./items/img-1797371932089.webp",
     linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fft%3Dt%26id%3D856300197629",
     linkUsfans: "https://usfans.com/product/2/3jkti8cX_Kvhd9nKLqrwga99HO0Uh8Z8LshV02zt4lCCmyd_rOYY3w?ref=TX9V9N",
     tag: "ANGELKING",
@@ -9221,9 +9220,8 @@ const products = [
   {
     name: "MCM BACKPACK",
     category: "Belts",
-    subcategory: "backpacks",
     price: "$25.77",
-    image: "https://media.usfans.com/2026/09/09/221442/675a7358-5996-416e-a470-70e7b7a7b231.jpg",
+    image: "./items/img-1797372170672.webp",
     linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fdetail.1688.com%2Foffer%2F895935826282.html",
     linkUsfans: "https://usfans.com/product/1/895935826282?ref=TX9V9N",
     tag: "RANDOM",
