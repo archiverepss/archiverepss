@@ -14501,6 +14501,66 @@ const products = [
     linkUsfans: "https://usfans.com/product/3/7620300075?ref=archivee",
     rating: 5
   },
+  {
+    name: "Undercover Chuut Sweater",
+    category: "Hoodies",
+    subcategory: "sweaters",
+    price: "$23.60",
+    image: "https://img.alicdn.com/bao/uploaded/i3/2652892586/O1CN01NAr1Ln1UyRJVQoWnS_!!2652892586.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D973428788087&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/C7ULiuqP82eVJ4NcZhW3Q_BA6ke7zbOBIsUoQaZY-NT0Me3HnCfXFA?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "Undercover CindyShermen crewneck",
+    category: "Hoodies",
+    subcategory: "sweaters",
+    price: "$24.04",
+    image: "https://img.alicdn.com/bao/uploaded/i4/2652892586/O1CN01NZXP5Y1UyRAA7XbZe_!!2652892586.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D775465673805&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/xfoxeAZLI2EYhyafZCGBU0fv1sVRnM_RHWN71btY1KJu9DDcIgV83g?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "Vivienne westwood \"Too fast to live\" tee",
+    category: "Tshirts",
+    price: "$16.89",
+    image: "https://img.alicdn.com/bao/uploaded/i3/3926619803/O1CN01n2nb8SIfqJC2vHAO_!!3926619803.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1057729766988&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/go7dJoHGU7483EDtpOO3lvZ2TGhQjlQRNK6SK9NWtneKBi1DeBdez7U?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "Hysteric Glamour Belt",
+    category: "Belts",
+    subcategory: "belts",
+    price: "$9.08",
+    image: "https://img.alicdn.com/bao/uploaded/i2/2126072107/O1CN01h6j6zf1RR3bslTIJ5_!!2126072107.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D990111196122&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/yecDJdMRZ4vcNM8UG-18hfYf3jZzI_76U_4ktm4XJIJv_FYUI04pKg?ref=archivee",
+    tag: "BDSS",
+    rating: 5
+  },
+  {
+    name: "Hysteric Glamour Johnny Thunders tee",
+    category: "Tshirts",
+    price: "$22.02",
+    image: "https://img.alicdn.com/bao/uploaded/i2/2126072107/O1CN01RAXHPI2mWaE4PQBp_!!2126072107.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1096817362976&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/EIjqm4CafBXu5LV_uPwdPClDETb1tIc90PH1Ijw3yB2Ou-ua-wrgU9Y?ref=archivee",
+    tag: "BDSS",
+    rating: 5
+  },
+  {
+    name: "Hysteric Glamour Hagi Jeans",
+    category: "Pants",
+    price: "$67.33",
+    image: "https://img.alicdn.com/bao/uploaded/i1/2126072107/O1CN014ODVaQvnudG68gFc_!!2126072107.heic",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D988104391140&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/Codqe-62kDQ26hv0Fmo87VXoO2AyNV_v3tqVltemY1utB3E92sbO8w?ref=archivee",
+    tag: "BDSS",
+    rating: 5
+  },
 ];
 
 // ============================================
