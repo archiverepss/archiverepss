@@ -14561,6 +14561,37 @@ const products = [
     tag: "BDSS",
     rating: 5
   },
+  {
+    name: "Dior Glitter Jeans",
+    category: "Pants",
+    price: "$155.97",
+    image: "./items/img-1797466148033.webp",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7824610063&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7824610063?ref=archivee",
+    tag: "ATM / BEST",
+    rating: 5
+  },
+  {
+    name: "Vivienne Westwood Necklace",
+    category: "Belts",
+    price: "$27.41",
+    image: "https://si.geilicdn.com/open1650744058-1234478995-78ff0000018dd532135b0a232357_1280_1280.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7222862598&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7222862598?ref=archivee",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "Raf Simons Riot Sweater",
+    category: "Hoodies",
+    subcategory: "sweaters",
+    price: "$33.96",
+    image: "./items/img-1797466700334.webp",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1104410631326&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/xH4TqD3lWS4m7AulvhdRfJCFQHtr6s49z022d8rYk5j_kGMsU63FL7U?ref=archivee",
+    tag: "BEST",
+    rating: 5
+  },
 ];
 
 // ============================================
