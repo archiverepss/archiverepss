@@ -14624,6 +14624,36 @@ const products = [
     tag: "BEST",
     rating: 5
   },
+  {
+    name: "Hysteric Glamour Ramones Hoodie",
+    category: "Hoodies",
+    price: "$56.21",
+    image: "https://img.alicdn.com/bao/uploaded/i1/2025450085/O1CN01VMiu511CUylzyeYRQ_!!2025450085.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D997869174587&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/D7cu2jZDVwtFQ97mKX0LjCwBeg4UV833Fdtqd5hADxDtaAiCT5zDzA?ref=archivee",
+    tag: "HONGSHENG",
+    rating: 5
+  },
+  {
+    name: "Number Nine \"Noir\" Jeans",
+    category: "Pants",
+    price: "$41.39",
+    image: "./items/img-1797529247797.webp",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7924412123&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7924412123?ref=archivee",
+    tag: "KKY7",
+    rating: 5
+  },
+  {
+    name: "Number Nine \"Note\" Tee",
+    category: "Tshirts",
+    price: "$23.11",
+    image: "https://si.geilicdn.com/wdseller1744067351-0d38000001a1ea18c6f80a239678_1320_1760.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7886213823&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7886213823?ref=archivee",
+    tag: "KKY7",
+    rating: 5
+  },
 ];
 
 // ============================================
