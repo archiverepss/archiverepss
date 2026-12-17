@@ -14592,6 +14592,38 @@ const products = [
     tag: "BEST",
     rating: 5
   },
+  {
+    name: "LV Cashmere Scarf",
+    category: "Belts",
+    subcategory: "scarfs",
+    price: "$13.13",
+    image: "./items/img-1797521471321.webp",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7900963902&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7900963902?ref=archivee",
+    tag: "BAYMAX",
+    rating: 5
+  },
+  {
+    name: "Stussy Boxers 3PACK",
+    category: "Underwear",
+    price: "$21.44",
+    image: "https://si.geilicdn.com/pcitem1234071531-1df20000019632a742530a811411_1080_1080.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7428794417&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7428794417?ref=archivee",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "ERD Taboo Girl Sweater",
+    category: "Hoodies",
+    subcategory: "sweaters",
+    price: "$47.87",
+    image: "./items/img-1797522360228.webp",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7641075455&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7641075455?ref=archivee",
+    tag: "BEST",
+    rating: 5
+  },
 ];
 
 // ============================================
