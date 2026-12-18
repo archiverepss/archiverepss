@@ -14662,6 +14662,46 @@ const products = [
     linkUsfans: "https://usfans.com/product/2/CF3sIYU-GH_3bDCATb9MexUks0bgueGz28f6XY2tFCtbSd914q4OCi0?ref=archivee",
     rating: 5
   },
+  {
+    name: "Tabbic White Jeans",
+    category: "Pants",
+    price: "$26.72",
+    image: "./items/img-1797603740096.webp",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1066522910978&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/9q4tlRSnvJCPvIH_OdNDbTScFO4MUqaeSZZORIBKaq6yEQzb4Im5Atg?ref=archivee",
+    tag: "TABBIC",
+    rating: 5
+  },
+  {
+    name: "Tabbic Feather Blue Jeans",
+    category: "Pants",
+    price: "$31.63",
+    image: "./items/img-1797603999521.webp",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1049944720078&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/QP81T7syoCwtUN5T0fHaFQjzdQMFPOt9NRN_XtOE3VTi1b9bCQ2MPDg?ref=archivee",
+    tag: "TABBIC",
+    rating: 5
+  },
+  {
+    name: "Tabbic \"Storm Black\" Jeans",
+    category: "Pants",
+    price: "$31.82",
+    image: "./items/img-1797604098881.webp",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1050090192296&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/_7Y_gvB2uda7cFTTR4u_r9Ek9LMHWou5b8nVnb4My2lQIK6Qxa6OyTc?ref=archivee",
+    tag: "TABBIC",
+    rating: 5
+  },
+  {
+    name: "Tabbic Black Waxed Jeans",
+    category: "Pants",
+    price: "$32.20",
+    image: "https://img.alicdn.com/bao/uploaded/i2/2222255986096/O1CN01vUpvpY1uu1YpX4p3t_!!2222255986096.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1048090558161&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/VmAKtTG1hHvilWBkoJrHFzCuudQJ8O2BHLNwpKcFrZHDA3W6hlGCBXw?ref=archivee",
+    tag: "TABBIC",
+    rating: 5
+  },
 ];
 
 // ============================================
