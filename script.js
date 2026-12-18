@@ -14654,6 +14654,15 @@ const products = [
     tag: "KKY7",
     rating: 5
   },
+  {
+    name: "SLP GRAY JEANS",
+    category: "Pants",
+    price: "$45.93",
+    image: "./items/img-1797556596723.webp",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1087869436378&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/CF3sIYU-GH_3bDCATb9MexUks0bgueGz28f6XY2tFCtbSd914q4OCi0?ref=archivee",
+    rating: 5
+  },
 ];
 
 // ============================================
