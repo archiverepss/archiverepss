@@ -9037,7 +9037,7 @@ const products = [
     name: "BALENCIAGA PARIS WASHED HOODIE",
     category: "Hoodies",
     price: "$56.18",
-    image: "https://media.usfans.com/2026/06/15/173455/fe3734de-aee5-45bc-8ee5-368bccd00f34.jpg",
+    image: "./items/img-1797602459610.webp",
     linkKakobuy: "https://item.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7640943546",
     linkUsfans: "https://usfans.com/product/3/7640943546?ref=TX9V9N",
     tag: "THUNDER",
