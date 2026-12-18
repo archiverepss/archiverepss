@@ -14702,6 +14702,57 @@ const products = [
     tag: "TABBIC",
     rating: 5
   },
+  {
+    name: "No E Mosen Jeans",
+    category: "Pants",
+    price: "$55.76",
+    image: "https://img.alicdn.com/bao/uploaded/i1/2214662668840/O1CN01d6sVan2FAmHFFA9fo_!!2214662668840.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D776842151892&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/Jb_sg1ANb5yXGQQV59GVtxwkqkdy9lF47w1KItPruA5XjbBDcEvnng?ref=archivee",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "ERD Patch Jeans",
+    category: "Pants",
+    price: "$65.54",
+    image: "./items/img-1797628418303.webp",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D899001889060&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/PuC_WfnSay1M1PD7wzggdeGTd4hboYMjt2nKjjHDjCwTqZckNZVYPw?ref=archivee",
+    tag: "BDSJ",
+    rating: 5
+  },
+  {
+    name: "Mowalola Cuffed Sweats",
+    category: "Pants",
+    price: "$29.72",
+    image: "./items/img-1797628901638.webp",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D970955320865&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/GPHImBzKAsWCi9es51fIKA60twL7IgbsXEHgDQ1MgIFg7xEO6et3Ww?ref=archivee",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "Mowalola Zip-Up hoodie",
+    category: "Hoodies",
+    subcategory: "zip-ups",
+    price: "$36.76",
+    image: "./items/img-1797629002469.webp",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D970955320865&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/GPHImBzKAsWCi9es51fIKA60twL7IgbsXEHgDQ1MgIFg7xEO6et3Ww?ref=archivee",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "Belvet Sweatpants",
+    category: "Pants",
+    price: "$31.44",
+    image: "./items/img-1797629147513.webp",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7873004062&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7873004062?ref=archivee",
+    tag: "ALIENSTUDIO",
+    rating: 5
+  },
 ];
 
 // ============================================
