@@ -14753,6 +14753,16 @@ const products = [
     tag: "ALIENSTUDIO",
     rating: 5
   },
+  {
+    name: "Supreme Satin Applique Hoodie",
+    category: "Hoodies",
+    price: "$42.56",
+    image: "./items/img-1797635145567.webp",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1037213558758&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/G7PQR8XG8nvjb0_p_G95a52HU0zwic2NX3bt1a5rn5r_5fS6NRANDaY?ref=archivee",
+    tag: "DRAGONREP",
+    rating: 5
+  },
 ];
 
 // ============================================
