@@ -14784,6 +14784,46 @@ const products = [
     tag: "TOPHOT",
     rating: 5
   },
+  {
+    name: "Celine Sweater",
+    category: "Hoodies",
+    subcategory: "sweaters",
+    price: "$24.77",
+    image: "https://si.geilicdn.com/ch2052373231-127f000001a14a8699be0a81347d_1179_1162.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7874876321&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7874876321?ref=archivee",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "Undercover Razor Blade tee",
+    category: "Tshirts",
+    price: "$22.42",
+    image: "https://img.alicdn.com/bao/uploaded/i1/3578229930/O1CN01EVkw9fgVCVC1dy1y_!!3578229930.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1093560027388&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/0QmP2UR1bYzpGOoibXx6Koe5pVdSGVQTAOh9FDvEQC3JiD9EMqeiVTs?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "Undercover Arts & Crafts Skull Jeans",
+    category: "Pants",
+    price: "$71.30",
+    image: "https://si.geilicdn.com/wdseller2016232935-48af000001a2414f032c0a2301ec_1206_1608.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7918728221&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7918728221?ref=archivee",
+    tag: "537Cute",
+    rating: 5
+  },
+  {
+    name: "Undercover AW02 Velvet jeans",
+    category: "Pants",
+    price: "$71.18",
+    image: "./items/img-1797884487689.webp",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7897091410",
+    linkUsfans: "https://usfans.com/product/3/7897091410?ref=archivee",
+    tag: "Kairos",
+    rating: 5
+  },
 ];
 
 // ============================================
