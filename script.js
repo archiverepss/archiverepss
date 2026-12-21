@@ -14763,6 +14763,27 @@ const products = [
     tag: "DRAGONREP",
     rating: 5
   },
+  {
+    name: "Undercover wormhole hoodie",
+    category: "Hoodies",
+    price: "$32.38",
+    image: "https://img.alicdn.com/bao/uploaded/i3/2652892586/O1CN01YJOqdn1UyRI7L3cy8_!!2652892586.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D941210696687&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/mkCozuw1SRpQCm7p__eX3gn4UJ7U1ylgEOBFM_T2EOmAst-r24-J3Q?ref=archivee",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "Chrome Hearts Zip-Up hoodie (black)",
+    category: "Hoodies",
+    subcategory: "zip-ups",
+    price: "$48.07",
+    image: "./items/img-1797815416727.webp",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7842470102&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7842470102?ref=archivee",
+    tag: "TOPHOT",
+    rating: 5
+  },
 ];
 
 // ============================================
