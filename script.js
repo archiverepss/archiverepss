@@ -14824,6 +14824,55 @@ const products = [
     tag: "Kairos",
     rating: 5
   },
+  {
+    name: "Levis 511 Pure Black Slim",
+    category: "Pants",
+    price: "$23.12",
+    image: "https://si.geilicdn.com/wdseller1932420774-186b0000019a8cfae9d60a230449_1200_1200.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7606207011&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7606207011?ref=archivee",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "Levis 505 gray washed",
+    category: "Pants",
+    price: "$26.45",
+    image: "https://si.geilicdn.com/wdseller1932420774-01f80000019cfd00f7250a230246_1206_1608.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7712937096&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7712937096?ref=archivee",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "Levis 505 Blue jeans",
+    category: "Pants",
+    price: "$26.28",
+    image: "https://si.geilicdn.com/wdseller1932420774-20870000019a9f49c80b0a23c191_1206_1608.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7611692005&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7611692005?ref=archivee",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "Levis 501 Black",
+    category: "Pants",
+    price: "$26.45",
+    image: "https://si.geilicdn.com/wdseller1932420774-4191000001a12b9222e80a23921d_1206_1608.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7874396612&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7874396612?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "Levis 501 Pure Black Jeans",
+    category: "Pants",
+    price: "$27.44",
+    image: "https://si.geilicdn.com/wdseller1932420774-76eb000001a1f36f21890a81330f_1206_1206.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7905829447&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7905829447?ref=archivee",
+    tag: "RANDOM",
+    rating: 5
+  },
 ];
 
 // ============================================
