@@ -14933,6 +14933,108 @@ const products = [
     tag: "BEST / KEFINE",
     rating: 5
   },
+  {
+    name: "Dior Let's Rock tee",
+    category: "Tshirts",
+    price: "$16.47",
+    image: "https://si.geilicdn.com/weidian1990386733-336e0000019fddf71ba20a2303ee_2142_2856.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7821154285&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7821154285?ref=archivee",
+    tag: "Kairos",
+    rating: 5
+  },
+  {
+    name: "20471120 Kises Longsleeve",
+    category: "Tshirts",
+    subcategory: "longsleeve",
+    price: "$34.11",
+    image: "https://img.alicdn.com/bao/uploaded/i2/2216391452427/O1CN01QrfNsd08C2I2Rogk_!!2216391452427.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1047228569527&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/UOLbjnM8ctjLukHK3d8ZXbzOYEMaDnJacSFUxNX-BEofvRIi7VZo-Ok?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "Beauty Beast blue-purple hoodie",
+    category: "Hoodies",
+    price: "$76.48",
+    image: "https://img.alicdn.com/bao/uploaded/i1/2216391452427/O1CN01oQ2z481TncNaiFrNz_!!2216391452427.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1031757993361&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/wZCRTtZ7fSIoc_L9wfdhalu5ajqNStc446w-E7qN10bqrRWpd9jtIao?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "Junya Watanabe 2003 sweater",
+    category: "Hoodies",
+    subcategory: "sweaters",
+    price: "$48.07",
+    image: "https://si.geilicdn.com/wdseller2107291128-44c9000001a1e083b8d30a813617_1179_1572.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7903176988&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7903176988?ref=archivee",
+    tag: "BubuCute",
+    rating: 5
+  },
+  {
+    name: "Beauty Beast \"More Faster\" Hoodie",
+    category: "Hoodies",
+    price: "$56.28",
+    image: "https://img.alicdn.com/bao/uploaded/i4/2201218017987/O1CN01IDFDAqq3I7H2b8G8~crop,160,0,960,1280~_!!2201218017987.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1080447805663&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/OTXzFR5hAABoiKaAvwYYEReQZozrqOYzOdwOKRkupdXy30V8Aj3eqqI?ref=archivee",
+    tag: "NightMoonL",
+    rating: 5
+  },
+  {
+    name: "Beauty Beast Playboy Tee",
+    category: "Tshirts",
+    price: "$25.34",
+    image: "https://img.alicdn.com/bao/uploaded/i2/2201218017987/O1CN01kVb47w28s6WSnaeVf~crop,150,0,900,1200~_!!2201218017987.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1058242016997&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/z69oZkZ2Zdbg_AiggYhsEt9kuyCD2T_ZMhvFqTX_lOIHXO-4rhaM8yM?ref=archivee",
+    tag: "NightMoonL",
+    rating: 5
+  },
+  {
+    name: "Beauty Beast \"Sweet Blood Honey\" Hoodie",
+    category: "Hoodies",
+    price: "$45.79",
+    image: "https://img.alicdn.com/bao/uploaded/i1/2201218017987/O1CN015fDeTxaGxoC1IZBV_!!2201218017987.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1073547403516&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/ZjLSv_TDE3BKeliZfqeO9jSuahDShmXYrNgRU6bbs0Y-67RKdfjDt_w?ref=archivee",
+    tag: "NightMoonL",
+    rating: 5
+  },
+  {
+    name: "Beauty:Beast 99AW nurse blood honey",
+    category: "Hoodies",
+    price: "$46.11",
+    image: "https://img.alicdn.com/bao/uploaded/i2/2201218017987/O1CN01wrvPLnhn4uL2R3yK_!!2201218017987.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1075430145067&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/Gpisr4G8qCG7cXAh4_5sz71D_OGhDujffPmOLgC4t5Vnn8QaQ6mbD2Y?ref=archivee",
+    tag: "NightMoonL",
+    rating: 5
+  },
+  {
+    name: "Gucci Mare Gothicum sweatshirt",
+    category: "Hoodies",
+    subcategory: "sweaters",
+    price: "$49.73",
+    image: "https://si.geilicdn.com/wdseller1744067351-513b000001a18e55069b0a23038e_1320_1729.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7889209830&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7889209830?ref=archivee",
+    tag: "KKY7",
+    rating: 5
+  },
+  {
+    name: "Ne-Net Bunny Sweater",
+    category: "Hoodies",
+    subcategory: "sweaters",
+    price: "$29.77",
+    image: "https://si.geilicdn.com/wdseller1744067351-75c3000001a28d710c100a2394e1_1320_1761.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7924247055&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7924247055?ref=archivee",
+    tag: "KKY7",
+    rating: 5
+  },
 ];
 
 // ============================================
