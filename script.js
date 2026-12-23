@@ -14883,6 +14883,56 @@ const products = [
     tag: "ALIEN",
     rating: 5
   },
+  {
+    name: "Beauty Beast Tee",
+    category: "Tshirts",
+    price: "$16.91",
+    image: "https://img.alicdn.com/bao/uploaded/i4/2217833886419/O1CN01v7S8VvqcVGF8hI9Q~hdr~_!!2217833886419.heic",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1079938292126&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/7Ak1DkUy5XLLCDuAQzrT4Py4fweJ2wJlvf96BYUji3VqMZyhBxJz7zU?ref=archivee",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "beauty beast ss00 dark knight tink tee",
+    category: "Tshirts",
+    price: "$48.07",
+    image: "https://si.geilicdn.com/wdseller1975591394-0b9b000001a00bc13dc10a21146b_1254_1254.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7602014433&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7602014433?ref=archivee",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "Beauty Beast 97ss tee",
+    category: "Tshirts",
+    price: "$18.39",
+    image: "https://img.alicdn.com/imgextra/i2/2217833886419/O1CN01CcUdMx1xHxV7p5Pki_!!2217833886419.heic",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1067844578100&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/OJgfprTd7gayF3S1oCPlHB_nU-R-0aWuQ9aeBNzoIOFXrvTr6woK7f4?ref=archivee",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "Beauty Beast SS99 Tee",
+    category: "Tshirts",
+    price: "$39.75",
+    image: "https://si.geilicdn.com/wdseller1975591394-1ce8000001a00ba76eea0a2103bd_1254_1254.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7815480870&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7815480870?ref=archivee",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "Undercover Groupie Hoodie",
+    category: "Hoodies",
+    price: "$61.37",
+    image: "https://si.geilicdn.com/wdseller1975591394-0a3c000001a0723b28740a2394a4_1254_1254.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7849426514&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7849426514?ref=archivee",
+    tag: "BEST / KEFINE",
+    rating: 5
+  },
 ];
 
 // ============================================
