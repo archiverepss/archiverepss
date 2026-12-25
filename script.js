@@ -15035,6 +15035,90 @@ const products = [
     tag: "KKY7",
     rating: 5
   },
+  {
+    name: "Bape Hoodie's",
+    category: "Hoodies",
+    subcategory: "zip-ups",
+    price: "$34.20",
+    image: "https://cbu01.alicdn.com/img/ibank/O1CN01iFjehy1ZHS6GRZqtF_!!2217972983169-0-cib.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fdetail.1688.com%2Foffer%2F809032413448.html&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/1/809032413448?ref=TX9V9N",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "Grailz London Zip-Up",
+    category: "Hoodies",
+    subcategory: "zip-ups",
+    price: "$24",
+    image: "https://cbu01.alicdn.com/img/ibank/O1CN01m2OIPo1nsSpKabSBs_!!2215853495145-0-cib.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fdetail.1688.com%2Foffer%2F945024230673.html&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/1/945024230673?ref=TX9V9N",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "Balenciaga Luxury Fur Hoodie",
+    category: "Hoodies",
+    subcategory: "zip-ups",
+    price: "$65.67",
+    image: "./items/img-1798213073726.webp",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1055599312046&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/flo8qx86M_Wq17wveE1SZbg_43KDXn4fjK8r45N1uAxdPlMBR3mmgKQ?ref=archivee",
+    tag: "APEXMADE / BEST",
+    rating: 5
+  },
+  {
+    name: "Supreme x mm6 Eagle Hoodie",
+    category: "Hoodies",
+    price: "$59.89",
+    image: "https://si.geilicdn.com/wdseller1983159826-6ccf000001a230f13a0c0a23724b_1320_1308.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7907683688&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7907683688?ref=TX9V9N",
+    tag: "718 / BEST",
+    rating: 5
+  },
+  {
+    name: "Resident Evil tee",
+    category: "Tshirts",
+    price: "$26.53",
+    image: "https://si.geilicdn.com/wdseller2028523631-6937000001a18cd9bbf10a2304aa_768_1024.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7888781674&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7888781674?ref=TX9V9N",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "LGB Tee",
+    category: "Tshirts",
+    price: "$11.97",
+    image: "./items/img-1798213192695.webp",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1010157028001&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/xppznPUuA1LBshaDGnH-UX-FkqH3ZDwptTsthY9UCyNLzeGOz3B0AGE?ref=archivee",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "Gucci Demna Jeans",
+    category: "Pants",
+    price: "$58.22",
+    image: "./items/img-1798213298149.webp",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7875269500&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7875269500?ref=TX9V9N",
+    tag: "718 / BEST",
+    rating: 5
+  },
+  {
+    name: "Balenciaga Luxury Hoodie",
+    category: "Hoodies",
+    subcategory: "zip-ups",
+    price: "$48.21",
+    image: "https://si.geilicdn.com/wdseller1969611897-1df4000001a0188147d00a207569_1320_1110.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7875320424&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7875320424?ref=TX9V9N",
+    tag: "718 / BEST",
+    rating: 5
+  },
 ];
 
 // ============================================
