@@ -15119,6 +15119,66 @@ const products = [
     tag: "718 / BEST",
     rating: 5
   },
+  {
+    name: "Bazo Bracelet",
+    category: "Belts",
+    price: "$5.18",
+    image: "https://img.alicdn.com/bao/uploaded/i1/2207609022452/O1CN016JckLN1Tz4Ib9zZR8_!!2207609022452.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1056771950307&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/rIGIuE45tNuSzsfV_oQPPtFkAggMxUQfoxkGt6UJ1Voo1OOKvaKuXEY?ref=archivee",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "Blessed Bracelet",
+    category: "Belts",
+    price: "$3.45",
+    image: "https://img.alicdn.com/bao/uploaded/i2/2217628695348/O1CN01Zn2FRM1pNRCpEdC1b_!!2217628695348.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D906197698141&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/88_kii3ZeUJS_jhtBbEemgwmPQ71Sx5gl-QaTt87Thn1mvVo4MCckg?ref=archivee",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "Chrome Hearts Celtic Talon Belt",
+    category: "Belts",
+    subcategory: "belts",
+    price: "$50.04",
+    image: "https://si.geilicdn.com/weidian1860614617-0ca10000019cd80b5bdc0a23037f_1080_1080.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7844015404&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7844015404?ref=TX9V9N",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "Celine Unlock Your Fantasies",
+    category: "Hoodies",
+    price: "$49.88",
+    image: "https://si.geilicdn.com/wdseller2016232935-246e000001a1785db6cc0a230456_2560_2560.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/weidian/product/7883304990?affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7883304990?ref=archivee",
+    tag: "537cute",
+    rating: 5
+  },
+  {
+    name: "Balenciaga NYC Hoodie",
+    category: "Hoodies",
+    price: "$77.18",
+    image: "./items/img-1798238807177.webp",
+    linkKakobuy: "https://item3.kakobuy.com/taobao/product/850325222190?affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/88AWYnOweVUtH5U07pqxe94bFsLNrHSQjfb6_EC0AVVkBJXdRuVCTQ?ref=archivee",
+    tag: "BEST / SWAGMADE",
+    rating: 5
+  },
+  {
+    name: "NumbAsia Jacket",
+    category: "Jackets",
+    price: "$93.75",
+    image: "https://img.alicdn.com/bao/uploaded/i4/2221940821665/O1CN01WsbqOHgZTGF3daWO_!!2221940821665.png",
+    linkKakobuy: "https://item3.kakobuy.com/taobao/product/1085752880873?affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/xqMl2elBUely8m1FmuIpRiBGNmYMuFhiBPqRG3c3XRsIMPfnF6Ld0Hg?ref=archivee",
+    rating: 5
+  },
 ];
 
 // ============================================
