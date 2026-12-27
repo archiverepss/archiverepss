@@ -15154,7 +15154,7 @@ const products = [
     name: "Celine Unlock Your Fantasies",
     category: "Hoodies",
     price: "$49.88",
-    image: "https://si.geilicdn.com/wdseller2016232935-246e000001a1785db6cc0a230456_2560_2560.jpg",
+    image: "./items/img-1798403144477.webp",
     linkKakobuy: "https://item3.kakobuy.com/weidian/product/7883304990?affcode=archivee",
     linkUsfans: "https://usfans.com/product/3/7883304990?ref=archivee",
     tag: "537cute",
@@ -15177,6 +15177,64 @@ const products = [
     image: "https://img.alicdn.com/bao/uploaded/i4/2221940821665/O1CN01WsbqOHgZTGF3daWO_!!2221940821665.png",
     linkKakobuy: "https://item3.kakobuy.com/taobao/product/1085752880873?affcode=archivee",
     linkUsfans: "https://usfans.com/product/2/xqMl2elBUely8m1FmuIpRiBGNmYMuFhiBPqRG3c3XRsIMPfnF6Ld0Hg?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "Beauty Beast Ascii Longsleeve",
+    category: "Tshirts",
+    price: "$41.41",
+    image: "https://si.geilicdn.com/wdseller1944549967-5f29000001a20c4605730a23b4e0_1205_1205.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7912822290&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7912822290?ref=TX9V9N",
+    tag: "eyes",
+    rating: 5
+  },
+  {
+    name: "Celine My Worst Enemy sweater",
+    category: "Hoodies",
+    price: "$54.72",
+    image: "https://si.geilicdn.com/wdseller1944549967-78c9000001a1938aba3d0a231316_1290_1720.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7890169920&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7890169920?ref=TX9V9N",
+    rating: 5
+  },
+  {
+    name: "Balmain AW2015 sweater",
+    category: "Hoodies",
+    subcategory: "sweaters",
+    price: "$61.55",
+    image: "https://si.geilicdn.com/wdseller1944549967-1de8000001a20c3c97bb0a2302e6_1290_1700.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7909803659&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7909803659?ref=TX9V9N",
+    tag: "eyes",
+    rating: 5
+  },
+  {
+    name: "Gucci Low Tops",
+    category: "Shoes",
+    price: "$90.63",
+    image: "./items/img-1798403523077.webp",
+    linkKakobuy: "https://item3.kakobuy.com/taobao/product/1075861014111?affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/NsGC5p6JiPZ2s8HPy9dkp6z8w7xRQ6tSQV91ji7r-jYJPK9tvJbESog?ref=archivee",
+    tag: "makemood",
+    rating: 5
+  },
+  {
+    name: "Diesel x Adidas Forum Sneakers",
+    category: "Shoes",
+    price: "$149.51",
+    image: "https://si.geilicdn.com/wdseller1512790670-5a4a000001a2479d65ba0a210247_3618_4509.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/weidian/product/7925066464?affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7925066464?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "Cindervein x Converse",
+    category: "Shoes",
+    price: "$90.56",
+    image: "https://img.alicdn.com/bao/uploaded/i4/2221301785103/O1CN01E8ieMS1nZEGY5osaR~crop,250,0,1500,2000~_!!2221301785103.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/taobao/product/1052808406043?affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/ykdYmbpGlcjh03iiNQNLd0qBSmqf9vZAGO5-qJYiTIRrINh9UJHWKjc?ref=archivee",
     rating: 5
   },
 ];
