@@ -15393,18 +15393,6 @@ const outfits = [
 // ============================================
 const promotions = [
   {
-    name: "BALENCIAGA DEFENDER",
-    price: "$31.11",
-    pricePLN: "≈ 116 zł",
-    batch: "GOOD",
-    expiry: "-",
-    rating: 9,
-    image: "https://si.geilicdn.com/pcitem902084712424-298a0000019f38f33cec0a20e2c5_1440_1440.jpg",
-    link: "https://yolo66.x.yupoo.com/categories/930332?isSubCate=true",
-    tag: "YOLO",
-    category: "Shoes"
-  },
-  {
     name: "DERSCHUTZE & OTHER",
     price: "$18.83",
     pricePLN: "≈ 71 zł",
@@ -15414,18 +15402,6 @@ const promotions = [
     image: "https://si.geilicdn.com/wdseller1940384309-16070000019a4b06df420a230417_2560_2560.jpg",
     link: "https://pengreps.x.yupoo.com/categories/5074803",
     tag: "PENGREPS",
-    category: "All"
-  },
-  {
-    name: "ARCTERYX BETA BEST BATCH",
-    price: "$46.65",
-    pricePLN: "180 zł",
-    batch: "BEST",
-    expiry: "-",
-    rating: 10,
-    image: "https://www.outdoorxl.pl/media/catalog/product/cache/default/image/300x360/9df78eab33525d08d6e5fb8d27136e95/a/r/arcteryx-beta-jacket-men-s-black-m-black-0.jpg",
-    link: "https://usfans.com/product/3/7849571470?ref=TX9V9N",
-    tag: "DREAMREMAKE / BEST",
     category: "All"
   },
   {
