@@ -15237,6 +15237,89 @@ const products = [
     linkUsfans: "https://usfans.com/product/2/ykdYmbpGlcjh03iiNQNLd0qBSmqf9vZAGO5-qJYiTIRrINh9UJHWKjc?ref=archivee",
     rating: 5
   },
+  {
+    name: "ERD Don Van Vliet Longsleeve",
+    category: "Tshirts",
+    subcategory: "longsleeve",
+    price: "$29.86",
+    image: "https://si.geilicdn.com/wdseller1399882362-31fc0000018ecff4ea8b0a2301f1_1170_1321.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/weidian/product/7234491140?affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7234491140?ref=archivee",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "ERD Jeans",
+    category: "Pants",
+    price: "$47.38",
+    image: "https://si.geilicdn.com/wdseller1399882362-7ea10000019dbfd53ec00a23038e_1206_1206.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/weidian/product/7747970756?affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7747970756?ref=archivee",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "ERD Boxy Tee",
+    category: "Tshirts",
+    price: "$16.52",
+    image: "https://si.geilicdn.com/wdseller1399882362-092600000196e2bddf630a23111a_1206_1591.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/weidian/product/7469387375?affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7469387375?ref=archivee",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "Erd \"Shining Jack\" Longsleeve",
+    category: "Tshirts",
+    subcategory: "longsleeve",
+    price: "$26.19",
+    image: "./items/img-1798573808517.webp",
+    linkKakobuy: "https://item3.kakobuy.com/weidian/product/7801063213?affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7801063213?ref=archivee",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "ERD Zip Up hoodie",
+    category: "Hoodies",
+    subcategory: "zip-ups",
+    price: "$59.89",
+    image: "https://si.geilicdn.com/wdseller1399882362-61e2000001971cc250ba0a20e7c7_1206_1194.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/weidian/product/7480513411?affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7480513411?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "ERD Madonna Zip-Up Hoodie",
+    category: "Hoodies",
+    subcategory: "zip-ups",
+    price: "$59.89",
+    image: "https://si.geilicdn.com/wdseller1399882362-09410000019bf9af25d90a81347d_1320_1727.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/weidian/product/7675923912?affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7675923912?ref=archivee",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "ERD Goth Girl Hoodie",
+    category: "Hoodies",
+    price: "$48.04",
+    image: "https://si.geilicdn.com/wdseller1399882362-3b3c0000019b161f39eb0a23037f_1206_1802.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/weidian/product/7634573172?affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7634573172?ref=archivee",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "ERD God's Order For The Family Hoodie",
+    category: "Hoodies",
+    price: "$64.39",
+    image: "https://si.geilicdn.com/wdseller1399882362-1311000001a153888c410a22d535_1320_1320.jpg",
+    linkKakobuy: "https://item3.kakobuy.com/weidian/product/7878826252?affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7878826252?ref=archivee",
+    tag: "BEST",
+    rating: 5
+  },
 ];
 
 // ============================================
