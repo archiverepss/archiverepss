@@ -16004,6 +16004,114 @@ const sellers = [
     rating: 10,
     image: "./items/img-1798669567335.webp"
   },
+  {
+    name: "Hongsheng",
+    category: "clothing",
+    badge: "Najwyżej oceniany",
+    description: "Jeden z lepszych sprzedawców na Number Nine",
+    link: "https://doppel.fit/sellers/wmUmEjbTYTuB7TLTYHX11w",
+    rating: 9,
+    image: "https://cdn-icons-png.freepik.com/512/168/168814.png"
+  },
+  {
+    name: "Les Store",
+    category: "clothing",
+    badge: "Najwyżej oceniany",
+    description: "Dobry sprzedawca na spodnie Levi's",
+    link: "https://doppel.fit/sellers/MIIhIKZf4q5TYY2a1G9k5Q",
+    rating: 9,
+    image: "https://cdn-icons-png.freepik.com/512/168/168814.png"
+  },
+  {
+    name: "BDSS",
+    category: "clothing",
+    badge: "Najwyżej oceniany",
+    description: "Najlepszy sprzedawca na Hysteric Glamour oraz różne niszowe itemki",
+    link: "https://doppel.fit/sellers/Qo5reRKrDOxpvxZU5J-thQ",
+    rating: 9,
+    image: "https://cdn-icons-png.freepik.com/512/168/168814.png"
+  },
+  {
+    name: "RichBro",
+    category: "clothing",
+    badge: "Najwyżej oceniany",
+    description: "Dobry sprzedawca na buty Maison Margiela Chain links oraz inne niszowe itemy",
+    link: "https://doppel.fit/sellers/UJXLLqgDrMbvblA6kGNk_A",
+    rating: 9,
+    image: "https://cdn-icons-png.freepik.com/512/168/168814.png"
+  },
+  {
+    name: "TABBICSTUDIO",
+    category: "clothing",
+    badge: "Najwyżej oceniany",
+    description: "Sprzedawca na budżetowe spodnie z bardzo dobrą jakością",
+    link: "https://doppel.fit/sellers/t_lcGkT8sU3zmiWTs3wQhg",
+    rating: 9,
+    image: "https://cdn-icons-png.freepik.com/512/168/168814.png"
+  },
+  {
+    name: "BadMoodClub",
+    category: "clothing",
+    badge: "Najwyżej oceniany",
+    description: "Najlepszy sprzedawca na spodnie NoFaithStudios",
+    link: "https://doppel.fit/sellers/HkQjxdGSQAO0WEjEq-A5Eg",
+    rating: 9,
+    image: "https://cdn-icons-png.freepik.com/512/168/168814.png"
+  },
+  {
+    name: "SHTYJ",
+    category: "clothing",
+    badge: "Najwyżej oceniany",
+    description: "Bardzo dobry sprzedawca na spodnie Diora, oraz jeden z najlepszych na spodnie Undercover",
+    link: "https://doppel.fit/sellers/GVG9nWuuHO9Q_PMFdeFCuQ",
+    rating: 9,
+    image: "https://cdn-icons-png.freepik.com/512/168/168814.png"
+  },
+  {
+    name: "Deeds notwords",
+    category: "clothing",
+    badge: "Najwyżej oceniany",
+    description: "Jeden z najlepszych sprzedawców na spodnie Diora, oraz Najlepszy na spodnie Rick Owens",
+    link: "https://doppel.fit/sellers/65og4IUFv4kbLgeKxmc1oQ",
+    rating: 9,
+    image: "https://cdn-icons-png.freepik.com/512/168/168814.png"
+  },
+  {
+    name: "Sleepboy",
+    category: "clothing",
+    badge: "Najwyżej oceniany",
+    description: "Jeden z najlepszych sprzedawców na spodnie Undercover oraz ciuchy",
+    link: "https://doppel.fit/sellers/QNcK-wY5mW48vkc42dYMqQ",
+    rating: 9,
+    image: "https://cdn-icons-png.freepik.com/512/168/168814.png"
+  },
+  {
+    name: "Kefine",
+    category: "clothing",
+    badge: "Najwyżej oceniany",
+    description: "Najlepszy sprzedawca na niszowe itemki typu Beauty Beast,  20471120 itp",
+    link: "https://doppel.fit/sellers/soDgcGiGjX4LLyTseOOU9Q",
+    rating: 9,
+    image: "https://cdn-icons-png.freepik.com/512/168/168814.png"
+  },
+  {
+    name: "Dagger",
+    category: "clothing",
+    badge: "Najwyżej oceniany",
+    description: "Najlepszy sprzedawca na niszowe  itemki",
+    link: "https://doppel.fit/sellers/uP9PlzLU81PCl5R4dGmX1g",
+    rating: 9,
+    image: "https://cdn-icons-png.freepik.com/512/168/168814.png"
+  },
+  {
+    name: "CipherMade (BOWER",
+    category: "clothing",
+    badge: "Najwyżej oceniany",
+    description: "Najlepszy sprzedawca na ERD",
+    link: "https://doppel.fit/sellers/611-aJJ57elvCy2umoX3Pg",
+    rating: 9,
+    image: "https://cdn-icons-png.freepik.com/512/168/168814.png"
+  },
 ];
 
 // ============================================
