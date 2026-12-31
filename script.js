@@ -15330,6 +15330,28 @@ const products = [
     tag: "BUDGET",
     rating: 5
   },
+  {
+    name: "Tech fleece 2023 Black",
+    category: "Hoodies",
+    subcategory: "zip-ups",
+    price: "$42.69 - $41.02",
+    image: "./items/img-1798682912624.webp",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7879637367&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7879637367?ref=TX9V9N",
+    tag: "BEST / HUSKY",
+    rating: 5
+  },
+  {
+    name: "TNF  1996 NUPTSE [HUSKY]",
+    category: "Jackets",
+    subcategory: "puffer",
+    price: "$75",
+    image: "./items/img-1798683303197.webp",
+    linkKakobuy: "https://item3.kakobuy.com/weidian/product/7882935702?affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7882935702?ref=archivee",
+    tag: "BEST / HUSKY",
+    rating: 5
+  },
 ];
 
 // ============================================
