@@ -15352,6 +15352,56 @@ const products = [
     tag: "BEST / HUSKY",
     rating: 5
   },
+  {
+    name: "Raf Simons VC Sweater",
+    category: "Hoodies",
+    subcategory: "sweaters",
+    price: "$66.13",
+    image: "./items/img-1798736969455.webp",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D994217483421&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/Xysb5qTypWZz3fysGWTDFldwud5bx6fQ32pUIF8iSW3u76_Jw4uadw?ref=archivee",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "Undercover MadStore Longsleeve",
+    category: "Tshirts",
+    price: "$20.46",
+    image: "https://img.alicdn.com/bao/uploaded/i3/2219806430381/O1CN018PoImy1EgY20Hbla3_!!2219806430381.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D937659466629&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/jS-dx4xRRd15bCxKfGdFs7aZdOgUKvBpSYOLBMvwBTnY_-oZijZRsw?ref=archivee",
+    tag: "RANDOM",
+    rating: 5
+  },
+  {
+    name: "Raf Simons Christiane F tee",
+    category: "Tshirts",
+    price: "$22.13",
+    image: "https://img.alicdn.com/bao/uploaded/i4/2214611811533/O1CN01LDWVW21NCAGrYBD4q_!!2214611811533.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D992420092211&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/7fP1k64grGRUXi9sms3r6TsVk0Ql5S-HZfCNZDJKDgxF_heX5q8WoA?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "Raf Simons Christiane F zip up",
+    category: "Hoodies",
+    subcategory: "zip-ups",
+    price: "$62.78",
+    image: "https://img.alicdn.com/bao/uploaded/i1/2214611811533/O1CN01koW1TYwQATG2RJTg_!!2214611811533.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D960031439882&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/4OfKenFgGFY_2egJnxQrmOb9r7JcvN2W9S4rs-uOzeGv2-2-_nGabQ?ref=archivee",
+    rating: 5
+  },
+  {
+    name: "nike x stussy sweatpants budget",
+    category: "Pants",
+    price: "$21.74",
+    image: "https://si.geilicdn.com/pcitem1420898802-4eb90000018a419b07470a210349_640_640.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D4525408735&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/4525408735?ref=TX9V9N",
+    tag: "RANDOM",
+    rating: 5
+  },
 ];
 
 // ============================================
