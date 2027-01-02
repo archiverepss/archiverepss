@@ -15402,6 +15402,128 @@ const products = [
     tag: "RANDOM",
     rating: 5
   },
+  {
+    name: "givenchy shirt",
+    category: "Tshirts",
+    price: "$45.98",
+    image: "https://si.geilicdn.com/wdseller1765659495-5e88000001a099d457600a2315ef_1200_1194.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7850764023&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7850764023?ref=TX9V9N",
+    tag: "BDSS",
+    rating: 5
+  },
+  {
+    name: "Rick Owens Gimp Cherry",
+    category: "Hoodies",
+    subcategory: "zip-ups",
+    price: "$56.69",
+    image: "https://si.geilicdn.com/wdseller1765659495-1f4b000001a2addee6cc0a13027d_1320_1760.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7940191506&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7940191506?ref=TX9V9N",
+    tag: "BDSS",
+    rating: 5
+  },
+  {
+    name: "Number Nine \"Noir\" Cardigan",
+    category: "Hoodies",
+    subcategory: "sweaters",
+    price: "$66.72",
+    image: "https://si.geilicdn.com/wdseller1765659495-761a000001a07124c7730a2303ee_1170_1170.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7846430447&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7846430447?ref=TX9V9N",
+    tag: "BDSS",
+    rating: 5
+  },
+  {
+    name: "Rick Owens Aircuts Waxed Single Layer",
+    category: "Pants",
+    price: "$75.08",
+    image: "./items/img-1798898517748.webp",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7848809489&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7848809489?ref=TX9V9N",
+    tag: "BDSS",
+    rating: 5
+  },
+  {
+    name: "Diesel Mohawk Zip-Up hoodie",
+    category: "Hoodies",
+    subcategory: "zip-ups",
+    price: "$50",
+    image: "https://si.geilicdn.com/wdseller1765659495-39ec000001a23f9c486a0a23c17b_1320_1761.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7923986118&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7923986118?ref=TX9V9N",
+    tag: "BDSS",
+    rating: 5
+  },
+  {
+    name: "Gucci Chateu Marmont tee",
+    category: "Tshirts",
+    price: "$31.61",
+    image: "https://si.geilicdn.com/wdseller1975591394-2583000001a201451a440aa10469_1254_1254.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7907841053&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7907841053?ref=TX9V9N",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "Number Nine Musical Note Tee",
+    category: "Tshirts",
+    price: "$21.57",
+    image: "https://si.geilicdn.com/wdseller2028523631-3fe00000019f0dbc1b8b0a21146b_1288_1288.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D7799581340&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/3/7799581340?ref=TX9V9N",
+    rating: 5
+  },
+  {
+    name: "Number Nine Napoleon Jacket",
+    category: "Jackets",
+    price: "$94.49",
+    image: "https://img.alicdn.com/bao/uploaded/i4/2210534265651/O1CN01D59RKY1rcDHGizFWj_!!2210534265651.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D999797350055&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/-LBAS5TXFnfxtIDGfE-J5PWzUgizgwR1vp8n7Az2FRrRqjxd6PNVlw?ref=archivee",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "Number Nine Disco Sucks Tee",
+    category: "Tshirts",
+    price: "$27.42",
+    image: "https://img.alicdn.com/bao/uploaded/i4/2025450085/O1CN01Z3TgUu1CUyn1hKCtQ_!!2025450085.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1024393334296&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/0hZZft3qQOcWT1VLaLKf4qmjwAxg1D-KTlO9zOqUejLEECq4X0Rqq0Q?ref=archivee",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "Number Nine Touch Me im Sick",
+    category: "Tshirts",
+    price: "$27.36",
+    image: "https://img.alicdn.com/bao/uploaded/i2/2126072107/O1CN01kYiKm71RR3dGn6e4c_!!2126072107.heic",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1020732464065&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/f8JjWv8FOb7YW5-sUHYcuT9wgT71SmbLydxmDIQO3MwhXnRcCwQHiao?ref=archivee",
+    tag: "BEST",
+    rating: 5
+  },
+  {
+    name: "Beauty Beast Airzone Deer",
+    category: "Hoodies",
+    price: "$57.82",
+    image: "https://img.alicdn.com/bao/uploaded/i3/2025450085/O1CN01xlEiue1CUylcl2ffH_!!2025450085.jpg",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D989955739248&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/lLZTtRxtwsxAsuvW9915EkzvdjFgi0sFzMdpBGYuYsQUTpLw7jXKug?ref=archivee",
+    tag: "HongSheng",
+    rating: 5
+  },
+  {
+    name: "Beauty Beast Anime girl Tee",
+    category: "Tshirts",
+    price: "$25.22",
+    image: "./items/img-1798899231480.webp",
+    linkKakobuy: "https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fitem.taobao.com%2Fitem.htm%3Fid%3D1046625068544&affcode=archivee",
+    linkUsfans: "https://usfans.com/product/2/np-tYXzSqV9-sYW_epHhHeoRx5NcDqBansKEPV7CH5ZM9dqQA7-r-pU?ref=archivee",
+    tag: "NightMoonL",
+    rating: 5
+  },
 ];
 
 // ============================================
